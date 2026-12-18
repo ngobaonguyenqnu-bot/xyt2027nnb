@@ -433,3 +433,30 @@
     animation: none !important;
   }
 }
+
+
+/* Gentle, slow Ken Burns movement for the homepage story photograph */
+@keyframes story-image-drift {
+  0% {
+    transform: scale(1.025) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.045) translate3d(-0.25%, -0.2%, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(0.2%, -0.35%, 0);
+  }
+}
+
+.story-image-drift {
+  animation: story-image-drift 22s ease-in-out infinite alternate;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-image-drift {
+    animation: none !important;
+    transform: none !important;
+  }
+}
