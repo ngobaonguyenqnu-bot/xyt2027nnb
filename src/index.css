@@ -394,8 +394,8 @@
 /* Moving convoy beacon gliding along the route */
 .journey-shuttle-wrap {
   position: relative;
-  width: 28px;
-  height: 28px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -405,18 +405,18 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 22px;
-  height: 22px;
+  width: 32px;
+  height: 32px;
   border-radius: 9999px;
   background: rgba(217, 164, 65, 0.38);
-  animation: journey-pin-ripple 1.8s ease-out infinite;
+  animation: journey-pin-ripple 2.6s ease-out infinite;
 }
 
 .journey-shuttle-badge {
   position: relative;
   z-index: 2;
-  width: 22px;
-  height: 22px;
+  width: 30px;
+  height: 30px;
   border-radius: 9999px;
   background: #8F1725;
   border: 2px solid #FFF8EC;
