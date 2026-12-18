@@ -504,14 +504,14 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <span className="h-px w-8 bg-gradient-to-l from-transparent to-[#C99A52] sm:w-12" />
               </div>
               <h2 className="font-sans uppercase leading-[0.96] tracking-[-0.06em]">
-                <span className="block text-[clamp(1.25rem,2.7vw,2.15rem)] font-semibold tracking-[0.12em] text-[#8A6B55]">
+                <span className="block text-[clamp(1.05rem,2.1vw,1.75rem)] font-semibold tracking-[0.1em] text-[#8A6B55]">
                   MỖI HOẠT ĐỘNG
                 </span>
-                <span className="mt-3 flex items-baseline justify-center gap-x-2 whitespace-nowrap sm:gap-x-3">
-                  <span className="text-[clamp(1.45rem,4.6vw,4.25rem)] font-extrabold text-[#3B0910]">
+                <span className="mt-3 flex items-baseline justify-center gap-x-1.5 whitespace-nowrap sm:gap-x-2.5">
+                  <span className="text-[clamp(1.2rem,3.35vw,3.2rem)] font-extrabold tracking-[-0.055em] text-[#3B0910]">
                     MỘT NIỀM VUI
                   </span>
-                  <span className="font-serif text-[clamp(1.25rem,3.9vw,3.65rem)] font-medium italic tracking-[-0.045em] text-[#A51F32]">
+                  <span className="font-serif text-[clamp(1.05rem,2.85vw,2.65rem)] font-medium italic tracking-[-0.045em] text-[#A51F32]">
                     ĐƯỢC TRAO
                   </span>
                 </span>
