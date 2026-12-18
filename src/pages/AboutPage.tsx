@@ -20,6 +20,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
         title="Chở Xuân về Làng Châu – Hành trình của sự sẻ chia chân thành"
         subtitle="Mỗi mùa xuân đi qua là một lần chúng tôi chọn lên đường, để những điều tử tế của tuổi trẻ chạm đến những vùng đất bình yên còn nhiều khó khăn."
         imageUrl={MEDIA_ASSETS.chuKreyLandscape}
+        centered
       />
 
       {/* Storytelling opening */}
