@@ -441,42 +441,6 @@ export function MapJourneyPage() {
           </aside>
         </div>
 
-        {/* Journey Timeline Selector */}
-        <div className="mt-16 pt-12 border-t border-[#E2D5C3]">
-          <p className="text-xs tracking-[0.18em] uppercase text-[#7A1622] font-medium mb-6">
-            Các mốc thời gian trong hành trình
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {JOURNEY_STOPS.map((stop) => {
-              const active = stop.id === selectedStop.id;
-              return (
-                <button
-                  key={stop.id}
-                  type="button"
-                  onClick={() => setSelectedStop(stop)}
-                  className={`btn-press flex flex-col justify-start text-left p-5 rounded-[14px] border hover:-translate-y-0.5 ${
-                    active
-                      ? 'bg-[#8F1725] text-[#FFF8EC] border-[#8F1725] shadow-[0_8px_22px_rgba(143,23,37,0.2)]'
-                      : 'bg-[#FFFFFF] text-[#241714] border-[#E6D7BC] hover:border-[#D9A441] shadow-[0_3px_12px_rgba(36,23,20,0.04)]'
-                  }`}
-                >
-                  <p className={`text-xs font-medium mb-2 ${active ? 'text-[#E5C773]' : 'text-[#7A1622]'}`}>
-                    {stop.stepNumber} · {stop.dayLabel} · {stop.timeLabel}
-                  </p>
-                  <h3 className="font-serif text-lg font-semibold leading-snug mb-1.5">
-                    {stop.title}
-                  </h3>
-                  <p className={`text-xs mb-2.5 ${active ? 'text-[#F3ECE1]/85' : 'text-[#6A5D56]'}`}>
-                    {stop.placeName}
-                  </p>
-                  <p className={`text-xs leading-relaxed ${active ? 'text-[#FFF8EC]/90' : 'text-[#4F433D]'}`}>
-                    {stop.summary}
-                  </p>
-                </button>
-              );
-            })}
-          </div>
-        </div>
       </section>
     </div>
   );
