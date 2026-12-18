@@ -434,9 +434,9 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="relative mx-auto max-w-7xl">
           <div className="mb-10 grid grid-cols-1 gap-5 md:mb-14 md:grid-cols-12 md:items-end">
             <ScrollReveal className="md:col-span-8">
-              <h2 className="max-w-4xl text-[clamp(2rem,4.5vw,4.1rem)] font-extrabold uppercase leading-[1.12] tracking-[-0.045em] text-[#3B0910]">
-                NƠI MÙA XUÂN
-                <span className="block text-[#A51F32]">ĐANG CHỜ CHÚNG TA</span>
+              <h2 className="max-w-4xl text-[clamp(1.9rem,4.15vw,3.75rem)] font-bold uppercase leading-[1.2] tracking-[-0.025em] text-[#3B0910]">
+                <span className="block">NƠI MÙA XUÂN</span>
+                <span className="mt-1 block font-semibold tracking-[-0.02em] text-[#A51F32]">ĐANG CHỜ CHÚNG TA</span>
               </h2>
             </ScrollReveal>
             <ScrollReveal delay={0.1} className="md:col-span-4 md:pb-1">
