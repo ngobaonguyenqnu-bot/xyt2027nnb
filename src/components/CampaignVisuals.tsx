@@ -112,12 +112,14 @@ export function PageHeroBanner({
   subtitle,
   imageUrl,
   details,
+  centered = false,
 }: {
   kicker: string;
   title: string;
   subtitle: string;
   imageUrl: string;
   details?: { label: string; value: string }[];
+  centered?: boolean;
 }) {
   return (
     <section className="relative overflow-hidden bg-[#520D16] text-[#FBF8F3]">
@@ -130,18 +132,18 @@ export function PageHeroBanner({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#520D16] via-[#7A1622]/70 to-[#520D16]/60" />
       </div>
-      <div className="relative max-w-6xl mx-auto px-6 py-20 md:py-24">
+      <div className={`relative max-w-6xl mx-auto px-6 py-20 md:py-24 ${centered ? 'text-center' : ''}`}>
         <p className="text-xs tracking-[0.2em] uppercase text-[#E5C773] font-medium mb-4">
           {kicker}
         </p>
         <h1 className="font-serif text-4xl md:text-5xl font-semibold leading-tight max-w-3xl text-[#FBF8F3]">
           {title}
         </h1>
-        <p className="mt-5 text-base md:text-lg text-[#F3ECE1]/90 leading-relaxed max-w-2xl">
+        <p className={`mt-5 text-base md:text-lg text-[#F3ECE1]/90 leading-relaxed max-w-2xl ${centered ? 'mx-auto' : ''}`}>
           {subtitle}
         </p>
         {details && details.length > 0 && (
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className={`mt-8 flex flex-wrap gap-3 ${centered ? 'justify-center' : ''}`}>
             {details.map((item) => (
               <div key={item.label} className="min-w-[190px] rounded-xl border border-[#E5C773]/35 bg-[#2B080D]/35 px-4 py-3 backdrop-blur-sm">
                 <p className="text-[10px] uppercase tracking-[0.16em] text-[#E5C773]">{item.label}</p>
