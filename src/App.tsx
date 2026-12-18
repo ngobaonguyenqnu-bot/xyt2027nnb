@@ -34,12 +34,14 @@ const VALID_ROUTES: PageRoute[] = [
 function readRouteFromPath(): PageRoute {
   const path = window.location.pathname.replace(/^\/+|\/+$/g, '').trim();
   if (path === 'GioiThieu' || path.toLowerCase() === 'about') return 'about';
+  if (path === 'HoatDong' || path.toLowerCase() === 'activities') return 'activities';
   return VALID_ROUTES.includes(path as PageRoute) ? (path as PageRoute) : 'home';
 }
 
 function getPathForRoute(page: PageRoute): string {
   if (page === 'home') return '/';
   if (page === 'about') return '/GioiThieu';
+  if (page === 'activities') return '/HoatDong';
   return `/${page}`;
 }
 
