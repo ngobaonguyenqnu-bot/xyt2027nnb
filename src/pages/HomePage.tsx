@@ -476,9 +476,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
 
             <ScrollReveal delay={0.12} className="flex flex-col justify-between gap-6 rounded-[22px] bg-[#3B0910] p-6 text-[#FFF8EC] shadow-[0_18px_48px_rgba(59,9,16,0.12)] md:p-8 lg:col-span-5">
               <div>
-                <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.22em] text-[#EED08E]">
-                  CHỞ XUÂN VỀ LÀNG CHÂU
-                </p>
                 <h3 className="text-2xl font-extrabold uppercase leading-tight tracking-[-0.035em] md:text-[2rem]">
                   Hẹn gặp nhau
                   <span className="block text-[#E3B85F]">ở nơi yêu thương bắt đầu.</span>
