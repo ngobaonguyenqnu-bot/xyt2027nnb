@@ -227,7 +227,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               initial={prefersReduced ? false : { opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
-              className="mt-3 italic font-semibold text-2xl md:text-3xl text-[#D9A441] tracking-[-0.01em]"
+              className="mt-3 font-serif font-medium text-[clamp(1.7rem,3.8vw,2.65rem)] leading-[1.2] tracking-[0.035em] text-[#EED08E] drop-shadow-[0_3px_18px_rgba(0,0,0,0.28)]"
             >
               {settings.themeTitle}
             </motion.p>
