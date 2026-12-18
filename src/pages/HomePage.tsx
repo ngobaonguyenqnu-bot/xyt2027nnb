@@ -374,53 +374,45 @@ export function HomePage({ onNavigate }: HomePageProps) {
           ================================================================= */}
       <section
         id="section-impact"
-        className="relative isolate overflow-hidden bg-[#F4EBDD] px-6 py-20 text-[#2B211D] md:py-24 lg:py-28"
+        className="relative isolate overflow-hidden bg-[#3B0910] px-6 py-20 text-[#FFF8EC] md:py-24 lg:py-28"
       >
-        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C6A66A]/70 to-transparent" />
-        <div aria-hidden="true" className="pointer-events-none absolute -left-28 top-20 h-72 w-72 rounded-full border border-[#981E2D]/[0.08]" />
-        <div aria-hidden="true" className="pointer-events-none absolute -right-20 bottom-0 h-80 w-80 rounded-full border border-[#C6A66A]/20" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-30" style={{ background: 'radial-gradient(ellipse at 12% 20%, rgba(198,166,106,0.22), transparent 38%), radial-gradient(ellipse at 90% 85%, rgba(152,30,45,0.5), transparent 42%)' }} />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-28 -top-28 h-[520px] w-[520px] rounded-full border border-[#EED08E]/10" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-[390px] w-[390px] rounded-full border border-[#EED08E]/10" />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
-          <div className="mb-12 text-center md:mb-16">
+        <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20">
+          <div className="flex flex-col justify-center">
             <ScrollReveal>
-              <h2 className="mx-auto max-w-4xl text-[clamp(2.2rem,5vw,4.4rem)] font-extrabold uppercase leading-[0.98] tracking-[-0.06em] text-[#2B211D]">
+              <span className="mb-6 block h-px w-14 bg-[#D9A441]" />
+              <h2 className="max-w-xl text-[clamp(2.45rem,5.2vw,4.8rem)] font-extrabold uppercase leading-[0.98] tracking-[-0.055em] text-[#FFF8EC]">
                 DẤU ẤN CỦA
-                <span className="mt-1 block text-[#981E2D]">YÊU THƯƠNG</span>
+                <span className="mt-2 block text-[#E3B85F]">YÊU THƯƠNG</span>
               </h2>
-              <span aria-hidden="true" className="mx-auto mt-7 block h-[3px] w-16 rounded-full bg-[#C6A66A]" />
-              <p className="mx-auto mt-6 max-w-2xl text-[13px] leading-[1.9] text-[#76685C] md:text-[14px]">
-                Từ những tấm lòng chung sức đến từng món quà được gửi trao, mỗi dấu ấn đều góp nên hành trình mùa xuân tại Làng Châu.
+              <p className="mt-7 max-w-md text-[14px] leading-[1.95] text-[#F5E8D8]/75 sm:text-[15px]">
+                Mỗi con số là một phần của hành trình: những người trẻ cùng lên đường, những món quà được chuẩn bị và những mái nhà được sẻ chia.
               </p>
             </ScrollReveal>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2">
             {impactStats.map((stat, idx) => (
-              <ScrollReveal key={stat.key} delay={idx * 0.1} className="h-full">
-                <article className="group relative flex h-full min-h-[250px] flex-col overflow-hidden rounded-[20px] border border-[#E7D9C5] bg-[#FFFCF6] p-6 shadow-[0_8px_28px_rgba(73,48,30,0.045)] transition-all duration-500 hover:-translate-y-2 hover:border-[#C6A66A]/70 hover:shadow-[0_18px_38px_rgba(73,48,30,0.10)] md:p-7">
-                  <span className="absolute inset-x-0 top-0 h-[3px] origin-left scale-x-100 bg-gradient-to-r from-[#981E2D] via-[#C6A66A] to-transparent transition-transform duration-500 group-hover:scale-x-0" />
-                  <div className="mb-8 flex items-center justify-between">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#E8DCCB] text-[10px] font-semibold text-[#A98A54] transition-all duration-500 group-hover:border-[#981E2D] group-hover:bg-[#981E2D] group-hover:text-white">
-                      ↗
-                    </span>
-                  </div>
-                  <p className="mb-5 flex items-baseline text-[clamp(3.4rem,5vw,4.8rem)] font-extrabold leading-none tracking-[-0.07em] text-[#981E2D]">
+              <ScrollReveal key={stat.key} delay={idx * 0.09} className="h-full">
+                <article className={`group relative flex h-full min-h-[210px] flex-col justify-center py-8 sm:px-7 lg:py-9 ${idx % 2 === 0 ? 'sm:border-r sm:border-[#EED08E]/20' : ''} ${idx < 2 ? 'border-b border-[#EED08E]/20' : ''}`}>
+                  <span className="mb-5 block h-[2px] w-8 bg-[#D9A441] transition-all duration-500 group-hover:w-16" />
+                  <p className="flex items-baseline text-[clamp(3.7rem,6vw,5.4rem)] font-extrabold leading-none tracking-[-0.075em] text-[#FFF8EC]">
                     <AnimatedCounter
                       value={stat.value}
                       padDigits={stat.padDigits}
                       suffixAfterComplete={stat.suffixAfterComplete}
-                      suffixClassName="ml-2 text-[16px] font-bold tracking-[0.04em] text-[#B18A43] sm:text-[18px]"
+                      suffixClassName="ml-2 text-[15px] font-bold tracking-[0.08em] text-[#E3B85F] sm:text-[17px]"
                     />
                   </p>
-                  <h3 className="text-[12px] font-extrabold uppercase leading-[1.6] tracking-[0.045em] text-[#30241F] sm:text-[13px]">
+                  <h3 className="mt-4 text-[12px] font-extrabold uppercase leading-[1.6] tracking-[0.12em] text-[#E3B85F] sm:text-[13px]">
                     {stat.label}
                   </h3>
-                  <p className="mt-3 text-[12px] leading-[1.8] text-[#75685E] sm:text-[12.5px]">
+                  <p className="mt-3 max-w-[330px] text-[12px] leading-[1.85] text-[#F5E8D8]/65 sm:text-[12.5px]">
                     {stat.note}
                   </p>
-                  <span aria-hidden="true" className="mt-auto block w-full pt-6">
-                    <span className="block h-px w-full bg-[#E9DFD1]" />
-                  </span>
                 </article>
               </ScrollReveal>
             ))}
@@ -428,7 +420,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </section>
 
-            {/* =================================================================
+      {/* =================================================================
           SECTION 04 – DESTINATION (Làng Châu)
           ================================================================= */}
       <section id="section-destination" className="bg-[#FFFFFF] py-24 md:py-28 px-6">
