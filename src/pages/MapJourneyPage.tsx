@@ -396,51 +396,15 @@ export function MapJourneyPage() {
           </div>
         </div>
 
-        {/* Interactive Map + Active Stop Panel */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          <div className="lg:col-span-8 flex flex-col">
-            <div
-              ref={mapContainerRef}
-              data-testid="journey-leaflet-map"
-              className="w-full h-[460px] lg:h-[540px] rounded-[16px] border border-[#E6D7BC] bg-[#EFE5D3] overflow-hidden shadow-[0_6px_22px_rgba(36,23,20,0.06)]"
-              aria-label="Bản đồ tương tác hành trình Xuân Yêu Thương 2027 đến Làng Châu, xã Chư Krey, Gia Lai"
-            />
-          </div>
-
-          <aside className="group lg:col-span-4 rounded-[16px] border border-[#E6D7BC] bg-[#FFFFFF] shadow-[0_6px_22px_rgba(36,23,20,0.05)] flex flex-col overflow-hidden p-3">
-            <div className="aspect-[16/10] bg-[#EBE4D7] rounded-[12px] overflow-hidden shrink-0">
-              <SafeImage
-                src={selectedStop.imageUrl}
-                alt={selectedStop.title}
-                className="w-full h-full object-cover rounded-[12px] transition-transform duration-500 group-hover:scale-105"
-              />
-            </div>
-            <div className="p-4 flex flex-col justify-between flex-1 space-y-5">
-              <div className="space-y-3">
-                <h2 className="font-serif text-2xl font-semibold text-[#231A17] leading-snug">
-                  {selectedStop.title}
-                </h2>
-                <div className="space-y-1.5 text-xs text-[#5A4E47]">
-                  <p className="flex items-center gap-2">
-                    <MapPin className="w-3.5 h-3.5 text-[#7A1622] shrink-0" />
-                    {selectedStop.placeName}
-                  </p>
-                  <p className="flex items-center gap-2">
-                    <Calendar className="w-3.5 h-3.5 text-[#244F38] shrink-0" />
-                    {selectedStop.dayLabel}
-                  </p>
-                  <p className="flex items-center gap-2">
-                    <Clock className="w-3.5 h-3.5 text-[#C99A2E] shrink-0" />
-                    {selectedStop.timeLabel.includes('dự kiến')
-                      ? selectedStop.timeLabel
-                      : `Dự kiến lúc ${selectedStop.timeLabel}`}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </aside>
+        {/* Interactive Map */}
+        <div className="w-full">
+          <div
+            ref={mapContainerRef}
+            data-testid="journey-leaflet-map"
+            className="w-full h-[460px] lg:h-[540px] rounded-[16px] border border-[#E6D7BC] bg-[#EFE5D3] overflow-hidden shadow-[0_6px_22px_rgba(36,23,20,0.06)]"
+            aria-label="Bản đồ tương tác hành trình Xuân Yêu Thương 2027 đến Làng Châu, xã Chư Krey, Gia Lai"
+          />
         </div>
-
       </section>
     </div>
   );
