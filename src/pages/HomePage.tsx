@@ -380,10 +380,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="relative z-10 mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col gap-5 md:mb-14 md:flex-row md:items-end md:justify-between">
             <ScrollReveal className="max-w-2xl">
-              <p className="mb-4 flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[0.24em] text-[#981E2D] sm:text-[11px]">
-                <span className="h-px w-8 bg-[#D9A441]" />
-                Những con số biết nói
-              </p>
+
               <h2 className="text-[clamp(2.1rem,4.3vw,3.8rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.055em] text-[#2B211D]">
                 DẤU ẤN CỦA <span className="text-[#981E2D]">YÊU THƯƠNG</span>
               </h2>
