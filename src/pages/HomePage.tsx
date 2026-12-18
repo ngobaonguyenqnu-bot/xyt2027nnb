@@ -523,9 +523,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </h2>
             </div>
             <div className="md:col-span-4 md:pb-1">
-              <p className="max-w-md text-sm leading-7 text-[#66574C] md:ml-auto">
-                Từ những phần quà Tết đến khoảnh khắc quây quần bên bếp lửa, mỗi việc làm đều góp nên một mùa xuân ấm áp tại Làng Châu.
-              </p>
             </div>
           </ScrollReveal>
 
