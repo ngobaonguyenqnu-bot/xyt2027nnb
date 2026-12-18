@@ -749,11 +749,11 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     DƯ ÂM CỦA HÀNH TRÌNH
                   </span>
                 </div>
-                <h2 className="font-sans uppercase leading-[0.98] tracking-[-0.055em]">
-                  <span className="block text-[clamp(1.8rem,3.7vw,3.15rem)] font-extrabold text-[#3B0910]">
+                <h2 className="flex flex-nowrap items-baseline gap-x-2 whitespace-nowrap font-sans uppercase leading-none tracking-[-0.055em]">
+                  <span className="inline-block text-[clamp(1.25rem,3.25vw,2.8rem)] font-extrabold text-[#3B0910]">
                     NHỮNG TRÁI TIM
                   </span>
-                  <span className="mt-1 block font-serif text-[clamp(2.1rem,4.1vw,3.65rem)] font-medium italic tracking-[-0.035em] text-[#A51F32]">
+                  <span className="inline-block font-serif text-[clamp(1.55rem,4vw,3.45rem)] font-medium italic normal-case tracking-[-0.035em] text-[#A51F32]">
                     kể chuyện
                   </span>
                 </h2>
