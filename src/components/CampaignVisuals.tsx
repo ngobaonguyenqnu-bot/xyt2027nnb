@@ -133,7 +133,7 @@ export function PageHeroBanner({
         <div className="absolute inset-0 bg-gradient-to-t from-[#520D16] via-[#7A1622]/70 to-[#520D16]/60" />
       </div>
       <div className={`relative max-w-6xl mx-auto px-6 py-20 md:py-24 ${centered ? 'text-center' : ''}`}>
-        <p className="text-xs tracking-[0.2em] uppercase text-[#E5C773] font-medium mb-4">
+        <p className="text-sm md:text-base tracking-[0.2em] uppercase text-[#E5C773] font-semibold mb-4">
           {kicker}
         </p>
         <h1 className={`font-serif text-4xl md:text-5xl font-semibold leading-tight max-w-3xl text-[#FBF8F3] ${centered ? "mx-auto text-center" : ""}`}>
