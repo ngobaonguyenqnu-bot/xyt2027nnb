@@ -34,16 +34,16 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               Từ những trái tim nhỏ, viết nên hành trình lớn
             </h2>
             <p>
-              Xuất phát từ tinh thần sẻ chia và trách nhiệm với cộng đồng, <strong>Xuân Yêu Thương là chương trình thiện nguyện thường niên do Câu lạc bộ Tình nguyện Những Người Bạn tổ chức</strong>, được duy trì qua nhiều năm như một hành trình mang mùa xuân đến với những hoàn cảnh còn nhiều khó khăn.
+              Xuất phát từ tinh thần sẻ chia và trách nhiệm với cộng đồng, <strong className="font-semibold text-[#8F1725]">Xuân Yêu Thương là chương trình thiện nguyện thường niên do Câu lạc bộ Tình nguyện Những Người Bạn tổ chức</strong>, được duy trì qua nhiều năm như một hành trình mang mùa xuân đến với những hoàn cảnh còn nhiều khó khăn.
             </p>
             <p>
-              Với tâm niệm <strong>“Nhìn bằng mắt, lắng nghe bằng trái tim và hành động bằng đôi bàn tay nhân ái”</strong>, mỗi hành trình là dịp để những người trẻ nhìn thấy những điều còn thiếu thốn, lắng nghe những câu chuyện đời thường và thấu hiểu những mong mỏi của cộng đồng. Từ sự thấu cảm ấy, những tấm lòng được kết nối, những bàn tay cùng chung sức và những hành động thiết thực được trao đi bằng tất cả sự chân thành.
+              Với tâm niệm <strong className="font-semibold text-[#8F1725]">“Nhìn bằng mắt, lắng nghe bằng trái tim và hành động bằng đôi bàn tay nhân ái”</strong>, mỗi hành trình là dịp để những người trẻ nhìn thấy những điều còn thiếu thốn, lắng nghe những câu chuyện đời thường và thấu hiểu những mong mỏi của cộng đồng. Từ sự thấu cảm ấy, những tấm lòng được kết nối, những bàn tay cùng chung sức và những hành động thiết thực được trao đi bằng tất cả sự chân thành.
             </p>
             <p>
               Mỗi dịp Tết đến, các thành viên CLB lại cùng nhau chuẩn bị hành trang, kết nối những tấm lòng nhân ái và lên đường đến với những vùng đất còn nhiều gian khó. Qua từng năm, chương trình không chỉ mang theo những phần quà ý nghĩa mà còn vun đắp tình đoàn kết, lan tỏa tinh thần tình nguyện và viết tiếp những câu chuyện đẹp về lòng nhân ái.
             </p>
             <p>
-              Đến năm 2027, hành trình ấy tiếp tục được viết nên với chủ đề <strong>“Chở Xuân về Làng Châu”</strong>, mang yêu thương và hơi ấm mùa xuân đến với bà con và các em nhỏ tại Làng Châu, xã Chư Krey, tỉnh Gia Lai.
+              Đến năm 2027, hành trình ấy tiếp tục được viết nên với chủ đề <strong className="font-semibold text-[#8F1725]">“Chở Xuân về Làng Châu”</strong>, mang yêu thương và hơi ấm mùa xuân đến với bà con và các em nhỏ tại Làng Châu, xã Chư Krey, tỉnh Gia Lai.
             </p>
           </div>
 
