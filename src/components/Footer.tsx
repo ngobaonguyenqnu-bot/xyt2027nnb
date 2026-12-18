@@ -88,6 +88,12 @@ export function Footer({ onNavigate, flushTop = false }: FooterProps) {
                   Tin tức
                 </button>
               </li>
+              <li>
+                <button type="button" onClick={() => go('brand')} className="hover:text-[#FBF8F3] transition-colors">
+                  Bộ nhận diện thương hiệu
+                </button>
+              </li>
+
             </ul>
           </div>
 
