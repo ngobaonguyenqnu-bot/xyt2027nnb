@@ -17,6 +17,7 @@ export const NAV_ITEMS: Array<{ id: PageRoute; label: string }> = [
   { id: 'gallery', label: 'Thư viện' },
   { id: 'reflections', label: 'Cảm nghĩ' },
   { id: 'news', label: 'Tin tức' },
+  { id: 'brand', label: 'Nhận diện' },
 ];
 
 export function Header({ currentPage, onNavigate }: HeaderProps) {
