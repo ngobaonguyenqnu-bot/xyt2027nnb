@@ -56,9 +56,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
                   className="w-full h-full object-cover rounded-[12px] transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <figcaption className="font-serif italic text-xs text-[#6A5D56] mt-2.5">
-                Fig. 01 – Các tình nguyện viên chuyền tay nhau từng phần quà Tết lên vùng cao Chư Krey.
-              </figcaption>
             </figure>
 
             <dl className="border-t border-[#E2D5C3] divide-y divide-[#E2D5C3] text-sm">
