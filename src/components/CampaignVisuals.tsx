@@ -111,11 +111,13 @@ export function PageHeroBanner({
   title,
   subtitle,
   imageUrl,
+  details,
 }: {
   kicker: string;
   title: string;
   subtitle: string;
   imageUrl: string;
+  details?: { label: string; value: string }[];
 }) {
   return (
     <section className="relative overflow-hidden bg-[#520D16] text-[#FBF8F3]">
@@ -138,6 +140,16 @@ export function PageHeroBanner({
         <p className="mt-5 text-base md:text-lg text-[#F3ECE1]/90 leading-relaxed max-w-2xl">
           {subtitle}
         </p>
+        {details && details.length > 0 && (
+          <div className="mt-8 flex flex-wrap gap-3">
+            {details.map((item) => (
+              <div key={item.label} className="min-w-[190px] rounded-xl border border-[#E5C773]/35 bg-[#2B080D]/35 px-4 py-3 backdrop-blur-sm">
+                <p className="text-[10px] uppercase tracking-[0.16em] text-[#E5C773]">{item.label}</p>
+                <p className="mt-1 text-sm md:text-base font-semibold text-[#FFF8EC]">{item.value}</p>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );
