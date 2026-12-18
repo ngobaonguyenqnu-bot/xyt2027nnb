@@ -106,10 +106,10 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             <h2 className="font-serif text-3xl md:text-4xl font-semibold text-[#231A17] leading-tight">
               Một buôn làng bình yên nép mình giữa núi rừng xã Chư Krey
             </h2>
-            <p className="text-base leading-[1.8] text-[#453933]">
+            <p className="text-base text-justify leading-[1.8] text-[#453933]">
               Làng Châu nằm giữa không gian núi rừng của xã Chư Krey, tỉnh Gia Lai, là nơi cộng đồng người Ba Na gìn giữ nếp sống và những nét văn hóa truyền thống đặc sắc. Dẫu cuộc sống nơi đây vẫn còn không ít khó khăn, nhất là khi mùa đông vùng cao mang theo những đợt lạnh, bà con vẫn luôn giữ sự chân tình, mộc mạc và tinh thần gắn bó trong cộng đồng.
             </p>
-            <p className="text-base leading-[1.8] text-[#453933]">
+            <p className="text-base text-justify leading-[1.8] text-[#453933]">
               Qua chuyến khảo sát tiền trạm, chúng tôi hiểu hơn những nhu cầu thiết thực của địa phương và mong muốn góp một phần nhỏ để mùa Tết thêm đủ đầy, ấm áp. Điều đọng lại trong mỗi thành viên không chỉ là những điều mắt thấy, tai nghe, mà còn là nụ cười thân thiện, sự hiếu khách và tình cảm cộng đồng được gìn giữ dưới mái Nhà rông. Chính những kết nối chân thành ấy đã thôi thúc hành trình “Chở Xuân về Làng Châu” được tiếp nối bằng những việc làm cụ thể và sẻ chia thiết thực.
             </p>
           </div>
