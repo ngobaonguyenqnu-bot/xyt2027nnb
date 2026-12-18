@@ -427,62 +427,91 @@ export function HomePage({ onNavigate }: HomePageProps) {
       {/* =================================================================
           SECTION 04 – DESTINATION (Làng Châu)
           ================================================================= */}
-      <section id="section-destination" className="bg-[#FFFFFF] py-24 md:py-28 px-6">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-stretch">
-          {/* Scenic Photography Column */}
-          <ScrollReveal className="lg:col-span-7 relative overflow-hidden rounded-[18px] min-h-[380px] md:min-h-[540px] bg-[#241714] shadow-[0_12px_34px_rgba(36,23,20,0.1)] group">
-            <ParallaxBackdrop offset={28} className="rounded-[18px]">
-              <SafeImage
-                src={MEDIA_ASSETS.heroSpring}
-                alt="Con đường mùa xuân dẫn về Làng Châu, xã Chư Krey, Gia Lai"
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#241714]/75 via-transparent to-transparent" />
-            </ParallaxBackdrop>
-            <div className="relative z-10 h-full flex flex-col justify-end p-8 md:p-10">
-              <p className="inline-flex items-center gap-2 text-xs tracking-[0.18em] uppercase text-[#EED08E] font-medium">
-                <MapPin className="w-4 h-4 shrink-0" />
-                <span>Huyện Kông Chro · Tỉnh Gia Lai</span>
-              </p>
-              <p className="mt-2 font-serif text-2xl md:text-3xl text-[#FFF8EC] font-medium">
-                Điểm hẹn mùa xuân nơi đại ngàn Tây Nguyên
-              </p>
-            </div>
-          </ScrollReveal>
+      <section id="section-destination" className="relative overflow-hidden bg-[#F5EFE4] px-6 py-20 md:py-24 lg:py-28">
+        <div className="pointer-events-none absolute -right-24 top-10 h-72 w-72 rounded-full border border-[#D8C7A8]/45" />
+        <div className="pointer-events-none absolute -right-12 top-24 h-48 w-48 rounded-full border border-[#D8C7A8]/35" />
 
-          {/* Copy + Mini Leaflet Map */}
-          <ScrollReveal delay={0.12} className="lg:col-span-5 flex flex-col justify-between gap-8">
-            <div className="space-y-5">
-              <h2 className="font-serif text-3xl md:text-4xl font-semibold uppercase leading-tight text-[#241714]">
-                Nơi mùa xuân đang chờ chúng ta
+        <div className="relative mx-auto max-w-7xl">
+          <div className="mb-10 grid grid-cols-1 gap-5 md:mb-14 md:grid-cols-12 md:items-end">
+            <ScrollReveal className="md:col-span-8">
+              <p className="mb-4 text-[11px] font-bold uppercase tracking-[0.24em] text-[#9A713B]">
+                ĐIỂM HẸN CỦA HÀNH TRÌNH
+              </p>
+              <h2 className="max-w-4xl text-[clamp(2rem,4.5vw,4.1rem)] font-extrabold uppercase leading-[1.12] tracking-[-0.045em] text-[#3B0910]">
+                NƠI MÙA XUÂN
+                <span className="block text-[#A51F32]">ĐANG CHỜ CHÚNG TA</span>
               </h2>
-              <div className="py-4 border-y border-[#E6D7BC]">
-                <p className="font-serif text-2xl font-semibold text-[#8F1725] tracking-wide">
-                  LÀNG CHÂU
-                </p>
-                <p className="text-xs tracking-[0.18em] uppercase text-[#695A52] mt-1">
-                  Xã Chư Krey – Gia Lai
-                </p>
-              </div>
-              <p className="text-[15.5px] leading-[1.8] text-[#43352F]">
-                Mỗi hành trình đều bắt đầu từ một điểm đến. Với Xuân Yêu Thương 2027, Làng Châu không đơn thuần là nơi chúng tôi đặt chân đến, mà còn là nơi những tình cảm chân thành được kết nối, những nụ cười được lan tỏa và những câu chuyện đẹp được viết tiếp.
+            </ScrollReveal>
+            <ScrollReveal delay={0.1} className="md:col-span-4 md:pb-1">
+              <p className="max-w-md text-sm leading-7 text-[#66574C] md:ml-auto">
+                Một điểm đến bình dị giữa đại ngàn, nơi những bước chân tình nguyện mang theo hơi ấm và niềm vui ngày Tết.
               </p>
-            </div>
+            </ScrollReveal>
+          </div>
 
-            <div className="space-y-4">
-              <MiniLangChauMap />
-              <div className="flex items-center justify-end pt-1">
-                <button
-                  type="button"
-                  onClick={() => navigateTo('map')}
-                  className="group btn-primary text-xs tracking-[0.12em] uppercase whitespace-nowrap"
-                >
-                  <span>Khám phá Làng Châu</span>
-                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </button>
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:gap-7">
+            <ScrollReveal className="group relative min-h-[390px] overflow-hidden rounded-[22px] bg-[#241714] shadow-[0_18px_48px_rgba(59,9,16,0.13)] md:min-h-[520px] lg:col-span-7">
+              <ParallaxBackdrop offset={22} className="h-full rounded-[22px]">
+                <SafeImage
+                  src={MEDIA_ASSETS.heroSpring}
+                  alt="Khung cảnh đường làng và thiên nhiên tại Làng Châu, xã Chư Krey, Gia Lai"
+                  className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.045]"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#21080D]/85 via-[#21080D]/10 to-transparent" />
+              </ParallaxBackdrop>
+              <div className="absolute inset-x-0 bottom-0 flex flex-col gap-4 p-6 md:flex-row md:items-end md:justify-between md:p-9">
+                <div>
+                  <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.22em] text-[#EED08E]">
+                    XUÂN YÊU THƯƠNG 2027
+                  </p>
+                  <p className="text-3xl font-extrabold uppercase tracking-[-0.035em] text-[#FFF8EC] md:text-4xl">
+                    LÀNG CHÂU
+                  </p>
+                  <p className="mt-2 text-sm text-[#FFF8EC]/85">
+                    Xã Chư Krey · Tỉnh Gia Lai
+                  </p>
+                </div>
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#FFF8EC]/55 text-[#FFF8EC]">
+                  <MapPin className="h-5 w-5" />
+                </div>
               </div>
-            </div>
-          </ScrollReveal>
+            </ScrollReveal>
+
+            <ScrollReveal delay={0.12} className="flex flex-col justify-between gap-6 rounded-[22px] bg-[#3B0910] p-6 text-[#FFF8EC] shadow-[0_18px_48px_rgba(59,9,16,0.12)] md:p-8 lg:col-span-5">
+              <div>
+                <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.22em] text-[#EED08E]">
+                  CHỞ XUÂN VỀ LÀNG CHÂU
+                </p>
+                <h3 className="text-2xl font-extrabold uppercase leading-tight tracking-[-0.035em] md:text-[2rem]">
+                  Hẹn gặp nhau
+                  <span className="block text-[#E3B85F]">ở nơi yêu thương bắt đầu.</span>
+                </h3>
+                <p className="mt-5 text-sm leading-7 text-[#FFF8EC]/80">
+                  Làng Châu không chỉ là điểm đến của chuyến đi. Đó là nơi những tấm lòng gặp nhau, những phần quà được trao gửi và niềm vui ngày Tết được sẻ chia đến từng mái nhà.
+                </p>
+              </div>
+
+              <div className="rounded-[16px] bg-[#FFF8EC] p-3 text-[#3B0910] md:p-4">
+                <div className="mb-3 flex items-center justify-between gap-3 px-1">
+                  <div>
+                    <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#9A713B]">VỊ TRÍ</p>
+                    <p className="mt-1 text-sm font-extrabold">Làng Châu, Chư Krey</p>
+                  </div>
+                  <MapPin className="h-5 w-5 shrink-0 text-[#A51F32]" />
+                </div>
+                <MiniLangChauMap />
+              </div>
+
+              <button
+                type="button"
+                onClick={() => navigateTo('map')}
+                className="group inline-flex w-full items-center justify-between rounded-full border border-[#EED08E]/55 px-5 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-[#FFF8EC] transition-colors duration-300 hover:bg-[#EED08E] hover:text-[#3B0910]"
+              >
+                <span>Khám phá Làng Châu</span>
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </button>
+            </ScrollReveal>
+          </div>
         </div>
       </section>
 
