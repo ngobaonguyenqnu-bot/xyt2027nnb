@@ -670,40 +670,31 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </ScrollReveal>
 
           {dataSyncedFromCloud && sponsors.length > 0 ? (
-            <div className="space-y-10">
-              {SPONSOR_TIERS.map((tier) => {
-                const members = sponsors.filter((s) =>
-                  tier.id === 'kim_cuong'
-                    ? s.tier === 'kim_cuong'
-                    : tier.id === 'vang'
-                      ? s.tier === 'vang' || s.tier === 'bac'
-                      : tier.id === 'bao_tro'
-                        ? s.tier === 'bao_tro'
-                        : s.tier === 'dong',
-                );
-                if (members.length === 0) return null;
-                return (
-                  <div key={tier.id} className="border-t border-[#E6D7BC] pt-6">
-                    <p className="text-xs tracking-[0.2em] uppercase text-[#8F1725] font-semibold mb-5">
-                      {tier.label}
-                    </p>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
-                      {members.map((sp, i) => (
-                        <ScrollReveal key={sp.id} delay={i * 0.05}>
-                          <div className="card-soft p-6 bg-[#FFF8EC]/65 flex flex-col items-center justify-center text-center min-h-[124px]">
-                            <span className="font-serif text-xl font-bold tracking-wider text-[#8F1725] mb-2">
-                              {sp.monogram}
-                            </span>
-                            <p className="text-xs font-medium text-[#43352F] leading-snug">
-                              {sp.name}
-                            </p>
+            <div className="sponsor-marquee-wrap">
+              <div className="sponsor-marquee" aria-label="Danh sách các đơn vị tài trợ và đồng hành, chuyển động từ trái sang phải">
+                <div className={`sponsor-marquee__track ${prefersReduced ? 'sponsor-marquee__track--static' : ''}`}>
+                  {[0, 1].map((copy) => (
+                    <div className="sponsor-marquee__group" key={copy} aria-hidden={copy === 1}>
+                      {sponsors.map((sp) => {
+                        const tierLabel = SPONSOR_TIERS.find((tier) =>
+                          tier.id === sp.tier ||
+                          (tier.id === 'vang' && sp.tier === 'bac'),
+                        )?.label || 'Đơn vị đồng hành';
+                        return (
+                          <div className="sponsor-marquee__card" key={`${copy}-${sp.id}`}>
+                            <span className="sponsor-marquee__monogram">{sp.monogram}</span>
+                            <span className="sponsor-marquee__name">{sp.name}</span>
+                            <span className="sponsor-marquee__tier">{tierLabel}</span>
                           </div>
-                        </ScrollReveal>
-                      ))}
+                        );
+                      })}
                     </div>
-                  </div>
-                );
-              })}
+                  ))}
+                </div>
+              </div>
+              <p className="mt-6 text-center text-[10px] uppercase tracking-[0.2em] text-[#8B756B]">
+                Xin tri ân sự đồng hành và sẻ chia quý báu
+              </p>
             </div>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
