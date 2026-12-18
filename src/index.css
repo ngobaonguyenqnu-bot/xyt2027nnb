@@ -577,3 +577,94 @@
   .volunteer-marquee__track { animation: none !important; }
   .volunteer-person__portrait { transition: none; }
 }
+
+ 
+/* Sponsor gratitude marquee — moves from left to right */
+@keyframes sponsor-marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.sponsor-marquee-wrap {
+  overflow: hidden;
+  padding: 8px 0 12px;
+}
+.sponsor-marquee {
+  width: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+}
+.sponsor-marquee__track {
+  display: flex;
+  width: max-content;
+  animation: sponsor-marquee-right 48s linear infinite;
+}
+.sponsor-marquee:hover .sponsor-marquee__track,
+.sponsor-marquee:focus-within .sponsor-marquee__track {
+  animation-play-state: paused;
+}
+.sponsor-marquee__track--static { animation: none; }
+.sponsor-marquee__group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: stretch;
+  gap: 20px;
+  padding: 0 10px;
+}
+.sponsor-marquee__card {
+  display: flex;
+  width: 224px;
+  min-height: 148px;
+  flex: 0 0 224px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #E9DDC9;
+  border-radius: 14px;
+  padding: 22px 18px;
+  background: linear-gradient(145deg,#FFFCF6,#F7F0E5);
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(64,35,25,.045);
+  transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+.sponsor-marquee__card:hover {
+  transform: translateY(-4px);
+  border-color: #C9A45B;
+  box-shadow: 0 12px 24px rgba(64,35,25,.09);
+}
+.sponsor-marquee__monogram {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  margin-bottom: 12px;
+  border: 1px solid rgba(143,23,37,.22);
+  border-radius: 50%;
+  background: #8F1725;
+  color: #F8E8C5;
+  font-family: Georgia,serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+.sponsor-marquee__name {
+  color: #35241F;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+.sponsor-marquee__tier {
+  margin-top: 6px;
+  color: #98733B;
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+@media (max-width: 640px) {
+  .sponsor-marquee__track { animation-duration: 38s; }
+  .sponsor-marquee__group { gap: 12px; padding: 0 6px; }
+  .sponsor-marquee__card { width: 184px; flex-basis: 184px; min-height: 136px; padding: 18px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sponsor-marquee__track { animation: none !important; }
+  .sponsor-marquee__card { transition: none; }
+}
