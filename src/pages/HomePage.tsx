@@ -377,46 +377,49 @@ export function HomePage({ onNavigate }: HomePageProps) {
         className="relative overflow-hidden bg-[linear-gradient(135deg,#861827_0%,#981E2D_52%,#7F1725_100%)] px-6 py-16 text-[#FFF8EC] md:py-20 lg:py-24"
       >
         <TetCornerFrame tone="gold" />
-        <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border border-[#E6B85C]/10" />
-        <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-14 h-52 w-52 rounded-full border border-[#E6B85C]/[0.07]" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-28 -top-32 h-[26rem] w-[26rem] rounded-full border border-[#E6B85C]/10" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-12 -top-16 h-[19rem] w-[19rem] rounded-full border border-[#E6B85C]/[0.07]" />
+        <div aria-hidden="true" className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full bg-[#D9A441]/[0.055] blur-3xl" />
 
         <div className="relative z-10 mx-auto max-w-7xl">
-          <div className="grid grid-cols-1 items-end gap-5 border-b border-[#E6B85C]/30 pb-8 md:grid-cols-12 md:gap-10 md:pb-10">
+          <div className="grid grid-cols-1 items-end gap-6 border-b border-[#E6B85C]/35 pb-8 md:grid-cols-12 md:gap-12 md:pb-10">
             <ScrollReveal className="md:col-span-7">
-              <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.22em] text-[#E6B85C]">
+              <p className="mb-4 flex items-center gap-3 text-[10px] font-extrabold uppercase tracking-[0.24em] text-[#F0C66F] sm:text-[11px]">
+                <span className="h-px w-8 bg-[#F0C66F]" />
                 Những con số biết nói
               </p>
-              <h2 className="max-w-[15ch] text-[clamp(2rem,4vw,3.35rem)] font-extrabold uppercase leading-[1.08] tracking-[-0.04em] text-[#FFF8EC]">
-                DẤU ẤN CỦA YÊU THƯƠNG
+              <h2 className="max-w-[13ch] text-[clamp(2.2rem,4.4vw,4rem)] font-extrabold uppercase leading-[0.98] tracking-[-0.055em] text-[#FFF8EC]">
+                DẤU ẤN CỦA <span className="text-[#F0C66F]">YÊU THƯƠNG</span>
               </h2>
             </ScrollReveal>
-            <ScrollReveal delay={0.12} className="md:col-span-5">
-              <p className="max-w-[48ch] text-[13px] leading-[1.85] text-[#F5EBDD]/90 md:ml-auto md:text-[14px]">
+            <ScrollReveal delay={0.12} className="md:col-span-5 md:pb-1">
+              <p className="max-w-[43ch] border-l border-[#E6B85C]/60 pl-5 text-[13px] leading-[1.9] text-[#F5EBDD]/90 md:ml-auto md:text-[14px]">
                 Mỗi con số là một dấu ấn của sự chung sức. Từ những người lên đường đến từng phần quà được chuẩn bị, tất cả cùng làm nên hành trình sẻ chia tại Làng Châu.
               </p>
             </ScrollReveal>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 pt-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5 lg:pt-10">
+          <div className="grid grid-cols-1 gap-3 pt-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-4 lg:pt-10">
             {impactStats.map((stat, idx) => (
-              <ScrollReveal key={stat.key} delay={idx * 0.08} className="h-full">
-                <article className="group relative flex h-full min-h-[220px] flex-col overflow-hidden rounded-[14px] border border-[#E6B85C]/25 bg-[#A32635]/65 p-6 shadow-[0_12px_28px_rgba(55,5,13,0.12)] transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#E6B85C]/65 hover:bg-[#AA2A39] hover:shadow-[0_18px_34px_rgba(55,5,13,0.2)] sm:p-7">
-                  <span aria-hidden="true" className="absolute right-5 top-5 h-8 w-8 rounded-full border border-[#E6B85C]/20 transition-transform duration-500 group-hover:scale-125 group-hover:border-[#E6B85C]/50" />
-                  <p className="relative mb-5 flex min-h-[66px] items-baseline text-[clamp(3.25rem,5vw,4.25rem)] font-extrabold leading-none tracking-[-0.055em] text-[#F0C66F] transition-colors duration-300 group-hover:text-[#FFE09A]">
+              <ScrollReveal key={stat.key} delay={idx * 0.09} className="h-full">
+                <article className="group relative flex h-full min-h-[238px] flex-col overflow-hidden rounded-[18px] border border-[#F0C66F]/25 bg-gradient-to-br from-[#A52A39]/90 to-[#861827]/85 p-6 shadow-[0_16px_36px_rgba(55,5,13,0.16)] transition-all duration-500 ease-out hover:-translate-y-2 hover:border-[#F0C66F]/65 hover:shadow-[0_22px_42px_rgba(55,5,13,0.26)] sm:p-7">
+                  <span aria-hidden="true" className="absolute -right-8 -top-10 h-28 w-28 rounded-full border border-[#F0C66F]/15 transition-transform duration-700 group-hover:scale-125" />
+                  <span aria-hidden="true" className="absolute right-6 top-6 text-[10px] font-bold tracking-[0.2em] text-[#F0C66F]/55">0{idx + 1}</span>
+                  <p className="relative mb-6 flex min-h-[68px] items-baseline text-[clamp(3.5rem,5.2vw,4.5rem)] font-extrabold leading-none tracking-[-0.06em] text-[#F0C66F] transition-transform duration-500 group-hover:translate-x-1">
                     <AnimatedCounter
                       value={stat.value}
                       padDigits={stat.padDigits}
                       suffixAfterComplete={stat.suffixAfterComplete}
-                      suffixClassName="ml-2 text-[19px] font-extrabold tracking-[0.04em] text-[#F0C66F] transition-colors duration-300 group-hover:text-[#FFE09A] sm:text-[21px]"
+                      suffixClassName="ml-2 text-[18px] font-extrabold tracking-[0.04em] text-[#F0C66F] sm:text-[20px]"
                     />
                   </p>
-                  <h3 className="text-[13px] font-bold uppercase leading-[1.5] tracking-[0.055em] text-[#FFF8EC] sm:text-[14px]">
+                  <span aria-hidden="true" className="mb-4 block h-px w-12 bg-[#F0C66F]/65 transition-all duration-500 group-hover:w-20" />
+                  <h3 className="text-[13px] font-extrabold uppercase leading-[1.55] tracking-[0.045em] text-[#FFF8EC] sm:text-[14px]">
                     {stat.label}
                   </h3>
-                  <p className="mt-3 text-[12px] leading-[1.75] text-[#F5EBDD]/85 sm:text-[12.5px]">
+                  <p className="mt-2.5 text-[12px] leading-[1.8] text-[#F5EBDD]/85 sm:text-[12.5px]">
                     {stat.note}
                   </p>
-                  <span aria-hidden="true" className="mt-auto block h-px w-full translate-y-2 bg-gradient-to-r from-[#E6B85C]/55 to-transparent pt-0 opacity-70 transition-all duration-300 group-hover:translate-y-3 group-hover:opacity-100" />
                 </article>
               </ScrollReveal>
             ))}
