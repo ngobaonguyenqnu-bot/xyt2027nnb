@@ -109,6 +109,7 @@ export interface VolunteerProfile {
   id: string;
   fullName: string;
   role: string;
+  major?: string;
   team: string;
   duty: string;
   initials: string;
