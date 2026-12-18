@@ -31,24 +31,36 @@ const VALID_ROUTES: PageRoute[] = [
   'admin',
 ];
 
-function readRouteFromHash(): PageRoute {
-  const hash = window.location.hash.replace(/^#\/?/, '').trim() as PageRoute;
-  return VALID_ROUTES.includes(hash) ? hash : 'home';
+function readRouteFromPath(): PageRoute {
+  const path = window.location.pathname.replace(/^\/+|\/+$/g, '').trim() as PageRoute;
+  return VALID_ROUTES.includes(path) ? path : 'home';
 }
 
 function AppShell() {
-  const [currentPage, setCurrentPage] = React.useState<PageRoute>(() => readRouteFromHash());
+  const [currentPage, setCurrentPage] = React.useState<PageRoute>(() => readRouteFromPath());
   const { toastMessage } = useCampaign();
 
   React.useEffect(() => {
-    const onHash = () => setCurrentPage(readRouteFromHash());
-    window.addEventListener('hashchange', onHash);
-    return () => window.removeEventListener('hashchange', onHash);
+    // Chuyển các liên kết cũ dạng /#about sang đường dẫn sạch /about.
+    const legacyHash = window.location.hash.replace(/^#\/?/, '').trim() as PageRoute;
+    if (VALID_ROUTES.includes(legacyHash)) {
+      const nextPath = legacyHash === 'home' ? '/' : `/${legacyHash}`;
+      window.history.replaceState({}, '', nextPath);
+      setCurrentPage(legacyHash);
+    }
+
+    const onPopState = () => setCurrentPage(readRouteFromPath());
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   const navigate = (page: PageRoute) => {
+    const nextPath = page === 'home' ? '/' : `/${page}`;
+    if (window.location.pathname !== nextPath || window.location.hash) {
+      window.history.pushState({}, '', nextPath);
+    }
     setCurrentPage(page);
-    window.location.hash = page === 'home' ? '' : page;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (
