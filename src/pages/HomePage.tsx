@@ -507,11 +507,13 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <span className="block text-[clamp(1.25rem,2.7vw,2.15rem)] font-semibold tracking-[0.12em] text-[#8A6B55]">
                   MỖI HOẠT ĐỘNG
                 </span>
-                <span className="mt-3 block text-[clamp(2.15rem,5.2vw,4.65rem)] font-extrabold text-[#3B0910]">
-                  MỘT NIỀM VUI
-                </span>
-                <span className="mt-1 block font-serif text-[clamp(2.25rem,4.8vw,4.25rem)] font-medium italic tracking-[-0.045em] text-[#A51F32]">
-                  ĐƯỢC TRAO
+                <span className="mt-3 flex items-baseline justify-center gap-x-2 whitespace-nowrap sm:gap-x-3">
+                  <span className="text-[clamp(1.45rem,4.6vw,4.25rem)] font-extrabold text-[#3B0910]">
+                    MỘT NIỀM VUI
+                  </span>
+                  <span className="font-serif text-[clamp(1.25rem,3.9vw,3.65rem)] font-medium italic tracking-[-0.045em] text-[#A51F32]">
+                    ĐƯỢC TRAO
+                  </span>
                 </span>
               </h2>
               <div className="mt-7 flex items-center gap-2.5" aria-hidden="true">
