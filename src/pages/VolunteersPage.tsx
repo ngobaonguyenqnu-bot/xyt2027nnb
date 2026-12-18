@@ -11,11 +11,11 @@ const TONE_CLASSES = {
 export function VolunteersPage() {
   const [selectedTeam, setSelectedTeam] = React.useState('Tất cả');
 
-  const teamOptions = ['Tất cả', ...VOLUNTEER_TEAMS.map((t) => t.name)];
+  const teamOptions = ['Tất cả', ...Array.from(new Set(VOLUNTEER_PROFILES.map((p) => p.major || p.team)))];
   const visibleProfiles =
     selectedTeam === 'Tất cả'
       ? VOLUNTEER_PROFILES
-      : VOLUNTEER_PROFILES.filter((p) => p.team === selectedTeam);
+      : VOLUNTEER_PROFILES.filter((p) => (p.major || p.team) === selectedTeam);
 
   return (
     <div>
@@ -97,7 +97,7 @@ export function VolunteersPage() {
             </h2>
           </div>
 
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Lọc theo ban chuyên môn">
+          <div className="flex flex-wrap gap-2" role="tablist" aria-label="Lọc theo ngành học">
             {teamOptions.map((team) => {
               const active = selectedTeam === team;
               return (
