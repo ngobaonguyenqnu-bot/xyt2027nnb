@@ -113,14 +113,14 @@ function createShuttleIcon(angleDeg: number): L.DivIcon {
         <img
           src="/assets/aistudio/LOGO__2__c02c105b.png"
           alt=""
-          width="18"
-          height="18"
-          style="width:18px;height:18px;object-fit:contain;border-radius:9999px;"
+          width="24"
+          height="24"
+          style="width:24px;height:24px;object-fit:contain;border-radius:9999px;"
         />
       </div>
     </div>`,
-    iconSize: [28, 28],
-    iconAnchor: [14, 14],
+    iconSize: [40, 40],
+    iconAnchor: [20, 20],
   });
 }
 
@@ -246,7 +246,7 @@ export function MapJourneyPage() {
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (!prefersReduced) {
-      const ambientDurationMs = 8800;
+      const ambientDurationMs = 14000;
       const pauseMs = 1300;
       const cycleMs = ambientDurationMs + pauseMs;
       startTimeRef.current = performance.now();
@@ -255,7 +255,7 @@ export function MapJourneyPage() {
         const elapsed = now - startTimeRef.current;
 
         if (replayModeRef.current) {
-          const replayDuration = 6000;
+          const replayDuration = 9000;
           const raw = Math.min(1, elapsed / replayDuration);
           // Smooth sine ease-in-out
           const eased = 0.5 - Math.cos(raw * Math.PI) / 2;
