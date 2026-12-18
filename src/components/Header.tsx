@@ -83,26 +83,6 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
         >
           {NAV_ITEMS.map((item) => {
             const active = currentPage === item.id;
-            const isPartnerCta = item.id === 'partners';
-
-            if (isPartnerCta) {
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => handleNav(item.id)}
-                  className={`btn-press px-3.5 xl:px-4.5 py-2 text-[12px] xl:text-[13px] font-semibold whitespace-nowrap shrink-0 rounded-[10px] ${
-                    active
-                      ? 'bg-[#EED08E] text-[#3B0910] shadow-sm'
-                      : 'bg-[#D9A441] text-[#3B0910] hover:bg-[#EED08E] shadow-sm'
-                  }`}
-                  aria-current={active ? 'page' : undefined}
-                >
-                  {item.label}
-                </button>
-              );
-            }
-
             return (
               <button
                 key={item.id}
@@ -147,7 +127,6 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
             {NAV_ITEMS.map((item) => {
               const active = currentPage === item.id;
-              const isPartnerCta = item.id === 'partners';
               return (
                 <button
                   key={item.id}
@@ -156,9 +135,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
                   className={`btn-press text-left px-3.5 py-2.5 text-sm font-semibold rounded-[10px] ${
                     active
                       ? 'bg-[#D9A441] text-[#3B0910]'
-                      : isPartnerCta
-                        ? 'bg-[#D9A441]/25 text-[#EED08E] hover:bg-[#D9A441]/40'
-                        : 'text-[#FFFFFF] hover:bg-[#FFFFFF]/10'
+                      : 'text-[#FFFFFF] hover:bg-[#FFFFFF]/10'
                   }`}
                 >
                   {item.label}
