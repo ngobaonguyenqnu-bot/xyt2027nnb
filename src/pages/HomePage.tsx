@@ -308,7 +308,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <SafeImage
                   src={MEDIA_ASSETS.chuKreyLandscape}
                   alt="Nhà rông và cảnh sắc mùa xuân tại Làng Châu, xã Chư Krey, tỉnh Gia Lai"
-                  className="h-full w-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.045]"
+                  className="story-image-drift h-full w-full object-cover"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241714]/35 via-transparent to-[#241714]/[0.03] opacity-70 transition-opacity duration-700 group-hover:opacity-90" />
                 <div className="pointer-events-none absolute inset-0 rounded-[18px] ring-1 ring-inset ring-white/25" />
