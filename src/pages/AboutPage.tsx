@@ -69,7 +69,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               </div>
               <div className="py-3.5 flex justify-between gap-4">
                 <dt className="text-[#6A5D56]">Thời gian thực hiện</dt>
-                <dd className="font-medium text-[#231A17] text-right">26 – 28/01/2026</dd>
+                <dd className="font-medium text-[#231A17] text-right">26 – 28/01/2027</dd>
               </div>
               <div className="py-3.5 flex justify-between gap-4">
                 <dt className="text-[#6A5D56]">Cộng đồng thụ hưởng</dt>
