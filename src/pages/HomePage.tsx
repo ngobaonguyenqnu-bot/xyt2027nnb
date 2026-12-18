@@ -384,9 +384,13 @@ export function HomePage({ onNavigate }: HomePageProps) {
           <div className="flex flex-col justify-center">
             <ScrollReveal>
               <span className="mb-6 block h-px w-14 bg-[#D9A441]" />
-              <h2 className="max-w-xl text-[clamp(2.45rem,5.2vw,4.8rem)] font-extrabold uppercase leading-[0.98] tracking-[-0.055em] text-[#FFF8EC]">
-                DẤU ẤN CỦA
-                <span className="mt-2 block text-[#E3B85F]">YÊU THƯƠNG</span>
+              <h2 className="max-w-[620px] font-extrabold uppercase text-[#FFF8EC]">
+                <span className="block text-[clamp(1.25rem,2.2vw,1.8rem)] leading-tight tracking-[0.18em] text-[#EED08E]">
+                  DẤU ẤN
+                </span>
+                <span className="mt-3 block text-[clamp(2.15rem,4.2vw,3.75rem)] leading-[1.12] tracking-[-0.035em]">
+                  CỦA <span className="text-[#E3B85F]">YÊU THƯƠNG</span>
+                </span>
               </h2>
               <p className="mt-7 max-w-md text-[14px] leading-[1.95] text-[#F5E8D8]/75 sm:text-[15px]">
                 Mỗi con số là một phần của hành trình: những người trẻ cùng lên đường, những món quà được chuẩn bị và những mái nhà được sẻ chia.
