@@ -250,7 +250,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <button
                 type="button"
                 onClick={() => navigateTo('map')}
-                className="group btn-primary bg-[#C62828] hover:bg-[#8F1725] text-xs md:text-sm tracking-[0.12em] uppercase whitespace-nowrap shadow-sm"
+                className="group btn-primary min-h-[56px] rounded-full px-8 py-4 bg-[#C62828] hover:bg-[#8F1725] text-xs md:text-sm tracking-[0.12em] uppercase whitespace-nowrap shadow-[0_8px_24px_rgba(198,40,40,0.28)] transition-all duration-300 hover:-translate-y-1 hover:scale-[1.035] hover:shadow-[0_14px_32px_rgba(198,40,40,0.4)] active:translate-y-0 active:scale-[0.99]"
               >
                 Khám phá hành trình
                 <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -263,7 +263,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
                     .getElementById('section-destination')
                     ?.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="btn-outline-light text-xs md:text-sm tracking-[0.12em] uppercase whitespace-nowrap"
+                className="btn-outline-light min-h-[56px] rounded-full px-8 py-4 text-xs md:text-sm tracking-[0.12em] uppercase whitespace-nowrap transition-all duration-300 hover:-translate-y-1 hover:scale-[1.035] hover:bg-[#FFF8EC]/15 hover:shadow-[0_12px_28px_rgba(0,0,0,0.2)] active:translate-y-0 active:scale-[0.99]"
               >
                 Về với Làng Châu
               </button>
