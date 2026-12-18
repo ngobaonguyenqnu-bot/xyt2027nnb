@@ -517,13 +517,13 @@ export function HomePage({ onNavigate }: HomePageProps) {
         <div className="relative mx-auto max-w-7xl">
           <ScrollReveal className="mb-10 grid grid-cols-1 gap-6 md:mb-14 md:grid-cols-12 md:items-end">
             <div className="md:col-span-8">
-              <h2 className="max-w-3xl text-[#3B0910]">
-                <span className="block text-[clamp(0.95rem,1.55vw,1.2rem)] font-semibold uppercase leading-tight tracking-[0.2em] text-[#9A713B]">
+              <h2 className="max-w-3xl font-sans text-[#3B0910]">
+                <span className="mb-3 block text-[clamp(0.85rem,1.25vw,1.05rem)] font-bold uppercase leading-none tracking-[0.24em] text-[#9A713B]">
                   MỖI HOẠT ĐỘNG
                 </span>
-                <span className="mt-3 block text-[clamp(2rem,4.15vw,3.65rem)] font-extrabold uppercase leading-[1.16] tracking-[-0.045em]">
+                <span className="block text-[clamp(2.15rem,4.35vw,3.9rem)] font-bold uppercase leading-[1.08] tracking-[-0.055em]">
                   MỘT NIỀM VUI
-                  <span className="block font-semibold tracking-[-0.025em] text-[#A51F32]">ĐƯỢC TRAO</span>
+                  <span className="mt-1 block font-medium tracking-[-0.035em] text-[#A51F32]">ĐƯỢC TRAO</span>
                 </span>
               </h2>
             </div>
