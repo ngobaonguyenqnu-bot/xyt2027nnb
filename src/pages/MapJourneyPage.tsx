@@ -358,6 +358,17 @@ export function MapJourneyPage() {
       />
 
       <section className="max-w-7xl mx-auto px-6 py-16">
+        {/* Interactive Map */}
+        <div className="w-full">
+          <div
+            ref={mapContainerRef}
+            data-testid="journey-leaflet-map"
+            className="w-full h-[460px] lg:h-[540px] rounded-[16px] border border-[#E6D7BC] bg-[#EFE5D3] overflow-hidden shadow-[0_6px_22px_rgba(36,23,20,0.06)]"
+            aria-label="Bản đồ tương tác hành trình Xuân Yêu Thương 2027 đến Làng Châu, xã Chư Krey, Gia Lai"
+          />
+        </div>
+
+
         {/* Compact Route Summary Ribbon */}
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#E2D5C3] pb-5 mb-10 text-sm">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[#453933]">
@@ -397,15 +408,6 @@ export function MapJourneyPage() {
           </div>
         </div>
 
-        {/* Interactive Map */}
-        <div className="w-full">
-          <div
-            ref={mapContainerRef}
-            data-testid="journey-leaflet-map"
-            className="w-full h-[460px] lg:h-[540px] rounded-[16px] border border-[#E6D7BC] bg-[#EFE5D3] overflow-hidden shadow-[0_6px_22px_rgba(36,23,20,0.06)]"
-            aria-label="Bản đồ tương tác hành trình Xuân Yêu Thương 2027 đến Làng Châu, xã Chư Krey, Gia Lai"
-          />
-        </div>
       </section>
     </div>
   );
