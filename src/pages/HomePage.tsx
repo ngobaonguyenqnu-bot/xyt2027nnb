@@ -73,7 +73,7 @@ const TEAM_HIGHLIGHTS = [
   },
   {
     title: 'Đội hình tình nguyện',
-    subtitle: '113 trái tim đồng lòng lên đường',
+    subtitle: '49 trái tim đồng lòng lên đường',
     image: MEDIA_ASSETS.giftConvoy,
   },
   {
@@ -114,7 +114,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       ? settings.heroImageUrl
       : MEDIA_ASSETS.heroSpring;
 
-  // Honest impact stats: 113 volunteers explicitly confirmed; other stats update once synced from Firestore
+  // Campaign impact statistics confirmed for Xuân Yêu Thương 2027.
   const impactStats: Array<{
     key: string;
     label: string;
@@ -294,147 +294,122 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* =================================================================
-          SECTION 02 – SPRING STORY (01 / Our Story)
+          SECTION 02 – SPRING STORY
           ================================================================= */}
       <section
         id="section-story"
-        className="relative bg-[#FFF8EC] max-w-7xl mx-auto px-6 py-20 md:py-24 lg:py-28 overflow-x-clip"
+        className="relative overflow-hidden bg-[#FFF8EC] px-6 py-16 md:py-20 lg:py-24"
       >
-        <div className="grid grid-cols-1 md:grid-cols-[46%_1fr] lg:grid-cols-[48%_1fr] gap-10 md:gap-12 lg:gap-16 xl:gap-20 items-center">
-          {/* Left column (~48%): natural aspect photograph with soft 14px corners */}
-          <ScrollReveal className="flex flex-col">
-            <div className="group relative overflow-hidden rounded-[14px] bg-[#EFE5D3] border border-[#E6D7BC]/75 shadow-[0_10px_30px_rgba(41,27,23,0.07)]">
-              <SafeImage
-                src={MEDIA_ASSETS.chuKreyLandscape}
-                alt="Khung cảnh núi rừng và nếp nhà rông Làng Châu, xã Chư Krey"
-                className="w-full h-auto block object-cover rounded-[14px] transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-              />
-            </div>
-            <p className="mt-3 text-xs italic leading-relaxed text-[#62574E]/85">
-              Bình minh và sương sớm trên vùng cao Chư Krey, huyện Kông Chro, tỉnh Gia Lai.
-            </p>
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-9 md:grid-cols-2 md:gap-12 lg:gap-16">
+          <ScrollReveal className="min-w-0">
+            <figure className="group">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#EFE5D3] shadow-[0_18px_45px_rgba(41,27,23,0.10)]">
+                <SafeImage
+                  src={MEDIA_ASSETS.chuKreyLandscape}
+                  alt="Nhà rông và cảnh sắc mùa xuân tại Làng Châu, xã Chư Krey, tỉnh Gia Lai"
+                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                />
+                <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-[#FFF8EC]/20" />
+              </div>
+              <figcaption className="mt-3 text-[11px] leading-relaxed tracking-[0.015em] text-[#76675D]">
+                Làng Châu – nơi hành trình Xuân Yêu Thương 2027 gửi trao những điều tử tế.
+              </figcaption>
+            </figure>
           </ScrollReveal>
 
-          {/* Right column (~52%): Editorial Luxury storytelling typography */}
-          <div className="flex flex-col justify-center lg:pl-2 xl:pl-4 max-w-[58ch]">
+          <div className="mx-auto flex w-full max-w-[570px] flex-col justify-center md:mx-0">
             <ScrollReveal delay={0.08}>
-              <h2 className="text-[30px] sm:text-[34px] md:text-[36px] lg:text-[42px] xl:text-[44px] font-extrabold uppercase leading-[1.15] text-[#291B17] mb-6 md:mb-7">
-                MỘT MÙA XUÂN –
-                <br />
-                NGÀN YÊU THƯƠNG
+              <p className="mb-4 inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-[#981E2D]">
+                <span className="h-px w-8 bg-[#D9B66F]" />
+                Câu chuyện chương trình
+              </p>
+              <h2 className="max-w-[12ch] text-[clamp(2rem,3.5vw,3.25rem)] font-extrabold uppercase leading-[1.12] tracking-[-0.045em] text-[#291B17]">
+                MỘT MÙA XUÂN – NGÀN YÊU THƯƠNG
               </h2>
             </ScrollReveal>
 
-            <div className="space-y-5 text-[15px] sm:text-[16px] lg:text-[16.5px] font-normal leading-[1.8] text-[#62574E] text-left">
+            <div className="mt-6 space-y-4 text-[14px] leading-[1.85] text-[#62574E] sm:text-[15px]">
               <ScrollReveal delay={0.16}>
                 <p>
-                  Có những mùa xuân được dệt nên từ sắc hoa, nắng mới và những ngày đoàn viên. Nhưng cũng có những mùa xuân được vun đắp bằng sự sẻ chia, bằng những bàn tay cùng nắm lấy nhau và những trái tim luôn hướng về cộng đồng.
+                  Có những mùa xuân được nhớ bằng sắc hoa và ngày đoàn viên. Cũng có những mùa xuân được tạo nên từ sự sẻ chia, từ những bàn tay chung sức và những tấm lòng luôn hướng về cộng đồng.
                 </p>
               </ScrollReveal>
-              <ScrollReveal delay={0.24}>
+              <ScrollReveal delay={0.23}>
                 <p>
-                  Xuân Yêu Thương 2027 mang theo hành trang là những món quà, những lời chúc và tình cảm chân thành đến với Làng Châu, xã Chư Krey, tỉnh Gia Lai. Trên hành trình ấy, mỗi bước chân là một sự kết nối, mỗi món quà là một lời gửi trao và mỗi nụ cười là một mùa xuân được thắp lên.
+                  Xuân Yêu Thương 2027 mang những món quà cùng tình cảm chân thành đến với Làng Châu, xã Chư Krey, tỉnh Gia Lai – để mỗi cuộc gặp gỡ thêm gắn kết và mỗi nụ cười có thêm hơi ấm.
                 </p>
               </ScrollReveal>
             </div>
 
-            <ScrollReveal delay={0.34}>
-              <p className="mt-7 pl-4 border-l-2 border-[#D9B66F] text-[17px] lg:text-[18px] font-semibold italic leading-[1.6] text-[#981E2D]">
-                Bởi chúng tôi tin rằng, mùa xuân không chỉ đến từ đất trời, mà còn được tạo nên từ những yêu thương được trao đi.
+            <ScrollReveal delay={0.3}>
+              <p className="mt-6 text-[18px] font-semibold leading-[1.55] text-[#981E2D] sm:text-[20px]">
+                “Mang yêu thương đi, để mùa xuân ở lại.”
               </p>
             </ScrollReveal>
 
-            <ScrollReveal delay={0.42}>
-              <div className="mt-8 pt-6 border-t border-[#D9B66F]/35">
-                <button
-                  type="button"
-                  onClick={() => navigateTo('about')}
-                  className="group btn-press inline-flex items-center gap-2.5 py-1.5 text-[13px] md:text-[13.5px] font-semibold uppercase tracking-[0.06em] text-[#981E2D] hover:text-[#6E121E] transition-colors duration-300"
-                >
-                  <span className="border-b border-transparent group-hover:border-[#D9B66F] transition-colors duration-300 pb-0.5">
-                    KHÁM PHÁ CÂU CHUYỆN CHƯƠNG TRÌNH
-                  </span>
-                  <ArrowRight className="w-4 h-4 transition-transform duration-300 ease-out group-hover:translate-x-1.5" />
-                </button>
-              </div>
+            <ScrollReveal delay={0.38}>
+              <button
+                type="button"
+                onClick={() => navigateTo('about')}
+                className="group mt-7 inline-flex min-h-11 w-fit items-center gap-3 rounded-[10px] bg-[#981E2D] px-5 py-3 text-[12px] font-bold uppercase tracking-[0.08em] text-[#FFF8EC] shadow-[0_8px_20px_rgba(152,30,45,0.13)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#7F1725] hover:shadow-[0_12px_26px_rgba(152,30,45,0.2)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D9A441]"
+              >
+                Khám phá câu chuyện
+                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+              </button>
             </ScrollReveal>
           </div>
         </div>
       </section>
 
       {/* =================================================================
-          SECTION 03 – IMPACT NUMBERS (Deep Crimson Band)
+          SECTION 03 – IMPACT NUMBERS
           ================================================================= */}
       <section
         id="section-impact"
-        className="relative bg-[#981E2D] text-[#FFF8EC] py-20 md:py-26 px-6 overflow-hidden"
+        className="relative overflow-hidden bg-[linear-gradient(135deg,#861827_0%,#981E2D_52%,#7F1725_100%)] px-6 py-16 text-[#FFF8EC] md:py-20 lg:py-24"
       >
         <TetCornerFrame tone="gold" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full border border-[#E6B85C]/10" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-14 h-52 w-52 rounded-full border border-[#E6B85C]/[0.07]" />
 
-        {/* Subtle minimalist apricot blossom linework in top-right background */}
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 220 220"
-          fill="none"
-          className="pointer-events-none select-none absolute -top-10 -right-10 w-64 h-64 md:w-80 md:h-80 text-[#E6B85C]/[0.07]"
-        >
-          <circle cx="110" cy="110" r="88" stroke="currentColor" strokeWidth="1" strokeDasharray="4 6" />
-          <circle cx="110" cy="110" r="56" stroke="currentColor" strokeWidth="0.9" />
-          <path
-            d="M110 56 C122 80, 140 80, 164 92 C140 104, 140 122, 144 148 C122 134, 108 134, 86 148 C90 122, 90 104, 66 92 C90 80, 98 80, 110 56 Z"
-            stroke="currentColor"
-            strokeWidth="1"
-          />
-          <circle cx="110" cy="108" r="9" stroke="currentColor" strokeWidth="1" />
-        </svg>
-
-        <div className="max-w-7xl mx-auto relative z-10">
-          {/* Header Row: Title left, emotional intro right */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center pb-10 md:pb-12">
-            <ScrollReveal className="lg:col-span-7">
-              <h2 className="text-3xl sm:text-4xl lg:text-[46px] font-extrabold uppercase leading-[1.12] tracking-[-0.025em] text-[#FFF8EC]">
+        <div className="relative z-10 mx-auto max-w-7xl">
+          <div className="grid grid-cols-1 items-end gap-5 border-b border-[#E6B85C]/30 pb-8 md:grid-cols-12 md:gap-10 md:pb-10">
+            <ScrollReveal className="md:col-span-7">
+              <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.22em] text-[#E6B85C]">
+                Những con số biết nói
+              </p>
+              <h2 className="max-w-[15ch] text-[clamp(2rem,4vw,3.35rem)] font-extrabold uppercase leading-[1.08] tracking-[-0.04em] text-[#FFF8EC]">
                 DẤU ẤN CỦA YÊU THƯƠNG
               </h2>
             </ScrollReveal>
-
-            <ScrollReveal delay={0.14} className="lg:col-span-5">
-              <p className="text-[15px] md:text-[15.5px] font-normal leading-[1.78] text-[#F5EBDD] max-w-[46ch] lg:ml-auto">
-                Mỗi con số là một dấu ấn, mỗi món quà là một lời gửi trao và mỗi hành trình là một câu chuyện đẹp về sự sẻ chia. Xuân Yêu Thương 2027 ghi lại những nỗ lực, tình cảm và sự đồng hành của tất cả những trái tim cùng hướng về Làng Châu.
+            <ScrollReveal delay={0.12} className="md:col-span-5">
+              <p className="max-w-[48ch] text-[13px] leading-[1.85] text-[#F5EBDD]/90 md:ml-auto md:text-[14px]">
+                Mỗi con số là một dấu ấn của sự chung sức. Từ những người lên đường đến từng phần quà được chuẩn bị, tất cả cùng làm nên hành trình sẻ chia tại Làng Châu.
               </p>
             </ScrollReveal>
           </div>
 
-          {/* Horizontal gold hairline expanding left to right */}
-          <motion.div
-            initial={prefersReduced ? false : { scaleX: 0, opacity: 0.4 }}
-            whileInView={{ scaleX: 1, opacity: 1 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
-            className="h-px w-full bg-gradient-to-r from-[#E6B85C]/55 via-[#E6B85C]/35 to-[#E6B85C]/15 origin-left"
-          />
-
-          {/* Four seamless stat columns directly on the deep crimson canvas */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-8 lg:gap-x-12 pt-12 md:pt-14">
+          <div className="grid grid-cols-1 gap-4 pt-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5 lg:pt-10">
             {impactStats.map((stat, idx) => (
-              <ScrollReveal key={stat.key} delay={idx * 0.1} className="h-full">
-                <div className="group h-full flex flex-col justify-between pb-7 border-b border-[#E6B85C]/32 transition-all duration-300 ease-out hover:border-[#E6B85C]/80">
-                  <div className="transition-transform duration-300 ease-out group-hover:-translate-y-1">
-                    <p className="text-[54px] sm:text-[58px] lg:text-[62px] font-extrabold text-[#E6B85C] leading-none mb-5 tracking-[-0.03em] transition-colors duration-300 group-hover:text-[#F4CE7A]">
-                      <AnimatedCounter
-                        value={stat.value}
-                        padDigits={stat.padDigits}
-                        suffixAfterComplete={stat.suffixAfterComplete}
-                        suffixClassName="text-[24px] sm:text-[26px] lg:text-[28px] font-extrabold tracking-[0.04em] ml-2.5 text-[#E6B85C] group-hover:text-[#F4CE7A]"
-                      />
-                    </p>
-                    <h3 className="text-[15px] md:text-base font-bold uppercase tracking-[0.06em] text-[#FFF8EC] mb-2.5">
-                      {stat.label}
-                    </h3>
-                    <p className="text-[13.5px] md:text-sm font-normal leading-[1.68] text-[#F5EBDD]/88 max-w-[30ch]">
-                      {stat.note}
-                    </p>
-                  </div>
-                </div>
+              <ScrollReveal key={stat.key} delay={idx * 0.08} className="h-full">
+                <article className="group relative flex h-full min-h-[220px] flex-col overflow-hidden rounded-[14px] border border-[#E6B85C]/25 bg-[#A32635]/65 p-6 shadow-[0_12px_28px_rgba(55,5,13,0.12)] transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#E6B85C]/65 hover:bg-[#AA2A39] hover:shadow-[0_18px_34px_rgba(55,5,13,0.2)] sm:p-7">
+                  <span aria-hidden="true" className="absolute right-5 top-5 h-8 w-8 rounded-full border border-[#E6B85C]/20 transition-transform duration-500 group-hover:scale-125 group-hover:border-[#E6B85C]/50" />
+                  <p className="relative mb-5 flex min-h-[66px] items-baseline text-[clamp(3.25rem,5vw,4.25rem)] font-extrabold leading-none tracking-[-0.055em] text-[#F0C66F] transition-colors duration-300 group-hover:text-[#FFE09A]">
+                    <AnimatedCounter
+                      value={stat.value}
+                      padDigits={stat.padDigits}
+                      suffixAfterComplete={stat.suffixAfterComplete}
+                      suffixClassName="ml-2 text-[19px] font-extrabold tracking-[0.04em] text-[#F0C66F] transition-colors duration-300 group-hover:text-[#FFE09A] sm:text-[21px]"
+                    />
+                  </p>
+                  <h3 className="text-[13px] font-bold uppercase leading-[1.5] tracking-[0.055em] text-[#FFF8EC] sm:text-[14px]">
+                    {stat.label}
+                  </h3>
+                  <p className="mt-3 text-[12px] leading-[1.75] text-[#F5EBDD]/85 sm:text-[12.5px]">
+                    {stat.note}
+                  </p>
+                  <span aria-hidden="true" className="mt-auto block h-px w-full translate-y-2 bg-gradient-to-r from-[#E6B85C]/55 to-transparent pt-0 opacity-70 transition-all duration-300 group-hover:translate-y-3 group-hover:opacity-100" />
+                </article>
               </ScrollReveal>
             ))}
           </div>
