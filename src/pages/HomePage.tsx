@@ -606,7 +606,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <button
                 type="button"
                 onClick={() => navigateTo('volunteers')}
-                className="group btn-accent text-xs tracking-[0.14em] uppercase whitespace-nowrap"
+                className="group btn-accent volunteer-cta rounded-full px-7 py-3 text-xs tracking-[0.12em] uppercase whitespace-nowrap"
               >
                 <span>Gặp gỡ đội ngũ tình nguyện viên</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
