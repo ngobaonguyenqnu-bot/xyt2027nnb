@@ -310,12 +310,12 @@ export function HomePage({ onNavigate }: HomePageProps) {
 
             <div className="mt-7 space-y-4 text-[14px] leading-[1.9] text-[#62574E] sm:mt-8 sm:text-[15px]">
               <ScrollReveal delay={0.16}>
-                <p>
+                <p className="text-justify">
                   Có những mùa xuân được nhớ bằng sắc hoa và ngày đoàn viên. Cũng có mùa xuân được dệt nên từ sự sẻ chia, từ những bàn tay chung sức và những tấm lòng hướng về cộng đồng.
                 </p>
               </ScrollReveal>
               <ScrollReveal delay={0.24}>
-                <p>
+                <p className="text-justify">
                   Xuân Yêu Thương 2027 mang những món quà cùng tình cảm chân thành đến với Làng Châu, xã Chư Krey, tỉnh Gia Lai – để yêu thương được trao đi và hơi ấm mùa xuân lan tỏa đến mọi người.
                 </p>
               </ScrollReveal>
