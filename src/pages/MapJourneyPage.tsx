@@ -417,9 +417,6 @@ export function MapJourneyPage() {
             </div>
             <div className="p-4 flex flex-col justify-between flex-1 space-y-5">
               <div className="space-y-3">
-                <p className="text-xs tracking-[0.18em] uppercase text-[#7A1622] font-semibold">
-                  Chặng {selectedStop.stepNumber} / 0{JOURNEY_STOPS.length}
-                </p>
                 <h2 className="font-serif text-2xl font-semibold text-[#231A17] leading-snug">
                   {selectedStop.title}
                 </h2>
