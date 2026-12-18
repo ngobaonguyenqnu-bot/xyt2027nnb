@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 import { useCampaign } from '../context/CampaignContext';
 import type { PageRoute, SponsorTier } from '../types/campaign';
-import { MEDIA_ASSETS } from '../data/seedData';
+import { MEDIA_ASSETS, VOLUNTEER_PROFILES } from '../data/seedData';
 import { BrocadeDivider, SafeImage } from '../components/CampaignVisuals';
 import {
   AnimatedCounter,
@@ -65,28 +65,7 @@ const ACTIVITY_PILLARS = [
   },
 ];
 
-const TEAM_HIGHLIGHTS = [
-  {
-    title: 'Ban Chủ nhiệm',
-    subtitle: 'Điều phối & giữ nhịp hành trình',
-    image: MEDIA_ASSETS.chuKreyLandscape,
-  },
-  {
-    title: 'Đội hình tình nguyện',
-    subtitle: '49 trái tim đồng lòng lên đường',
-    image: MEDIA_ASSETS.giftConvoy,
-  },
-  {
-    title: 'Công tác chuẩn bị',
-    subtitle: 'Gói ghém từng yêu thương nhỏ',
-    image: MEDIA_ASSETS.banhChung,
-  },
-  {
-    title: 'Khoảnh khắc gắn kết',
-    subtitle: 'Quây quần bên ánh lửa nhà rông',
-    image: MEDIA_ASSETS.culturalBonfire,
-  },
-];
+
 
 export function HomePage({ onNavigate }: HomePageProps) {
   const {
@@ -627,34 +606,41 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </ScrollReveal>
         </div>
 
-        {/* Team showcase strip */}
-        <div className="bg-[#520C15] border-t border-[#EED08E]/20">
-          <div className="max-w-7xl mx-auto px-6 py-12 grid grid-cols-2 lg:grid-cols-4 gap-5">
-            {TEAM_HIGHLIGHTS.map((item, i) => (
-              <ScrollReveal key={item.title} delay={i * 0.06}>
-                <button
-                  type="button"
-                  onClick={() => navigateTo('volunteers')}
-                  className="group w-full text-left block rounded-[14px] p-2 -m-2 transition-all duration-300 hover:-translate-y-1 hover:bg-[#FFF8EC]/5"
-                >
-                  <div className="overflow-hidden rounded-[12px] aspect-[4/3] bg-[#241714] mb-3 ring-1 ring-[#EED08E]/20">
-                    <SafeImage
-                      src={item.image}
-                      alt={item.title}
-                      className="w-full h-full object-cover rounded-[12px] transition-transform duration-500 group-hover:scale-105 opacity-92 group-hover:opacity-100"
-                    />
-                  </div>
-                  <p className="font-serif text-lg font-medium text-[#FFF8EC] group-hover:text-[#EED08E] transition-colors">
-                    {item.title}
-                  </p>
-                  <p className="text-xs text-[#FFF8EC]/72 mt-0.5">{item.subtitle}</p>
-                </button>
-              </ScrollReveal>
-            ))}
+        {/* Volunteer portrait marquee */}
+        <div className="overflow-hidden border-t border-[#EED08E]/20 bg-[#520C15] py-10 md:py-14">
+          <div className="mx-auto mb-8 max-w-7xl px-6 text-center">
+            <p className="mb-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-[#EED08E]">Những gương mặt phía sau hành trình</p>
+            <h3 className="font-sans text-2xl font-bold uppercase tracking-[-0.03em] text-[#FFF8EC] md:text-3xl">Mỗi trái tim – Một sắc màu yêu thương</h3>
+            <p className="mt-2 text-xs text-[#FFF8EC]/65">Chân dung các thành viên đồng hành cùng Xuân Yêu Thương 2027</p>
           </div>
-          <div className="max-w-7xl mx-auto px-6 pb-8 border-t border-[#FFF8EC]/10 pt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-[#EED08E]/80">
-            <span className="uppercase tracking-[0.16em]">Cơ cấu đội hình:</span>
-            <span className="text-[#FFF8EC]/85">Ban tổ chức và Tình nguyện viên</span>
+          <div className="volunteer-marquee group" aria-label="Danh sách gương mặt tình nguyện viên, chạy từ phải sang trái">
+            <div className={`volunteer-marquee__track ${prefersReduced ? 'volunteer-marquee__track--static' : ''}`}>
+              {[0, 1].map((copy) => (
+                <div className="volunteer-marquee__group" key={copy} aria-hidden={copy === 1}>
+                  {VOLUNTEER_PROFILES.map((member) => (
+                    <button
+                      type="button"
+                      key={`${copy}-${member.id}`}
+                      onClick={() => navigateTo('volunteers')}
+                      className="volunteer-person group/card"
+                      tabIndex={copy === 1 ? -1 : 0}
+                    >
+                      <span className="volunteer-person__portrait">
+                        <span className={`volunteer-person__monogram volunteer-person__monogram--${member.tone}`}>{member.initials}</span>
+                        <span className="volunteer-person__view">Xem hồ sơ <ArrowRight className="h-3 w-3" /></span>
+                      </span>
+                      <span className="volunteer-person__name">{member.fullName}</span>
+                      <span className="volunteer-person__role">{member.role}</span>
+                    </button>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="mx-auto mt-7 flex max-w-7xl items-center justify-center gap-2 px-6 text-[10px] uppercase tracking-[0.2em] text-[#EED08E]/75">
+            <span className="h-px w-8 bg-[#EED08E]/35" />
+            <span>Chạm vào từng gương mặt để tìm hiểu thêm</span>
+            <span className="h-px w-8 bg-[#EED08E]/35" />
           </div>
         </div>
       </section>
