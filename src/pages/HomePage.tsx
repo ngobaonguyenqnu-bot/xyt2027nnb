@@ -319,12 +319,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
 
           <div className="mx-auto flex w-full max-w-[650px] flex-col justify-center md:mx-0 md:py-2">
             <ScrollReveal delay={0.08}>
-              <div className="mb-5 flex items-center gap-3">
-                <span className="h-px w-9 bg-[#D9A441]" />
-                <p className="text-[10px] font-extrabold uppercase tracking-[0.23em] text-[#981E2D] sm:text-[11px]">
-                  Câu chuyện chương trình
-                </p>
-              </div>
               <h2 className="max-w-full font-extrabold uppercase leading-[1.08] tracking-[-0.045em]">
                 <span className="mb-2 block text-[clamp(1.35rem,2.1vw,1.85rem)] font-bold tracking-[0.015em] text-[#6B5144]">
                   MỘT MÙA XUÂN
