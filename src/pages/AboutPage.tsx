@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { ABOUT_VALUES, MEDIA_ASSETS } from '../data/seedData';
 import type { PageRoute } from '../types/campaign';
@@ -8,6 +9,31 @@ interface AboutPageProps {
 }
 
 export function AboutPage({ onNavigate }: AboutPageProps) {
+  const pageRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const root = pageRef.current;
+    if (!root) return;
+
+    const items = root.querySelectorAll<HTMLElement>('[data-reveal]');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach((item) => item.classList.add('is-visible'));
+      return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -48px 0px' });
+
+    items.forEach((item) => observer.observe(item));
+    return () => observer.disconnect();
+  }, []);
+
   const go = (p: PageRoute) => {
     onNavigate(p);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -26,7 +52,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       {/* Storytelling opening */}
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          <div className="lg:col-span-7 space-y-6 text-justify text-base md:text-[17px] leading-[1.85] text-[#3F342F]">
+          <div data-reveal className="lg:col-span-7 space-y-6 text-justify text-base md:text-[17px] leading-[1.85] text-[#3F342F]">
             <p className="text-left text-base md:text-lg tracking-[0.18em] uppercase text-[#7A1622] font-medium">
               Câu chuyện hình thành
             </p>
@@ -47,7 +73,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             </p>
           </div>
 
-          <aside className="lg:col-span-5 space-y-6">
+          <aside data-reveal className="lg:col-span-5 space-y-6">
             <figure>
               <div className="group aspect-[4/3] overflow-hidden rounded-[12px] bg-[#EBE4D7] border border-[#E6D7BC]/70 shadow-[0_6px_20px_rgba(36,23,20,0.06)]">
                 <SafeImage
@@ -87,7 +113,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       {/* Why Lang Chau */}
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-6 order-2 lg:order-1">
+          <div data-reveal className="lg:col-span-6 order-2 lg:order-1">
             <div className="group aspect-[16/10] overflow-hidden rounded-[14px] bg-[#EBE4D7] border border-[#E6D7BC]/70 shadow-[0_6px_20px_rgba(36,23,20,0.06)]">
               <SafeImage
                 src={MEDIA_ASSETS.banhChung}
@@ -98,7 +124,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             <p className="font-serif italic text-xs text-[#6A5D56] mt-2.5">
             </p>
           </div>
-          <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
+          <div data-reveal className="lg:col-span-6 order-1 lg:order-2 space-y-5">
             <p className="text-base md:text-lg tracking-[0.18em] uppercase text-[#244F38] font-medium">
               Vì sao là Làng Châu?
             </p>
@@ -118,7 +144,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       {/* Values 01 - 04 */}
       <section className="bg-[#F3ECE1] py-20 px-6">
         <div className="max-w-6xl mx-auto">
-          <div className="max-w-2xl mb-14">
+          <div data-reveal className="max-w-2xl mb-14">
             <p className="text-base md:text-lg tracking-[0.18em] uppercase text-[#7A1622] font-medium mb-3">
               Giá trị nhân văn
             </p>
@@ -129,7 +155,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-14 gap-y-12">
             {ABOUT_VALUES.map((val) => (
-              <div key={val.index} className="group rounded-2xl border border-[#E7D9C5] border-t-2 border-t-[#CBBBA5] bg-[#FFFDF8] p-6 pt-5 shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#D9A441] hover:border-t-[#8F1725] hover:bg-white hover:shadow-[0_14px_32px_rgba(82,12,21,0.10)]">
+              <div data-reveal key={val.index} className="group rounded-2xl border border-[#E7D9C5] border-t-2 border-t-[#CBBBA5] bg-[#FFFDF8] p-6 pt-5 shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#D9A441] hover:border-t-[#8F1725] hover:bg-white hover:shadow-[0_14px_32px_rgba(82,12,21,0.10)]">
                 <p className="font-serif text-sm text-[#7A1622] tracking-widest mb-2 transition-colors duration-300 group-hover:text-[#8F1725]">
                   {val.index}.
                 </p>
@@ -143,7 +169,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             ))}
           </div>
 
-          <div className="mt-16 pt-10 border-t border-[#D7C9B6] flex flex-wrap items-center justify-between gap-6">
+          <div data-reveal className="mt-16 pt-10 border-t border-[#D7C9B6] flex flex-wrap items-center justify-between gap-6">
             <div>
               <h3 className="font-serif text-2xl text-[#231A17]">
                 Sẵn sàng dõi theo tuyến đường đến Làng Châu?
