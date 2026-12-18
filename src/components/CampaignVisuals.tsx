@@ -136,7 +136,7 @@ export function PageHeroBanner({
         <p className="text-xs tracking-[0.2em] uppercase text-[#E5C773] font-medium mb-4">
           {kicker}
         </p>
-        <h1 className="font-serif text-4xl md:text-5xl font-semibold leading-tight max-w-3xl text-[#FBF8F3]">
+        <h1 className={`font-serif text-4xl md:text-5xl font-semibold leading-tight max-w-3xl text-[#FBF8F3] ${centered ? "mx-auto text-center" : ""}`}>
           {title}
         </h1>
         <p className={`mt-5 text-base md:text-lg text-[#F3ECE1]/90 leading-relaxed max-w-2xl ${centered ? 'mx-auto' : ''}`}>
