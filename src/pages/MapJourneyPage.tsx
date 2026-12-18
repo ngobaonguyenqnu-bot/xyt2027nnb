@@ -352,50 +352,6 @@ export function MapJourneyPage() {
         imageUrl={MEDIA_ASSETS.heroSpring}
       />
 
-      {/* Updated 2025 administrative map of Gia Lai */}
-      <section className="max-w-7xl mx-auto px-6 pt-12">
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-6">
-          <div>
-            <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#9B762D] mb-2">
-              Địa giới hành chính sau sắp xếp năm 2025
-            </p>
-            <h2 className="font-serif text-2xl md:text-3xl font-semibold text-[#3B0910]">
-              Bản đồ hành chính tỉnh Gia Lai mới
-            </h2>
-            <p className="mt-2 text-sm text-[#6A5D56]">
-              135 đơn vị hành chính cấp xã · 110 xã · 25 phường
-            </p>
-          </div>
-          <a
-            href="https://baogialai.com.vn/ban-do.html"
-            target="_blank"
-            rel="noreferrer"
-            className="text-sm font-semibold text-[#8F1725] underline underline-offset-4 hover:text-[#C62828]"
-          >
-            Tra cứu bản đồ 135 xã, phường
-          </a>
-        </div>
-        <figure className="overflow-hidden rounded-[18px] border border-[#E6D7BC] bg-white shadow-[0_8px_28px_rgba(36,23,20,0.07)]">
-          <a
-            href="https://cdn2.tuoitre.vn/471584752817336320/2025/6/23/ban-dogia-lai-17506810476841973904814.png"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Mở bản đồ hành chính tỉnh Gia Lai mới ở kích thước đầy đủ"
-          >
-            <img
-              src="https://cdn2.tuoitre.vn/471584752817336320/2025/6/23/ban-dogia-lai-17506810476841973904814.png"
-              alt="Bản đồ hành chính tỉnh Gia Lai sau sắp xếp năm 2025, gồm 135 đơn vị hành chính cấp xã"
-              loading="lazy"
-              className="block w-full h-auto object-contain"
-            />
-          </a>
-          <figcaption className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 px-4 py-3 border-t border-[#F0E7D9] text-xs text-[#786A60]">
-            <span>Bản đồ hành chính Gia Lai sau sắp xếp năm 2025 · Nguồn hình: Báo Tuổi Trẻ</span>
-            <span>Nghị quyết 1664/NQ-UBTVQH15</span>
-          </figcaption>
-        </figure>
-      </section>
-
       <section className="max-w-7xl mx-auto px-6 py-16">
         {/* Compact Route Summary Ribbon */}
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#E2D5C3] pb-5 mb-10 text-sm">
