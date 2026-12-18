@@ -301,10 +301,10 @@ export function HomePage({ onNavigate }: HomePageProps) {
         className="relative isolate overflow-hidden bg-[radial-gradient(ellipse_at_18%_42%,#F5EBD9_0%,#FFF8EC_52%,#FFF8EC_100%)] px-5 py-14 sm:px-7 sm:py-16 lg:px-10 lg:py-20"
       >
         <div aria-hidden="true" className="pointer-events-none absolute -left-28 top-1/2 h-72 w-72 -translate-y-1/2 rounded-full bg-[#D9A441]/[0.055] blur-3xl" />
-        <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-9 md:grid-cols-[1.06fr_0.94fr] md:gap-10 lg:gap-[clamp(3rem,5vw,5.5rem)]">
-          <ScrollReveal className="min-w-0">
-            <figure className="group relative">
-              <div className="relative aspect-[5/4] overflow-hidden rounded-[18px] bg-[#EDE1CE] shadow-[0_24px_60px_rgba(49,31,22,0.13)] ring-1 ring-[#7B5C3B]/10">
+        <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 items-stretch gap-9 md:grid-cols-[1.06fr_0.94fr] md:gap-10 lg:gap-[clamp(3rem,5vw,5.5rem)]">
+          <ScrollReveal className="h-full min-w-0">
+            <figure className="group relative h-full">
+              <div className="relative h-[340px] min-h-full overflow-hidden rounded-[18px] md:h-full md:min-h-[520px] bg-[#EDE1CE] shadow-[0_24px_60px_rgba(49,31,22,0.13)] ring-1 ring-[#7B5C3B]/10">
                 <SafeImage
                   src={MEDIA_ASSETS.chuKreyLandscape}
                   alt="Nhà rông và cảnh sắc mùa xuân tại Làng Châu, xã Chư Krey, tỉnh Gia Lai"
