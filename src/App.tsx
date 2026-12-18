@@ -14,6 +14,7 @@ import { MapJourneyPage } from './pages/MapJourneyPage';
 import { GalleryPage } from './pages/GalleryPage';
 import { ReflectionsPage } from './pages/ReflectionsPage';
 import { NewsPage } from './pages/NewsPage';
+import { BrandIdentityPage } from './pages/BrandIdentityPage';
 import { AdminPage } from './pages/AdminPage';
 
 const VALID_ROUTES: PageRoute[] = [
@@ -26,6 +27,7 @@ const VALID_ROUTES: PageRoute[] = [
   'gallery',
   'reflections',
   'news',
+  'brand',
   'admin',
 ];
 
@@ -65,6 +67,7 @@ function AppShell() {
         {currentPage === 'gallery' && <GalleryPage />}
         {currentPage === 'reflections' && <ReflectionsPage />}
         {currentPage === 'news' && <NewsPage />}
+        {currentPage === 'brand' && <BrandIdentityPage />}
         {currentPage === 'admin' && <AdminPage />}
       </main>
 
