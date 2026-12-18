@@ -445,13 +445,6 @@ export function MapJourneyPage() {
               className="w-full h-[460px] lg:h-[540px] rounded-[16px] border border-[#E6D7BC] bg-[#EFE5D3] overflow-hidden shadow-[0_6px_22px_rgba(36,23,20,0.06)]"
               aria-label="Bản đồ tương tác hành trình Xuân Yêu Thương 2027 đến Làng Châu, xã Chư Krey, Gia Lai"
             />
-            <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#6A5D56]">
-              <span>Điểm xanh lá: Tập trung (05:00)</span>
-              <span aria-hidden="true">·</span>
-              <span>Điểm vàng: Khởi hành (07:00)</span>
-              <span aria-hidden="true">·</span>
-              <span>Điểm đỏ đô: Làng Châu (11:00 dự kiến)</span>
-            </div>
           </div>
 
           <aside className="group lg:col-span-4 rounded-[16px] border border-[#E6D7BC] bg-[#FFFFFF] shadow-[0_6px_22px_rgba(36,23,20,0.05)] flex flex-col overflow-hidden p-3">
