@@ -20,9 +20,10 @@ export function ActivitiesPage() {
     <div>
       <PageHeroBanner
         kicker="Chương trình & hoạt động"
-        title="Từ những thùng quà chuẩn bị đến đêm lửa thiêng giữa buôn làng"
-        subtitle="Mỗi hoạt động đều được lên kế hoạch tỉ mỉ cùng địa phương nhằm mang lại giá trị thiết thực, an toàn và giàu cảm xúc cho người dân Làng Châu."
+        title="Từ những phần quà Tết đến những khoảnh khắc sẻ chia"
+        subtitle="Từ trao gửi quà Tết, mang niềm vui đến trẻ em đến những buổi giao lưu văn nghệ và sinh hoạt cộng đồng, mỗi hoạt động đều hướng đến sự sẻ chia chân thành và những giá trị thiết thực tại Làng Châu."
         imageUrl={MEDIA_ASSETS.childrenSmiles}
+        centered
       />
 
       <section className="max-w-6xl mx-auto px-6 py-16">
