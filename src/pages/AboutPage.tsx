@@ -27,7 +27,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div className="lg:col-span-7 space-y-6 text-justify text-base md:text-[17px] leading-[1.85] text-[#3F342F]">
-            <p className="text-left text-sm md:text-base tracking-[0.18em] uppercase text-[#7A1622] font-medium">
+            <p className="text-left text-base md:text-lg tracking-[0.18em] uppercase text-[#7A1622] font-medium">
               Câu chuyện hình thành
             </p>
             <h2 className="text-left font-serif text-3xl md:text-4xl font-semibold text-[#231A17] leading-tight">
@@ -99,7 +99,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             </p>
           </div>
           <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
-            <p className="text-xs tracking-[0.18em] uppercase text-[#244F38] font-medium">
+            <p className="text-base md:text-lg tracking-[0.18em] uppercase text-[#244F38] font-medium">
               Vì sao là Làng Châu?
             </p>
             <h2 className="font-serif text-3xl md:text-4xl font-semibold text-[#231A17] leading-tight">
@@ -119,7 +119,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       <section className="bg-[#F3ECE1] py-20 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="max-w-2xl mb-14">
-            <p className="text-xs tracking-[0.18em] uppercase text-[#7A1622] font-medium mb-3">
+            <p className="text-base md:text-lg tracking-[0.18em] uppercase text-[#7A1622] font-medium mb-3">
               Giá trị nhân văn
             </p>
             <h2 className="font-serif text-3xl md:text-4xl font-semibold text-[#231A17]">
