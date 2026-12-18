@@ -47,7 +47,7 @@ export function Footer({ onNavigate, flushTop = false }: FooterProps) {
             <h2 className="font-serif text-base font-medium text-[#E5C773]">
               Khám phá chương trình
             </h2>
-            <ul className="grid grid-cols-2 gap-y-2 gap-x-4 text-sm text-[#F3ECE1]/80">
+            <ul className="flex flex-col items-start gap-y-2 text-sm text-[#F3ECE1]/80">
               <li>
                 <button type="button" onClick={() => go('about')} className="hover:text-[#FBF8F3] transition-colors">
                   Giới thiệu
