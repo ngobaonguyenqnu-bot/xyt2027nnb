@@ -41,6 +41,7 @@ export function PartnersPage() {
         title="Chung tay mang một mùa xuân ấm áp và đủ đầy hơn đến Làng Châu"
         subtitle="Mỗi sự đồng hành của quý doanh nghiệp, tổ chức và mạnh thường quân đều là nhịp cầu đưa yêu thương vượt qua những cung đường Tây Nguyên."
         imageUrl={MEDIA_ASSETS.heroSpring}
+        centered
       />
 
       {/* Open letter */}
