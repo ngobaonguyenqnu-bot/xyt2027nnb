@@ -599,8 +599,16 @@ export function HomePage({ onNavigate }: HomePageProps) {
           </ParallaxBackdrop>
 
           <ScrollReveal className="relative z-10 max-w-4xl mx-auto text-center space-y-6">
-            <h2 className="font-serif text-3xl md:text-5xl font-semibold uppercase tracking-tight leading-tight text-[#FFF8EC]">
-              Những trái tim cùng chung nhịp đập
+            <h2 className="font-sans text-center uppercase leading-[1.12]">
+              <span className="block text-[clamp(0.9rem,1.7vw,1.2rem)] font-semibold tracking-[0.28em] text-[#EED08E]">
+                NHỮNG TRÁI TIM
+              </span>
+              <span className="mt-3 block text-[clamp(2rem,5.2vw,4.25rem)] font-extrabold tracking-[-0.045em] text-[#FFF8EC]">
+                CÙNG CHUNG
+              </span>
+              <span className="mt-1 block text-[clamp(2rem,5.2vw,4.25rem)] font-extrabold tracking-[-0.045em] text-[#EED08E]">
+                NHỊP ĐẬP
+              </span>
             </h2>
             <BrocadeDivider tone="dark" className="max-w-xs mx-auto" />
             <blockquote className="font-serif italic text-xl md:text-2xl text-[#FFF8EC]/92 leading-relaxed max-w-3xl mx-auto">
