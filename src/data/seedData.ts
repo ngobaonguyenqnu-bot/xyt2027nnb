@@ -1119,22 +1119,22 @@ export const SEED_NEWS: NewsArticle[] = [
 export const ABOUT_VALUES = [
   {
     index: '01',
-    title: 'Chân thành trong từng hành động',
-    description: 'Mỗi phần quà và hoạt động đều xuất phát từ khảo sát thực tế nhu cầu của bà con Làng Châu, không phô trương, không hình thức.',
+    title: 'Thấu hiểu trước khi sẻ chia',
+    description: 'Mỗi hoạt động bắt đầu từ việc lắng nghe, tìm hiểu đời sống và những nhu cầu thiết thực của người dân địa phương. Sự sẻ chia chỉ thật sự ý nghĩa khi được trao đi đúng lúc, đúng điều bà con cần.',
   },
   {
     index: '02',
-    title: 'Minh bạch và bền vững',
-    description: 'Mọi nguồn lực từ mạnh thường quân được thống kê rõ ràng, trao tận tay hộ dân và báo cáo công khai sau khi khép lại hành trình.',
+    title: 'Trách nhiệm trong từng đóng góp',
+    description: 'Mỗi nguồn lực đồng hành đều được trân trọng, tiếp nhận và sử dụng đúng mục đích. Chúng tôi đề cao sự rõ ràng trong quá trình chuẩn bị, tổ chức và thông tin về kết quả chương trình.',
   },
   {
     index: '03',
-    title: 'Kết nối trái tim tuổi trẻ',
-    description: 'Tạo nên không gian để các thế hệ tình nguyện viên học cách lắng nghe, trưởng thành và lan tỏa điều tử tế lâu dài.',
+    title: 'Kết nối bằng trái tim tuổi trẻ',
+    description: 'Xuân Yêu Thương là nơi những người trẻ cùng chung sức, sẻ chia trách nhiệm và học cách cho đi. Qua mỗi hành trình, tình bạn được bồi đắp, tinh thần tình nguyện được lan tỏa và những kết nối đẹp tiếp tục được nối dài.',
   },
   {
     index: '04',
-    title: 'Tôn trọng bản sắc Tây Nguyên',
-    description: 'Hòa mình vào không gian văn hóa Nhà rông, cồng chiêng và nếp sống mộc mạc của cộng đồng địa phương xã Chư Krey.',
+    title: 'Trân trọng bản sắc địa phương',
+    description: 'Mỗi hoạt động tại Làng Châu được thực hiện trên tinh thần tôn trọng phong tục, văn hóa và nếp sống của cộng đồng người Ba Na; cùng gặp gỡ, giao lưu và sẻ chia trong sự chân thành, bình đẳng.',
   },
 ];
