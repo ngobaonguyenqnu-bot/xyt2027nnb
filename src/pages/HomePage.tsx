@@ -494,19 +494,27 @@ export function HomePage({ onNavigate }: HomePageProps) {
       <section className="relative overflow-hidden bg-[#FFFCF6] px-6 py-20 md:py-24 lg:py-28">
         <div className="pointer-events-none absolute -left-28 top-24 h-72 w-72 rounded-full bg-[#F2E7D5]/55 blur-3xl" />
         <div className="relative mx-auto max-w-7xl">
-          <ScrollReveal className="mb-10 grid grid-cols-1 gap-6 md:mb-14 md:grid-cols-12 md:items-end">
-            <div className="md:col-span-8">
-              <h2 className="max-w-3xl font-sans text-[#3B0910]">
-                <span className="mb-3 block text-[clamp(0.85rem,1.25vw,1.05rem)] font-bold uppercase leading-none tracking-[0.24em] text-[#9A713B]">
+          <ScrollReveal className="mb-10 md:mb-14">
+            <div className="mx-auto flex max-w-5xl flex-col items-center text-center">
+              <div className="mb-5 flex items-center gap-3">
+                <span className="h-px w-10 bg-[#C99A52]" />
+                <span className="text-[10px] font-bold uppercase tracking-[0.32em] text-[#9A713B] sm:text-xs">
+                  NHỮNG ĐIỀU TỬ TẾ ĐƯỢC GỬI TRAO
+                </span>
+                <span className="h-px w-10 bg-[#C99A52]" />
+              </div>
+              <h2 className="font-sans uppercase leading-[0.98] tracking-[-0.055em]">
+                <span className="block text-[clamp(1.5rem,3.2vw,2.65rem)] font-semibold tracking-[0.015em] text-[#6B5144]">
                   MỖI HOẠT ĐỘNG
                 </span>
-                <span className="block text-[clamp(2.15rem,4.35vw,3.9rem)] font-bold uppercase leading-[1.08] tracking-[-0.055em]">
+                <span className="mt-2 block text-[clamp(2.35rem,5.6vw,5rem)] font-extrabold text-[#3B0910]">
                   MỘT NIỀM VUI
-                  <span className="mt-1 block font-medium tracking-[-0.035em] text-[#A51F32]">ĐƯỢC TRAO</span>
+                </span>
+                <span className="mt-2 block font-serif text-[clamp(2rem,4.6vw,4.1rem)] font-medium italic tracking-[-0.035em] text-[#A51F32]">
+                  ĐƯỢC TRAO
                 </span>
               </h2>
-            </div>
-            <div className="md:col-span-4 md:pb-1">
+              <span className="mt-6 h-[3px] w-16 rounded-full bg-[#C99A52]" />
             </div>
           </ScrollReveal>
 
