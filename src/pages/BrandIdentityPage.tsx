@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDownToLine, Check, Circle, Flower2, Heart, Palette, Sparkles, Type } from 'lucide-react';
+import { ArrowDownToLine, Check, Circle, Flower2, Heart, Sparkles, Type } from 'lucide-react';
 
 const COLORS = [
   { name: 'Đỏ son chủ đạo', hex: '#8F1725', use: 'Màu nhận diện chính, tiêu đề nổi bật, nền nhấn.' },
