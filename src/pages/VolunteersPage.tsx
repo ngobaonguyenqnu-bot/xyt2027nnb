@@ -21,8 +21,8 @@ export function VolunteersPage() {
     <div>
       <PageHeroBanner
         kicker="Đội ngũ tình nguyện viên"
-        title="68 trái tim trẻ cùng chung một chuyến xe về Làng Châu"
-        subtitle="Những con người bình dị từ nhiều ban chuyên môn, cùng góp sức, góp thời gian và tình cảm để mùa xuân 2027 thêm ấm áp."
+        title="49 gương mặt cùng chung một chuyến xe về Làng Châu"
+        subtitle="49 thành viên và tình nguyện viên, đến từ nhiều ngành học khác nhau, cùng góp sức viết nên mùa xuân ấm áp tại Làng Châu."
         imageUrl={MEDIA_ASSETS.giftConvoy}
       />
 
@@ -141,21 +141,13 @@ export function VolunteersPage() {
                     <p className="text-xs font-medium text-[#7A1622] mt-0.5">
                       {member.role}
                     </p>
-                    <p className="text-xs text-[#6A5D56] mt-0.5">
-                      {member.yearsActive}
-                    </p>
+                    <p className="text-xs text-[#6A5D56] mt-0.5">{member.major}</p>
                   </div>
                 </div>
-                <p className="text-xs text-[#6A5D56] mb-3">{member.team}</p>
-                <p className="text-sm leading-relaxed text-[#3F342F]">
-                  {member.duty}
-                </p>
+                
+                
               </div>
-              <div className="mt-5 pt-4 border-t border-[#EAE0D2]">
-                <p className="font-serif italic text-xs text-[#5A4E47] leading-relaxed">
-                  “{member.memory}”
-                </p>
-              </div>
+              
             </article>
           ))}
         </div>
