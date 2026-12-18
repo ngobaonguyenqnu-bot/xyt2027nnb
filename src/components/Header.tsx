@@ -50,7 +50,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
       }`}
     >
       <div
-        className={`max-w-[1440px] mx-auto px-4 lg:px-6 xl:px-8 flex items-center justify-between gap-4 transition-all duration-300 ${
+        className={`max-w-[1600px] mx-auto px-4 lg:px-8 xl:px-10 flex items-center justify-between gap-4 transition-all duration-300 ${
           scrolled ? 'h-[60px]' : 'h-[72px]'
         }`}
       >
@@ -79,7 +79,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
         {/* Zone 2: All 9 navigation tabs spread evenly toward the left for balanced spacing */}
         <nav
           aria-label="Điều hướng chính"
-          className="hidden lg:flex flex-1 items-center justify-between lg:ml-8 xl:ml-12 gap-2 xl:gap-4"
+          className="hidden lg:flex flex-1 items-center justify-between lg:ml-10 xl:ml-14 gap-3 xl:gap-5"
         >
           {NAV_ITEMS.map((item) => {
             const active = currentPage === item.id;
