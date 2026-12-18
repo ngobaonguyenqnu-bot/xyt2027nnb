@@ -109,10 +109,14 @@ function createShuttleIcon(angleDeg: number): L.DivIcon {
     className: 'custom-journey-shuttle',
     html: `<div class="journey-shuttle-wrap">
       <span class="journey-shuttle-halo"></span>
-      <div class="journey-shuttle-badge" style="transform: rotate(${angleDeg.toFixed(1)}deg);">
-        <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-          <path d="M2 6H9.5M9.5 6L6.2 2.7M9.5 6L6.2 9.3" stroke="#FFF8EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+      <div class="journey-shuttle-badge" aria-label="Logo CLB Tình nguyện Những Người Bạn">
+        <img
+          src="/assets/aistudio/LOGO__2__c02c105b.png"
+          alt=""
+          width="18"
+          height="18"
+          style="width:18px;height:18px;object-fit:contain;border-radius:9999px;"
+        />
       </div>
     </div>`,
     iconSize: [28, 28],
