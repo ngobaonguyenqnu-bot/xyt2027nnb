@@ -96,7 +96,6 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               />
             </div>
             <p className="font-serif italic text-xs text-[#6A5D56] mt-2.5">
-              Fig. 02 – Khoảnh khắc tình nguyện viên cùng các cụ già chuẩn bị bánh chưng xanh đón Tết.
             </p>
           </div>
           <div className="lg:col-span-6 order-1 lg:order-2 space-y-5">
