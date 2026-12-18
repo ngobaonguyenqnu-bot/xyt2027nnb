@@ -8,6 +8,7 @@ export type PageRoute =
   | 'gallery'
   | 'reflections'
   | 'news'
+  | 'brand'
   | 'admin';
 
 export type SponsorTier = 'kim_cuong' | 'vang' | 'bac' | 'dong' | 'bao_tro';
