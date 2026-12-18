@@ -400,7 +400,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <article className="group relative flex h-full min-h-[250px] flex-col overflow-hidden rounded-[20px] border border-[#E7D9C5] bg-[#FFFCF6] p-6 shadow-[0_8px_28px_rgba(73,48,30,0.045)] transition-all duration-500 hover:-translate-y-2 hover:border-[#C6A66A]/70 hover:shadow-[0_18px_38px_rgba(73,48,30,0.10)] md:p-7">
                   <span className="absolute inset-x-0 top-0 h-[3px] origin-left scale-x-100 bg-gradient-to-r from-[#981E2D] via-[#C6A66A] to-transparent transition-transform duration-500 group-hover:scale-x-0" />
                   <div className="mb-8 flex items-center justify-between">
-                    <span className="text-[10px] font-bold tracking-[0.2em] text-[#A99A88]">0{idx + 1}</span>
                     <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#E8DCCB] text-[10px] font-semibold text-[#A98A54] transition-all duration-500 group-hover:border-[#981E2D] group-hover:bg-[#981E2D] group-hover:text-white">
                       ↗
                     </span>
@@ -426,9 +425,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </ScrollReveal>
             ))}
           </div>
-          <p className="mt-7 text-center text-[10px] tracking-[0.08em] text-[#9A8A7A]">
-            XUÂN YÊU THƯƠNG 2027 · LÀNG CHÂU, GIA LAI
-          </p>
         </div>
       </section>
 
