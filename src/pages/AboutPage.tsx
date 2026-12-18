@@ -17,7 +17,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
     <div>
       <PageHeroBanner
         kicker="Giới thiệu chương trình"
-        title="Chở Xuân về Làng Châu – Hành trình của sự sẻ chia chân thành"
+        title="Chở Xuân về Làng Châu"
         subtitle="Mỗi mùa xuân đi qua là một lần chúng tôi chọn lên đường, để những điều tử tế của tuổi trẻ chạm đến những vùng đất bình yên còn nhiều khó khăn."
         imageUrl={MEDIA_ASSETS.chuKreyLandscape}
         centered
