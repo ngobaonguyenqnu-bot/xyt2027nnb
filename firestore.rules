@@ -1,0 +1,286 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'ngobaonguyen.qnu@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidOptionalUrl(data, key) {
+      return !(key in data) || (data[key] is string && data[key].size() <= 500);
+    }
+
+    function isValidCampaignSettings(data) {
+      return data.keys().hasAll([
+          'programName', 'themeTitle', 'heroTagline', 'heroImageUrl',
+          'volunteersCount', 'householdsCount', 'giftPackagesCount',
+          'activitiesCount', 'updatedAt', 'updatedBy'
+        ])
+        && data.keys().hasOnly([
+          'programName', 'themeTitle', 'heroTagline', 'heroImageUrl', 'heroIntro',
+          'volunteersCount', 'householdsCount', 'giftPackagesCount', 'activitiesCount',
+          'eventDateRange', 'locationLabel', 'updatedAt', 'updatedBy'
+        ])
+        && isValidString(data.programName, 2, 120)
+        && isValidString(data.themeTitle, 2, 140)
+        && isValidString(data.heroTagline, 5, 240)
+        && isValidString(data.heroImageUrl, 1, 500)
+        && (!('heroIntro' in data) || isValidString(data.heroIntro, 0, 600))
+        && (!('eventDateRange' in data) || isValidString(data.eventDateRange, 0, 100))
+        && (!('locationLabel' in data) || isValidString(data.locationLabel, 0, 180))
+        && data.volunteersCount is int && data.volunteersCount >= 0 && data.volunteersCount <= 100000
+        && data.householdsCount is int && data.householdsCount >= 0 && data.householdsCount <= 100000
+        && data.giftPackagesCount is int && data.giftPackagesCount >= 0 && data.giftPackagesCount <= 500000
+        && data.activitiesCount is int && data.activitiesCount >= 0 && data.activitiesCount <= 1000
+        && isValidString(data.updatedAt, 1, 60)
+        && isValidString(data.updatedBy, 1, 128);
+    }
+
+    function isValidNewsArticle(data) {
+      return data.keys().hasAll([
+          'title', 'category', 'excerpt', 'content',
+          'dateLabel', 'authorName', 'imageUrl', 'published',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'title', 'category', 'excerpt', 'content',
+          'dateLabel', 'authorName', 'imageUrl', 'featured',
+          'published', 'createdAt', 'updatedAt'
+        ])
+        && isValidString(data.title, 4, 180)
+        && data.category in ['Thông báo', 'Tin tức hoạt động', 'Câu chuyện thiện nguyện', 'Dấu mốc', 'Tri ân']
+        && isValidString(data.excerpt, 10, 400)
+        && isValidString(data.content, 20, 6000)
+        && isValidString(data.dateLabel, 4, 40)
+        && isValidString(data.authorName, 2, 100)
+        && isValidString(data.imageUrl, 1, 500)
+        && (!('featured' in data) || data.featured is bool)
+        && data.published is bool
+        && isValidString(data.createdAt, 1, 60)
+        && isValidString(data.updatedAt, 1, 60);
+    }
+
+    function isValidProgramActivity(data) {
+      return data.keys().hasAll([
+          'title', 'category', 'schedule', 'location',
+          'description', 'imageUrl', 'sortOrder', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'title', 'category', 'schedule', 'location',
+          'description', 'imageUrl', 'sortOrder', 'updatedAt'
+        ])
+        && isValidString(data.title, 3, 160)
+        && isValidString(data.category, 2, 100)
+        && isValidString(data.schedule, 2, 100)
+        && isValidString(data.location, 2, 160)
+        && isValidString(data.description, 10, 1500)
+        && isValidString(data.imageUrl, 1, 500)
+        && data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && isValidString(data.updatedAt, 1, 60);
+    }
+
+    function isValidSponsorPartner(data) {
+      return data.keys().hasAll([
+          'name', 'tier', 'contribution', 'monogram', 'sortOrder', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'name', 'tier', 'contribution', 'monogram', 'website', 'sortOrder', 'updatedAt'
+        ])
+        && isValidString(data.name, 2, 160)
+        && data.tier in ['kim_cuong', 'vang', 'bac', 'dong', 'bao_tro']
+        && isValidString(data.contribution, 2, 240)
+        && isValidString(data.monogram, 1, 8)
+        && isValidOptionalUrl(data, 'website')
+        && data.sortOrder is int && data.sortOrder >= 0 && data.sortOrder <= 1000
+        && isValidString(data.updatedAt, 1, 60);
+    }
+
+    function isValidGalleryMedia(data) {
+      return data.keys().hasAll([
+          'title', 'category', 'type', 'url', 'thumbnailUrl', 'caption', 'aspect', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'title', 'category', 'type', 'url', 'thumbnailUrl', 'caption',
+          'locationLabel', 'dateLabel', 'aspect', 'updatedAt'
+        ])
+        && isValidString(data.title, 2, 140)
+        && isValidString(data.category, 2, 80)
+        && data.type in ['image', 'video']
+        && isValidString(data.url, 1, 500)
+        && isValidString(data.thumbnailUrl, 1, 500)
+        && isValidString(data.caption, 4, 400)
+        && (!('locationLabel' in data) || isValidString(data.locationLabel, 0, 120))
+        && (!('dateLabel' in data) || isValidString(data.dateLabel, 0, 40))
+        && data.aspect in ['wide', 'tall', 'square']
+        && isValidString(data.updatedAt, 1, 60);
+    }
+
+    function isValidVolunteerReflection(data) {
+      return data.keys().hasAll([
+          'authorName', 'teamName', 'title', 'quote', 'content',
+          'status', 'authorUid', 'submittedAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'authorName', 'teamName', 'roleTitle', 'title', 'quote', 'content',
+          'imageUrl', 'status', 'authorUid', 'submittedAt', 'updatedAt'
+        ])
+        && isValidString(data.authorName, 2, 100)
+        && isValidString(data.teamName, 2, 100)
+        && (!('roleTitle' in data) || isValidString(data.roleTitle, 0, 100))
+        && isValidString(data.title, 4, 160)
+        && isValidString(data.quote, 10, 360)
+        && isValidString(data.content, 20, 3000)
+        && isValidOptionalUrl(data, 'imageUrl')
+        && data.status in ['pending', 'approved', 'rejected']
+        && isValidString(data.authorUid, 1, 128)
+        && isValidString(data.submittedAt, 1, 60)
+        && isValidString(data.updatedAt, 1, 60);
+    }
+
+    // Admin registry (read self only; server/console managed)
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && isSignedIn() && request.auth.uid == adminId;
+      allow list, write: if false;
+    }
+
+    // Campaign hero banner & live statistics
+    match /settings/{docId} {
+      allow get: if isValidId(docId) && docId == 'campaign';
+      allow list: if false;
+      allow create: if isValidId(docId) && docId == 'campaign'
+        && isAdmin()
+        && isValidCampaignSettings(incoming())
+        && incoming().updatedBy == request.auth.uid;
+      allow update: if isValidId(docId) && docId == 'campaign'
+        && isValidCampaignSettings(incoming())
+        && isAdmin()
+        && incoming().updatedBy == request.auth.uid
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'programName', 'themeTitle', 'heroTagline', 'heroImageUrl', 'heroIntro',
+          'volunteersCount', 'householdsCount', 'giftPackagesCount', 'activitiesCount',
+          'eventDateRange', 'locationLabel', 'updatedAt', 'updatedBy'
+        ]);
+      allow delete: if false;
+    }
+
+    // News articles & announcements
+    match /news/{newsId} {
+      allow get: if isValidId(newsId) && (existing().published == true || isAdmin());
+      allow list: if existing().published == true || isAdmin();
+      allow create: if isValidId(newsId) && isAdmin() && isValidNewsArticle(incoming());
+      allow update: if isValidId(newsId) && isValidNewsArticle(incoming()) && isAdmin()
+        && incoming().createdAt == existing().createdAt
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'category', 'excerpt', 'content', 'dateLabel',
+          'authorName', 'imageUrl', 'featured', 'published', 'updatedAt'
+        ]);
+      allow delete: if isValidId(newsId) && isAdmin();
+    }
+
+    // Program activities
+    match /activities/{activityId} {
+      allow get: if isValidId(activityId);
+      allow list: if true;
+      allow create: if isValidId(activityId) && isAdmin() && isValidProgramActivity(incoming());
+      allow update: if isValidId(activityId) && isValidProgramActivity(incoming()) && isAdmin()
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'category', 'schedule', 'location',
+          'description', 'imageUrl', 'sortOrder', 'updatedAt'
+        ]);
+      allow delete: if isValidId(activityId) && isAdmin();
+    }
+
+    // Sponsors & partner organizations
+    match /sponsors/{sponsorId} {
+      allow get: if isValidId(sponsorId);
+      allow list: if true;
+      allow create: if isValidId(sponsorId) && isAdmin() && isValidSponsorPartner(incoming());
+      allow update: if isValidId(sponsorId) && isValidSponsorPartner(incoming()) && isAdmin()
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'tier', 'contribution', 'monogram', 'website', 'sortOrder', 'updatedAt'
+        ]);
+      allow delete: if isValidId(sponsorId) && isAdmin();
+    }
+
+    // Gallery photography & video archive
+    match /gallery/{itemId} {
+      allow get: if isValidId(itemId);
+      allow list: if true;
+      allow create: if isValidId(itemId) && isAdmin() && isValidGalleryMedia(incoming());
+      allow update: if isValidId(itemId) && isValidGalleryMedia(incoming()) && isAdmin()
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'category', 'type', 'url', 'thumbnailUrl', 'caption',
+          'locationLabel', 'dateLabel', 'aspect', 'updatedAt'
+        ]);
+      allow delete: if isValidId(itemId) && isAdmin();
+    }
+
+    // Volunteer reflections ("Những trái tim kể chuyện")
+    match /reflections/{reflectionId} {
+      allow get: if isValidId(reflectionId) && (
+        existing().status == 'approved' ||
+        (isSignedIn() && existing().authorUid == request.auth.uid) ||
+        isAdmin()
+      );
+      allow list: if existing().status == 'approved'
+        || (isSignedIn() && existing().authorUid == request.auth.uid)
+        || isAdmin();
+      allow create: if isValidId(reflectionId)
+        && isVerified()
+        && isValidVolunteerReflection(incoming())
+        && incoming().authorUid == request.auth.uid
+        && (incoming().status == 'pending' || isAdmin());
+      allow update: if isValidId(reflectionId)
+        && isValidVolunteerReflection(incoming())
+        && incoming().authorUid == existing().authorUid
+        && incoming().submittedAt == existing().submittedAt
+        && (
+          (isAdmin() && incoming().diff(existing()).affectedKeys().hasOnly([
+            'authorName', 'teamName', 'roleTitle', 'title', 'quote',
+            'content', 'imageUrl', 'status', 'updatedAt'
+          ])) ||
+          (isVerified()
+            && existing().authorUid == request.auth.uid
+            && existing().status == 'pending'
+            && incoming().status == 'pending'
+            && incoming().diff(existing()).affectedKeys().hasOnly([
+              'authorName', 'teamName', 'roleTitle', 'title', 'quote',
+              'content', 'imageUrl', 'updatedAt'
+            ]))
+        );
+      allow delete: if isValidId(reflectionId) && isAdmin();
+    }
+  }
+}

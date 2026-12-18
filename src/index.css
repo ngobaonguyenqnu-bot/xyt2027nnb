@@ -1,0 +1,435 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-serif: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-mono: "Be Vietnam Pro", system-ui, sans-serif;
+
+  /* Official Xuân Yêu Thương 2027 Redesign Palette */
+  --color-crimson-deep: #8F1725;
+  --color-crimson-tet: #C62828;
+  --color-crimson-ink: #520C15;
+  --color-gold-spring: #D9A441;
+  --color-gold-soft: #EED08E;
+  --color-cream-canvas: #FFF8EC;
+  --color-cream-warm: #F6ECDA;
+  --color-cream-border: #E6D7BC;
+  --color-forest-highland: #536B43;
+  --color-ink-espresso: #241714;
+  --color-ink-muted: #695A52;
+  /* Unified Soft Corner Radius System */
+  --radius-btn: 10px;
+  --radius-btn-sm: 8px;
+  --radius-img: 12px;
+  --radius-banner: 18px;
+  --radius-card: 14px;
+  --radius-panel: 16px;
+}
+
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  textarea,
+  select {
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream-canvas);
+    color: var(--color-ink-espresso);
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #C62828;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* Standard Button Physics: 10px radius, Be Vietnam Pro 600, smooth 240ms hover & subtle press scale */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.72rem 1.75rem;
+    border-radius: var(--radius-btn);
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    font-weight: 600;
+    background-color: #8F1725;
+    color: #FFFFFF;
+    transition: background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background-color: #C62828;
+    box-shadow: 0 8px 20px rgba(143, 23, 37, 0.18);
+  }
+  .btn-primary:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  .btn-accent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.72rem 1.75rem;
+    border-radius: var(--radius-btn);
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    font-weight: 600;
+    background-color: #D9A441;
+    color: #3B0910;
+    transition: background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-accent:hover:not(:disabled) {
+    background-color: #EED08E;
+    box-shadow: 0 8px 20px rgba(217, 164, 65, 0.24);
+  }
+  .btn-accent:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  .btn-outline-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.72rem 1.7rem;
+    border-radius: var(--radius-btn);
+    font-family: "Be Vietnam Pro", system-ui, sans-serif;
+    font-weight: 600;
+    border: 1px solid rgba(238, 208, 142, 0.72);
+    color: #FFF8EC;
+    background-color: transparent;
+    transition: background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-outline-light:hover:not(:disabled) {
+    border-color: #D9A441;
+    background-color: rgba(217, 164, 65, 0.16);
+  }
+  .btn-outline-light:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  .btn-press {
+    transition: background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .btn-press:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  /* Soft Editorial Card Surface: 14px radius, hairline border, gentle lift on hover */
+  .card-soft {
+    border-radius: var(--radius-card);
+    border: 1px solid #E6D7BC;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 14px rgba(36, 23, 20, 0.04);
+    transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .card-soft:hover {
+    transform: translateY(-4px);
+    border-color: rgba(217, 164, 65, 0.72);
+    box-shadow: 0 14px 32px rgba(36, 23, 20, 0.09);
+  }
+}
+
+/* Editorial drop cap for Spring Story lead paragraph */
+.editorial-drop-cap::first-letter {
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  font-size: 3.1rem;
+  font-weight: 800;
+  line-height: 0.9;
+  float: left;
+  margin-right: 0.6rem;
+  margin-top: 0.18rem;
+  color: #8F1725;
+}
+
+/* Subtle drifting golden hoa mai blossoms (Vietnamese Tet, NOT snow) */
+@keyframes mai-petal-drift {
+  0% {
+    transform: translate3d(0, -12%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.65;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(46px, 108vh, 0) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+@keyframes gold-spark-float {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(0.85);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate3d(-10px, -18px, 0) scale(1.18);
+    opacity: 0.6;
+  }
+}
+
+@keyframes scroll-cue-pulse {
+  0% {
+    transform: scaleY(0.25);
+    transform-origin: top;
+    opacity: 0.35;
+  }
+  50% {
+    transform: scaleY(1);
+    transform-origin: top;
+    opacity: 0.95;
+  }
+  100% {
+    transform: scaleY(0.25);
+    transform-origin: bottom;
+    opacity: 0.35;
+  }
+}
+
+@keyframes spring-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-spring-in {
+  animation: spring-fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.petal-drift {
+  animation-name: mai-petal-drift;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+.gold-spark {
+  animation-name: gold-spark-float;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+.scroll-cue-line {
+  animation: scroll-cue-pulse 2.4s ease-in-out infinite;
+}
+
+/* Leaflet map harmonization with warm cream & crimson editorial theme */
+.leaflet-container {
+  font-family: var(--font-sans) !important;
+  background-color: #EFE5D3 !important;
+  z-index: 10;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  box-shadow: 0 10px 28px rgba(36, 23, 20, 0.14) !important;
+  border: 1px solid #E6D7BC;
+  background-color: #FFF8EC !important;
+  color: #241714 !important;
+}
+
+.leaflet-popup-tip {
+  background-color: #FFF8EC !important;
+}
+
+/* Warm editorial toning for OpenStreetMap tiles to harmonize with cream & crimson palette */
+.journey-map-tiles {
+  filter: saturate(0.84) sepia(0.1) contrast(1.02) brightness(1.01);
+}
+
+/* Animated flowing route dashes moving Quy Nhơn → Làng Châu */
+@keyframes journey-dash-flow {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@keyframes journey-dash-flow-gold {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+.journey-route-flow {
+  stroke-linecap: round;
+  animation: journey-dash-flow 1.45s linear infinite;
+}
+
+.journey-route-flow-gold {
+  stroke-linecap: round;
+  animation: journey-dash-flow-gold 1.65s linear infinite;
+}
+
+/* Pulsing radar/ripple rings for journey map pins */
+@keyframes journey-pin-ripple {
+  0% {
+    transform: translate(-50%, -50%) scale(0.7);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.45);
+    opacity: 0;
+  }
+}
+
+.journey-pin-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+
+.journey-pin-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 9999px;
+  pointer-events: none;
+  animation: journey-pin-ripple 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.journey-pin-ring--delayed {
+  animation-delay: 1.2s;
+}
+
+.journey-pin-core {
+  position: relative;
+  z-index: 2;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 240ms ease;
+}
+
+.journey-pin-wrap:hover .journey-pin-core {
+  transform: scale(1.16);
+}
+
+.journey-pin-wrap--active .journey-pin-core {
+  transform: scale(1.18);
+  box-shadow: 0 0 0 4px rgba(217, 164, 65, 0.55), 0 4px 14px rgba(143, 23, 37, 0.35);
+}
+
+/* Moving convoy beacon gliding along the route */
+.journey-shuttle-wrap {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.journey-shuttle-halo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: rgba(217, 164, 65, 0.38);
+  animation: journey-pin-ripple 1.8s ease-out infinite;
+}
+
+.journey-shuttle-badge {
+  position: relative;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #8F1725;
+  border: 2px solid #FFF8EC;
+  box-shadow: 0 3px 10px rgba(82, 12, 21, 0.42);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Editorial tooltip style matching cream/crimson theme */
+.leaflet-tooltip.journey-tooltip {
+  font-family: "Be Vietnam Pro", system-ui, sans-serif;
+  background-color: #FFF8EC;
+  color: #241714;
+  border: 1px solid #D9A441;
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(36, 23, 20, 0.14);
+}
+
+.leaflet-tooltip.journey-tooltip::before {
+  border-top-color: #D9A441;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-spring-in,
+  .petal-drift,
+  .gold-spark,
+  .scroll-cue-line,
+  .journey-route-flow,
+  .journey-route-flow-gold,
+  .journey-pin-ring,
+  .journey-shuttle-halo {
+    animation: none !important;
+  }
+}

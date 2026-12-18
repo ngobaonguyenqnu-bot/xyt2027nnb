@@ -1,0 +1,6 @@
+{
+  "name": "Xuân Yêu Thương 2027",
+  "description": "Website chính thức chương trình thiện nguyện Xuân Yêu Thương 2027 – Chở Xuân về Làng Châu, xã Chư Krey, tỉnh Gia Lai do CLB Tình nguyện Những Người Bạn tổ chức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

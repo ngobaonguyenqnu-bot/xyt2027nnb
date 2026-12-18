@@ -1,0 +1,155 @@
+{
+  "entities": {
+    "CampaignSettings": {
+      "title": "CampaignSettings",
+      "description": "Global campaign hero banner copy and live impact numbers for Xuân Yêu Thương 2027.",
+      "type": "object",
+      "properties": {
+        "programName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "themeTitle": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "heroTagline": { "type": "string", "minLength": 5, "maxLength": 240 },
+        "heroImageUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "heroIntro": { "type": "string", "minLength": 10, "maxLength": 600 },
+        "volunteersCount": { "type": "integer" },
+        "householdsCount": { "type": "integer" },
+        "giftPackagesCount": { "type": "integer" },
+        "activitiesCount": { "type": "integer" },
+        "eventDateRange": { "type": "string", "minLength": 4, "maxLength": 100 },
+        "locationLabel": { "type": "string", "minLength": 4, "maxLength": 180 },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "minLength": 1, "maxLength": 128 }
+      },
+      "required": [
+        "programName",
+        "themeTitle",
+        "heroTagline",
+        "heroImageUrl",
+        "volunteersCount",
+        "householdsCount",
+        "giftPackagesCount",
+        "activitiesCount",
+        "updatedAt",
+        "updatedBy"
+      ]
+    },
+    "NewsArticle": {
+      "title": "NewsArticle",
+      "description": "Public news, announcements, stories, and sponsor appreciation posts.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 4, "maxLength": 180 },
+        "category": {
+          "type": "string",
+          "enum": ["Thông báo", "Tin tức hoạt động", "Câu chuyện thiện nguyện", "Dấu mốc", "Tri ân"]
+        },
+        "excerpt": { "type": "string", "minLength": 10, "maxLength": 400 },
+        "content": { "type": "string", "minLength": 20, "maxLength": 6000 },
+        "dateLabel": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "authorName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "imageUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "featured": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "excerpt", "content", "dateLabel", "authorName", "imageUrl", "published", "createdAt", "updatedAt"]
+    },
+    "ProgramActivity": {
+      "title": "ProgramActivity",
+      "description": "Scheduled volunteer and community activities in Làng Châu.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 3, "maxLength": 160 },
+        "category": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "schedule": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "location": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "description": { "type": "string", "minLength": 10, "maxLength": 1500 },
+        "imageUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "sortOrder": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "schedule", "location", "description", "imageUrl", "sortOrder", "updatedAt"]
+    },
+    "SponsorPartner": {
+      "title": "SponsorPartner",
+      "description": "Organizations, businesses, and media partners supporting the program.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "tier": {
+          "type": "string",
+          "enum": ["kim_cuong", "vang", "bac", "dong", "bao_tro"]
+        },
+        "contribution": { "type": "string", "minLength": 2, "maxLength": 240 },
+        "monogram": { "type": "string", "minLength": 1, "maxLength": 8 },
+        "website": { "type": "string", "maxLength": 300 },
+        "sortOrder": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "tier", "contribution", "monogram", "sortOrder", "updatedAt"]
+    },
+    "GalleryMedia": {
+      "title": "GalleryMedia",
+      "description": "Curated photo and video archive items for the masonry gallery.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "category": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "type": { "type": "string", "enum": ["image", "video"] },
+        "url": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "thumbnailUrl": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "caption": { "type": "string", "minLength": 4, "maxLength": 400 },
+        "locationLabel": { "type": "string", "maxLength": 120 },
+        "dateLabel": { "type": "string", "maxLength": 40 },
+        "aspect": { "type": "string", "enum": ["wide", "tall", "square"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "type", "url", "thumbnailUrl", "caption", "aspect", "updatedAt"]
+    },
+    "VolunteerReflection": {
+      "title": "VolunteerReflection",
+      "description": "Moderated reflections shared by volunteers (Những trái tim kể chuyện).",
+      "type": "object",
+      "properties": {
+        "authorName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "teamName": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "roleTitle": { "type": "string", "maxLength": 100 },
+        "title": { "type": "string", "minLength": 4, "maxLength": 160 },
+        "quote": { "type": "string", "minLength": 10, "maxLength": 360 },
+        "content": { "type": "string", "minLength": 20, "maxLength": 3000 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "status": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "authorUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "submittedAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["authorName", "teamName", "title", "quote", "content", "status", "authorUid", "submittedAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/settings/{docId}": {
+      "schema": { "$ref": "#/entities/CampaignSettings" },
+      "description": "Campaign hero and live statistics singleton document (campaign)."
+    },
+    "/news/{newsId}": {
+      "schema": { "$ref": "#/entities/NewsArticle" },
+      "description": "Campaign news articles and announcements."
+    },
+    "/activities/{activityId}": {
+      "schema": { "$ref": "#/entities/ProgramActivity" },
+      "description": "Campaign program activities."
+    },
+    "/sponsors/{sponsorId}": {
+      "schema": { "$ref": "#/entities/SponsorPartner" },
+      "description": "Sponsors and partner organizations grouped by tier."
+    },
+    "/gallery/{itemId}": {
+      "schema": { "$ref": "#/entities/GalleryMedia" },
+      "description": "Photography and video gallery items."
+    },
+    "/reflections/{reflectionId}": {
+      "schema": { "$ref": "#/entities/VolunteerReflection" },
+      "description": "Volunteer reflections moderated by Admin CMS before public display."
+    }
+  }
+}
