@@ -16,8 +16,8 @@ const ROUTE_CORRIDOR: [number, number][] = [
   [13.916, 108.92], // Phú Phong
   [13.949, 108.795], // Tây Giang
   [13.956, 108.708], // Đèo An Khê
-  [13.954, 108.665], // Thị xã An Khê
-  [13.912, 108.642], // Hướng về Kông Chro
+  [13.954, 108.665], // Phường An Khê (đơn vị hành chính mới)
+  [13.912, 108.642], // Xã Kông Chro (đơn vị hành chính mới)
   [13.882, 108.625], // Xã Chư Krey
   [13.8508, 108.5886], // 03 – Làng Châu
 ];
