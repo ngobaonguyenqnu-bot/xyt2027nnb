@@ -312,15 +312,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241714]/35 via-transparent to-[#241714]/[0.03] opacity-70 transition-opacity duration-700 group-hover:opacity-90" />
                 <div className="pointer-events-none absolute inset-0 rounded-[18px] ring-1 ring-inset ring-white/25" />
-                <div className="absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/30 bg-[#FFF8EC]/90 px-3.5 py-2 text-[10px] font-bold uppercase tracking-[0.13em] text-[#6E2029] shadow-lg backdrop-blur-md sm:bottom-5 sm:left-5 sm:px-4">
-                  <MapPin className="h-3.5 w-3.5" />
-                  Làng Châu · Gia Lai
-                </div>
+
               </div>
-              <figcaption className="mt-3 flex items-center justify-between gap-3 px-1 text-[10px] leading-relaxed tracking-[0.025em] text-[#76675D] sm:text-[11px]">
-                <span>Vẻ đẹp bình yên giữa đại ngàn Chư Krey.</span>
-                <span className="hidden shrink-0 font-semibold uppercase tracking-[0.14em] text-[#981E2D]/75 sm:inline">Xuân Yêu Thương 2027</span>
-              </figcaption>
             </figure>
           </ScrollReveal>
 
