@@ -27,7 +27,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div className="lg:col-span-7 space-y-6 text-justify text-base md:text-[17px] leading-[1.85] text-[#3F342F]">
-            <p className="text-left text-xs tracking-[0.18em] uppercase text-[#7A1622] font-medium">
+            <p className="text-left text-sm md:text-base tracking-[0.18em] uppercase text-[#7A1622] font-medium">
               Câu chuyện hình thành
             </p>
             <h2 className="text-left font-serif text-3xl md:text-4xl font-semibold text-[#231A17] leading-tight">
