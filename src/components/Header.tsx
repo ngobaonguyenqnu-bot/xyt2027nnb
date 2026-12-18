@@ -88,7 +88,7 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
                 key={item.id}
                 type="button"
                 onClick={() => handleNav(item.id)}
-                className={`relative py-1 text-[12px] xl:text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors ${
+                className={`relative py-1 text-[13px] xl:text-[14px] font-medium whitespace-nowrap shrink-0 transition-colors ${
                   active
                     ? 'text-[#EED08E]'
                     : 'text-[#FFFFFF]/92 hover:text-[#EED08E]'
