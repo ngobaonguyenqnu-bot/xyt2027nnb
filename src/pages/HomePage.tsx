@@ -510,86 +510,75 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* =================================================================
-          SECTION 05 – OUR ACTIVITIES (Asymmetric Photo Grid — 5 Pillars)
+          SECTION 05 – OUR ACTIVITIES
           ================================================================= */}
-      <section className="max-w-7xl mx-auto px-6 py-24 md:py-28">
-        <ScrollReveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <h2 className="font-serif text-3xl md:text-[42px] font-semibold uppercase leading-tight text-[#241714]">
-              Những điều tử tế được gửi trao
-            </h2>
+      <section className="relative overflow-hidden bg-[#FFFCF6] px-6 py-20 md:py-24 lg:py-28">
+        <div className="pointer-events-none absolute -left-28 top-24 h-72 w-72 rounded-full bg-[#F2E7D5]/55 blur-3xl" />
+        <div className="relative mx-auto max-w-7xl">
+          <ScrollReveal className="mb-10 grid grid-cols-1 gap-6 md:mb-14 md:grid-cols-12 md:items-end">
+            <div className="md:col-span-8">
+              <h2 className="max-w-3xl text-[clamp(2rem,4.2vw,3.8rem)] font-bold uppercase leading-[1.13] tracking-[-0.035em] text-[#3B0910]">
+                MỖI HOẠT ĐỘNG
+                <span className="block font-semibold text-[#A51F32]">MỘT NIỀM VUI ĐƯỢC TRAO</span>
+              </h2>
+            </div>
+            <div className="md:col-span-4 md:pb-1">
+              <p className="max-w-md text-sm leading-7 text-[#66574C] md:ml-auto">
+                Từ những phần quà Tết đến khoảnh khắc quây quần bên bếp lửa, mỗi việc làm đều góp nên một mùa xuân ấm áp tại Làng Châu.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid grid-cols-1 gap-x-6 gap-y-9 md:grid-cols-2 lg:grid-cols-6 lg:gap-x-7 lg:gap-y-11">
+            {displayActivities.map((item, i) => (
+              <ScrollReveal
+                key={item.id}
+                delay={i * 0.07}
+                className={i < 3 ? "lg:col-span-2" : "lg:col-span-3"}
+              >
+                <button
+                  type="button"
+                  onClick={() => navigateTo('activities')}
+                  className="group block w-full text-left"
+                >
+                  <div className="relative aspect-[5/3] overflow-hidden rounded-[18px] bg-[#3B0910] shadow-[0_10px_28px_rgba(59,9,16,0.09)]">
+                    <SafeImage
+                      src={item.imageUrl}
+                      alt={item.title}
+                      className="h-full w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.055]"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#21080D]/55 via-transparent to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
+                    <span className="absolute left-4 top-4 inline-flex h-10 min-w-10 items-center justify-center rounded-full border border-[#FFF8EC]/65 bg-[#3B0910]/35 px-3 text-xs font-semibold tracking-[0.12em] text-[#FFF8EC] backdrop-blur-sm">
+                      {item.index}
+                    </span>
+                    <span className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-[#FFF8EC] text-[#8F1725] transition-transform duration-300 group-hover:translate-x-1">
+                      <ArrowRight className="h-4 w-4" />
+                    </span>
+                  </div>
+                  <div className="px-1 pt-5">
+                    <h3 className="max-w-xl text-lg font-bold leading-snug tracking-[-0.02em] text-[#3B0910] transition-colors duration-300 group-hover:text-[#A51F32] md:text-xl">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2 max-w-xl text-sm leading-7 text-[#74665B]">
+                      {item.caption}
+                    </p>
+                    <div className="mt-4 h-px w-12 bg-[#C69A55] transition-all duration-300 group-hover:w-20" />
+                  </div>
+                </button>
+              </ScrollReveal>
+            ))}
           </div>
-          <button
-            type="button"
-            onClick={() => navigateTo('activities')}
-            className="group inline-flex items-center gap-2 text-sm font-semibold text-[#8F1725] hover:text-[#C62828] shrink-0"
-          >
-            <span className="uppercase tracking-[0.08em] text-xs">Xem tất cả hoạt động</span>
-            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-          </button>
-        </ScrollReveal>
 
-        {/* Row 1: Asymmetric 7 + 5 */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-5">
-          {displayActivities.slice(0, 2).map((item, i) => (
-            <ScrollReveal
-              key={item.id}
-              delay={i * 0.08}
-              className={i === 0 ? 'md:col-span-7' : 'md:col-span-5'}
+          <div className="mt-12 flex justify-center md:mt-14">
+            <button
+              type="button"
+              onClick={() => navigateTo('activities')}
+              className="group inline-flex items-center gap-3 rounded-full border border-[#8F1725]/25 px-6 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-[#8F1725] transition-all duration-300 hover:border-[#8F1725] hover:bg-[#8F1725] hover:text-[#FFF8EC]"
             >
-              <button
-                type="button"
-                onClick={() => navigateTo('activities')}
-                className="group relative w-full block overflow-hidden rounded-[14px] aspect-[16/10] md:h-[400px] md:aspect-auto bg-[#241714] text-left border border-[#E6D7BC]/60 shadow-[0_4px_18px_rgba(36,23,20,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_36px_rgba(36,23,20,0.14)] active:scale-[0.99]"
-              >
-                <SafeImage
-                  src={item.imageUrl}
-                  alt={item.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#241714]/88 via-[#241714]/25 to-transparent transition-opacity duration-300 group-hover:from-[#520C15]/90" />
-                <div className="absolute inset-x-0 bottom-0 p-6 md:p-8">
-                  <p className="text-xs tracking-[0.2em] text-[#EED08E] font-medium mb-2 tabular-nums">
-                    {item.index}
-                  </p>
-                  <h3 className="font-serif text-xl md:text-2xl font-semibold text-[#FFF8EC] leading-snug">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-xs md:text-sm text-[#FFF8EC]/82 max-w-md leading-relaxed line-clamp-2">
-                    {item.caption}
-                  </p>
-                </div>
-              </button>
-            </ScrollReveal>
-          ))}
-        </div>
-
-        {/* Row 2: 3 Balanced Editorial Photo Tiles */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-5">
-          {displayActivities.slice(2, 5).map((item, i) => (
-            <ScrollReveal key={item.id} delay={i * 0.08}>
-              <button
-                type="button"
-                onClick={() => navigateTo('activities')}
-                className="group relative w-full block overflow-hidden rounded-[14px] aspect-[4/3] md:h-[320px] md:aspect-auto bg-[#241714] text-left border border-[#E6D7BC]/60 shadow-[0_4px_18px_rgba(36,23,20,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_36px_rgba(36,23,20,0.14)] active:scale-[0.99]"
-              >
-                <SafeImage
-                  src={item.imageUrl}
-                  alt={item.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#241714]/88 via-[#241714]/25 to-transparent transition-opacity duration-300 group-hover:from-[#520C15]/90" />
-                <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
-                  <p className="text-xs tracking-[0.2em] text-[#EED08E] font-medium mb-1.5 tabular-nums">
-                    {item.index}
-                  </p>
-                  <h3 className="font-serif text-lg md:text-xl font-semibold text-[#FFF8EC] leading-snug">
-                    {item.title}
-                  </h3>
-                </div>
-              </button>
-            </ScrollReveal>
-          ))}
+              <span>Khám phá tất cả hoạt động</span>
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </button>
+          </div>
         </div>
       </section>
 
