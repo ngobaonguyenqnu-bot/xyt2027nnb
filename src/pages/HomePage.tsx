@@ -332,9 +332,13 @@ export function HomePage({ onNavigate }: HomePageProps) {
                   Câu chuyện chương trình
                 </p>
               </div>
-              <h2 className="text-[clamp(2.35rem,4.05vw,3.65rem)] font-extrabold uppercase leading-[1.04] tracking-[-0.055em] text-[#291B17]">
-                <span className="block">MỘT MÙA XUÂN</span>
-                <span className="mt-1 block text-[#981E2D]">NGÀN YÊU THƯƠNG</span>
+              <h2 className="max-w-full font-extrabold uppercase leading-[1.08] tracking-[-0.045em]">
+                <span className="mb-2 block text-[clamp(1.35rem,2.1vw,1.85rem)] font-bold tracking-[0.015em] text-[#6B5144]">
+                  MỘT MÙA XUÂN
+                </span>
+                <span className="block whitespace-nowrap text-[clamp(1.85rem,3.25vw,3.05rem)] text-[#981E2D]">
+                  NGÀN YÊU THƯƠNG
+                </span>
               </h2>
             </ScrollReveal>
 
