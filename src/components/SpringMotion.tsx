@@ -378,7 +378,7 @@ export function MiniLangChauMap() {
       center: coords,
       zoom: 11,
       scrollWheelZoom: false,
-      attributionControl: false,
+      attributionControl: true,
       zoomControl: false,
     });
 
@@ -397,7 +397,7 @@ export function MiniLangChauMap() {
     L.marker(coords, { icon: markerIcon })
       .addTo(map)
       .bindPopup(
-        '<div style="font-size:12px;line-height:1.45;"><strong>Làng Châu</strong><br/>Xã Chư Krey, huyện Kông Chro, Gia Lai</div>',
+        '<div style="font-size:12px;line-height:1.45;"><strong>Làng Châu</strong><br/>Xã Chư Krey, tỉnh Gia Lai</div>',
       );
 
     mapRef.current = map;
