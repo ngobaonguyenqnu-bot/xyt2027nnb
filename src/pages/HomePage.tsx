@@ -494,27 +494,31 @@ export function HomePage({ onNavigate }: HomePageProps) {
       <section className="relative overflow-hidden bg-[#FFFCF6] px-6 py-20 md:py-24 lg:py-28">
         <div className="pointer-events-none absolute -left-28 top-24 h-72 w-72 rounded-full bg-[#F2E7D5]/55 blur-3xl" />
         <div className="relative mx-auto max-w-7xl">
-          <ScrollReveal className="mb-10 md:mb-14">
+          <ScrollReveal className="mb-11 md:mb-16">
             <div className="mx-auto flex max-w-5xl flex-col items-center text-center">
-              <div className="mb-5 flex items-center gap-3">
-                <span className="h-px w-10 bg-[#C99A52]" />
-                <span className="text-[10px] font-bold uppercase tracking-[0.32em] text-[#9A713B] sm:text-xs">
+              <div className="mb-6 flex items-center gap-3 sm:mb-7">
+                <span className="h-px w-8 bg-gradient-to-r from-transparent to-[#C99A52] sm:w-12" />
+                <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#9A713B] sm:text-[11px] sm:tracking-[0.34em]">
                   NHỮNG ĐIỀU TỬ TẾ ĐƯỢC GỬI TRAO
                 </span>
-                <span className="h-px w-10 bg-[#C99A52]" />
+                <span className="h-px w-8 bg-gradient-to-l from-transparent to-[#C99A52] sm:w-12" />
               </div>
-              <h2 className="font-sans uppercase leading-[0.98] tracking-[-0.055em]">
-                <span className="block text-[clamp(1.5rem,3.2vw,2.65rem)] font-semibold tracking-[0.015em] text-[#6B5144]">
+              <h2 className="font-sans uppercase leading-[0.96] tracking-[-0.06em]">
+                <span className="block text-[clamp(1.25rem,2.7vw,2.15rem)] font-semibold tracking-[0.12em] text-[#8A6B55]">
                   MỖI HOẠT ĐỘNG
                 </span>
-                <span className="mt-2 block text-[clamp(2.35rem,5.6vw,5rem)] font-extrabold text-[#3B0910]">
+                <span className="mt-3 block text-[clamp(2.15rem,5.2vw,4.65rem)] font-extrabold text-[#3B0910]">
                   MỘT NIỀM VUI
                 </span>
-                <span className="mt-2 block font-serif text-[clamp(2rem,4.6vw,4.1rem)] font-medium italic tracking-[-0.035em] text-[#A51F32]">
+                <span className="mt-1 block font-serif text-[clamp(2.25rem,4.8vw,4.25rem)] font-medium italic tracking-[-0.045em] text-[#A51F32]">
                   ĐƯỢC TRAO
                 </span>
               </h2>
-              <span className="mt-6 h-[3px] w-16 rounded-full bg-[#C99A52]" />
+              <div className="mt-7 flex items-center gap-2.5" aria-hidden="true">
+                <span className="h-px w-7 bg-[#D9B875]" />
+                <span className="h-2 w-2 rotate-45 border border-[#C99A52] bg-[#F5E7C9]" />
+                <span className="h-px w-7 bg-[#D9B875]" />
+              </div>
             </div>
           </ScrollReveal>
 
