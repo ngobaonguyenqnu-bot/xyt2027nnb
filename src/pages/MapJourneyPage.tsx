@@ -436,17 +436,6 @@ export function MapJourneyPage() {
                       : `Dự kiến lúc ${selectedStop.timeLabel}`}
                   </p>
                 </div>
-                <p className="text-sm leading-relaxed text-[#3F342F] pt-2">
-                  {selectedStop.summary}
-                </p>
-              </div>
-              <div className="pt-4 border-t border-[#D7C9B6]">
-                <p className="text-xs font-medium text-[#6A5D56] mb-1">
-                  Hoạt động tại điểm dừng
-                </p>
-                <p className="text-xs text-[#231A17] leading-relaxed">
-                  {selectedStop.activitiesNote}
-                </p>
               </div>
             </div>
           </aside>
