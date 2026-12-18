@@ -129,14 +129,14 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-14 gap-y-12">
             {ABOUT_VALUES.map((val) => (
-              <div key={val.index} className="border-t border-[#CBBBA5] pt-6">
-                <p className="font-serif text-sm text-[#7A1622] tracking-widest mb-2">
+              <div key={val.index} className="group rounded-2xl border border-[#E7D9C5] border-t-2 border-t-[#CBBBA5] bg-[#FFFDF8] p-6 pt-5 shadow-sm transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#D9A441] hover:border-t-[#8F1725] hover:bg-white hover:shadow-[0_14px_32px_rgba(82,12,21,0.10)]">
+                <p className="font-serif text-sm text-[#7A1622] tracking-widest mb-2 transition-colors duration-300 group-hover:text-[#8F1725]">
                   {val.index}.
                 </p>
-                <h3 className="font-serif text-2xl font-semibold text-[#231A17] mb-3">
+                <h3 className="font-serif text-2xl font-semibold text-[#231A17] mb-3 transition-colors duration-300 group-hover:text-[#8F1725]">
                   {val.title}
                 </h3>
-                <p className="text-sm md:text-base leading-relaxed text-[#4F433D]">
+                <p className="text-sm md:text-base leading-relaxed text-justify text-[#4F433D]">
                   {val.description}
                 </p>
               </div>
