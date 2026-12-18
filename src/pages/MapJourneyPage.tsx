@@ -370,7 +370,7 @@ export function MapJourneyPage() {
 
 
         {/* Compact Route Summary Ribbon */}
-        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#E2D5C3] pb-5 mb-10 text-sm">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-b border-[#E2D5C3] pb-5 mb-10 text-sm">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[#453933]">
             <span>
               Xuất phát: <strong>Trường ĐH Quy Nhơn</strong>
