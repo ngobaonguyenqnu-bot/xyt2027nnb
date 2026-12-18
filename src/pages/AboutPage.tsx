@@ -37,10 +37,13 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               Xuất phát từ tinh thần sẻ chia và trách nhiệm với cộng đồng, <strong>Xuân Yêu Thương là chương trình thiện nguyện thường niên do Câu lạc bộ Tình nguyện Những Người Bạn tổ chức</strong>, được duy trì qua nhiều năm như một hành trình mang mùa xuân đến với những hoàn cảnh còn nhiều khó khăn.
             </p>
             <p>
-              Mỗi dịp Tết đến, khi phố phường rộn ràng sắc xuân, những người trẻ của CLB lại cùng nhau chuẩn bị hành trang, kết nối những tấm lòng nhân ái và lên đường đến với những vùng đất còn nhiều thiếu thốn. Qua từng năm, chương trình không chỉ trao gửi những phần quà thiết thực mà còn vun đắp sự gắn kết, lan tỏa tinh thần tình nguyện và viết tiếp những câu chuyện đẹp về lòng nhân ái.
+              Với tâm niệm <strong>“Nhìn bằng mắt, lắng nghe bằng trái tim và hành động bằng đôi bàn tay nhân ái”</strong>, mỗi hành trình là dịp để những người trẻ nhìn thấy những điều còn thiếu thốn, lắng nghe những câu chuyện đời thường và thấu hiểu những mong mỏi của cộng đồng. Từ sự thấu cảm ấy, những tấm lòng được kết nối, những bàn tay cùng chung sức và những hành động thiết thực được trao đi bằng tất cả sự chân thành.
             </p>
             <p>
-              Đến năm 2027, hành trình ấy tiếp tục được viết nên với chủ đề <strong>“Chở Xuân về Làng Châu”</strong>, đưa yêu thương đến với bà con và các em nhỏ tại Làng Châu, xã Chư Krey, tỉnh Gia Lai.
+              Mỗi dịp Tết đến, các thành viên CLB lại cùng nhau chuẩn bị hành trang, kết nối những tấm lòng nhân ái và lên đường đến với những vùng đất còn nhiều gian khó. Qua từng năm, chương trình không chỉ mang theo những phần quà ý nghĩa mà còn vun đắp tình đoàn kết, lan tỏa tinh thần tình nguyện và viết tiếp những câu chuyện đẹp về lòng nhân ái.
+            </p>
+            <p>
+              Đến năm 2027, hành trình ấy tiếp tục được viết nên với chủ đề <strong>“Chở Xuân về Làng Châu”</strong>, mang yêu thương và hơi ấm mùa xuân đến với bà con và các em nhỏ tại Làng Châu, xã Chư Krey, tỉnh Gia Lai.
             </p>
           </div>
 
