@@ -26,21 +26,21 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       {/* Storytelling opening */}
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          <div className="lg:col-span-7 space-y-6 text-base md:text-[17px] leading-[1.85] text-[#3F342F]">
-            <p className="text-xs tracking-[0.18em] uppercase text-[#7A1622] font-medium">
+          <div className="lg:col-span-7 space-y-6 text-justify text-base md:text-[17px] leading-[1.85] text-[#3F342F]">
+            <p className="text-left text-xs tracking-[0.18em] uppercase text-[#7A1622] font-medium">
               Câu chuyện hình thành
             </p>
-            <h2 className="font-serif text-3xl md:text-4xl font-semibold text-[#231A17] leading-tight">
-              Khởi nguồn từ những trái tim muốn mùa xuân không bỏ quên ai
+            <h2 className="text-left font-serif text-3xl md:text-4xl font-semibold text-[#231A17] leading-tight">
+              Từ những trái tim nhỏ, viết nên hành trình lớn
             </h2>
-            <p className="first-letter:float-left first-letter:font-serif first-letter:text-5xl first-letter:font-semibold first-letter:text-[#7A1622] first-letter:mr-3 first-letter:leading-[0.9]">
-              Xuân Yêu Thương ra đời từ mong muốn rất giản dị của những thành viên đầu tiên thuộc Câu lạc bộ Tình nguyện Những Người Bạn: trước thềm năm mới, thay vì chỉ dành trọn kỳ nghỉ cho riêng mình, hãy cùng nhau góp một chuyến xe ấm áp đến với bà con ở những buôn làng xa xôi.
+            <p>
+              Xuất phát từ tinh thần sẻ chia và trách nhiệm với cộng đồng, <strong>Xuân Yêu Thương là chương trình thiện nguyện thường niên do Câu lạc bộ Tình nguyện Những Người Bạn tổ chức</strong>, được duy trì qua nhiều năm như một hành trình mang mùa xuân đến với những hoàn cảnh còn nhiều khó khăn.
             </p>
             <p>
-              Qua từng mùa xuân, hành trình ấy dần lớn lên bằng sự góp sức của sinh viên, cựu thành viên, doanh nghiệp địa phương và những mạnh thường quân âm thầm đồng hành. Đến năm 2027, mùa xuân thứ bảy mở ra với tên gọi đầy thân thương: <strong>Chở Xuân về Làng Châu</strong>.
+              Mỗi dịp Tết đến, khi phố phường rộn ràng sắc xuân, những người trẻ của CLB lại cùng nhau chuẩn bị hành trang, kết nối những tấm lòng nhân ái và lên đường đến với những vùng đất còn nhiều thiếu thốn. Qua từng năm, chương trình không chỉ trao gửi những phần quà thiết thực mà còn vun đắp sự gắn kết, lan tỏa tinh thần tình nguyện và viết tiếp những câu chuyện đẹp về lòng nhân ái.
             </p>
             <p>
-              “Chở” không chỉ là chở gạo ngon, mền ấm, áo mới hay những chiếc đèn lồng đỏ vượt qua đèo núi Gia Lai. Đó còn là chở theo sự quan tâm, niềm vui sum vầy và hơi ấm kết nối giữa người với người.
+              Đến năm 2027, hành trình ấy tiếp tục được viết nên với chủ đề <strong>“Chở Xuân về Làng Châu”</strong>, đưa yêu thương đến với bà con và các em nhỏ tại Làng Châu, xã Chư Krey, tỉnh Gia Lai.
             </p>
           </div>
 
