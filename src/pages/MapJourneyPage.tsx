@@ -351,7 +351,7 @@ export function MapJourneyPage() {
     <div>
       <PageHeroBanner
         kicker="Hành trình & bản đồ"
-        title="Từ phố biển Quy Nhơn vượt đèo về Làng Châu, xã Chư Krey"
+        title={"Từ phố biển Quy Nhơn\nvượt đèo về Làng Châu, xã Chư Krey"}
         subtitle="Theo dõi lộ trình di chuyển, các điểm dừng chân và địa điểm tổ chức hoạt động của đoàn tình nguyện Xuân Yêu Thương 2027."
         imageUrl={MEDIA_ASSETS.heroSpring}
         centered
