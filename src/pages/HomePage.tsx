@@ -298,64 +298,81 @@ export function HomePage({ onNavigate }: HomePageProps) {
           ================================================================= */}
       <section
         id="section-story"
-        className="relative overflow-hidden bg-[#FFF8EC] px-6 py-16 md:py-20 lg:py-24"
+        className="relative isolate overflow-hidden bg-[radial-gradient(ellipse_at_18%_42%,#F5EBD9_0%,#FFF8EC_52%,#FFF8EC_100%)] px-5 py-14 sm:px-7 sm:py-16 lg:px-10 lg:py-20"
       >
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-9 md:grid-cols-2 md:gap-12 lg:gap-16">
+        <div aria-hidden="true" className="pointer-events-none absolute -left-28 top-1/2 h-72 w-72 -translate-y-1/2 rounded-full bg-[#D9A441]/[0.055] blur-3xl" />
+        <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 items-center gap-9 md:grid-cols-[1.06fr_0.94fr] md:gap-10 lg:gap-[clamp(3rem,5vw,5.5rem)]">
           <ScrollReveal className="min-w-0">
-            <figure className="group">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#EFE5D3] shadow-[0_18px_45px_rgba(41,27,23,0.10)]">
+            <figure className="group relative">
+              <div className="relative aspect-[5/4] overflow-hidden rounded-[18px] bg-[#EDE1CE] shadow-[0_24px_60px_rgba(49,31,22,0.13)] ring-1 ring-[#7B5C3B]/10">
                 <SafeImage
                   src={MEDIA_ASSETS.chuKreyLandscape}
                   alt="Nhà rông và cảnh sắc mùa xuân tại Làng Châu, xã Chư Krey, tỉnh Gia Lai"
-                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+                  className="h-full w-full object-cover transition-transform duration-[1100ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.045]"
                 />
-                <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-[#FFF8EC]/20" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#241714]/35 via-transparent to-[#241714]/[0.03] opacity-70 transition-opacity duration-700 group-hover:opacity-90" />
+                <div className="pointer-events-none absolute inset-0 rounded-[18px] ring-1 ring-inset ring-white/25" />
+                <div className="absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/30 bg-[#FFF8EC]/90 px-3.5 py-2 text-[10px] font-bold uppercase tracking-[0.13em] text-[#6E2029] shadow-lg backdrop-blur-md sm:bottom-5 sm:left-5 sm:px-4">
+                  <MapPin className="h-3.5 w-3.5" />
+                  Làng Châu · Gia Lai
+                </div>
               </div>
-              <figcaption className="mt-3 text-[11px] leading-relaxed tracking-[0.015em] text-[#76675D]">
-                Làng Châu – nơi hành trình Xuân Yêu Thương 2027 gửi trao những điều tử tế.
+              <figcaption className="mt-3 flex items-center justify-between gap-3 px-1 text-[10px] leading-relaxed tracking-[0.025em] text-[#76675D] sm:text-[11px]">
+                <span>Vẻ đẹp bình yên giữa đại ngàn Chư Krey.</span>
+                <span className="hidden shrink-0 font-semibold uppercase tracking-[0.14em] text-[#981E2D]/75 sm:inline">Xuân Yêu Thương 2027</span>
               </figcaption>
             </figure>
           </ScrollReveal>
 
-          <div className="mx-auto flex w-full max-w-[570px] flex-col justify-center md:mx-0">
+          <div className="mx-auto flex w-full max-w-[650px] flex-col justify-center md:mx-0 md:py-2">
             <ScrollReveal delay={0.08}>
-              <p className="mb-4 inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.2em] text-[#981E2D]">
-                <span className="h-px w-8 bg-[#D9B66F]" />
-                Câu chuyện chương trình
-              </p>
-              <h2 className="max-w-[12ch] text-[clamp(2rem,3.5vw,3.25rem)] font-extrabold uppercase leading-[1.12] tracking-[-0.045em] text-[#291B17]">
-                MỘT MÙA XUÂN – NGÀN YÊU THƯƠNG
+              <div className="mb-5 flex items-center gap-3">
+                <span className="h-px w-9 bg-[#D9A441]" />
+                <p className="text-[10px] font-extrabold uppercase tracking-[0.23em] text-[#981E2D] sm:text-[11px]">
+                  Câu chuyện chương trình
+                </p>
+              </div>
+              <h2 className="text-[clamp(2.35rem,4.05vw,3.65rem)] font-extrabold uppercase leading-[1.04] tracking-[-0.055em] text-[#291B17]">
+                <span className="block">MỘT MÙA XUÂN</span>
+                <span className="mt-1 block text-[#981E2D]">NGÀN YÊU THƯƠNG</span>
               </h2>
             </ScrollReveal>
 
-            <div className="mt-6 space-y-4 text-[14px] leading-[1.85] text-[#62574E] sm:text-[15px]">
+            <div className="mt-7 space-y-4 text-[14px] leading-[1.9] text-[#62574E] sm:mt-8 sm:text-[15px]">
               <ScrollReveal delay={0.16}>
                 <p>
-                  Có những mùa xuân được nhớ bằng sắc hoa và ngày đoàn viên. Cũng có những mùa xuân được tạo nên từ sự sẻ chia, từ những bàn tay chung sức và những tấm lòng luôn hướng về cộng đồng.
+                  Có những mùa xuân được nhớ bằng sắc hoa và ngày đoàn viên. Cũng có mùa xuân được dệt nên từ sự sẻ chia, từ những bàn tay chung sức và những tấm lòng hướng về cộng đồng.
                 </p>
               </ScrollReveal>
-              <ScrollReveal delay={0.23}>
+              <ScrollReveal delay={0.24}>
                 <p>
-                  Xuân Yêu Thương 2027 mang những món quà cùng tình cảm chân thành đến với Làng Châu, xã Chư Krey, tỉnh Gia Lai – để mỗi cuộc gặp gỡ thêm gắn kết và mỗi nụ cười có thêm hơi ấm.
+                  Xuân Yêu Thương 2027 mang những món quà cùng tình cảm chân thành đến với Làng Châu, xã Chư Krey, tỉnh Gia Lai – để yêu thương được trao đi và hơi ấm mùa xuân lan tỏa đến mọi người.
                 </p>
               </ScrollReveal>
             </div>
 
-            <ScrollReveal delay={0.3}>
-              <p className="mt-6 text-[18px] font-semibold leading-[1.55] text-[#981E2D] sm:text-[20px]">
-                “Mang yêu thương đi, để mùa xuân ở lại.”
-              </p>
+            <ScrollReveal delay={0.31}>
+              <div className="mt-6 flex items-start gap-3 sm:mt-7">
+                <span aria-hidden="true" className="mt-[9px] h-2 w-2 shrink-0 rotate-45 bg-[#D9A441]" />
+                <p className="text-[17px] font-bold leading-[1.55] text-[#981E2D] sm:text-[19px]">
+                  Mang yêu thương đi, để mùa xuân ở lại.
+                </p>
+              </div>
             </ScrollReveal>
 
-            <ScrollReveal delay={0.38}>
-              <button
-                type="button"
-                onClick={() => navigateTo('about')}
-                className="group mt-7 inline-flex min-h-11 w-fit items-center gap-3 rounded-[10px] bg-[#981E2D] px-5 py-3 text-[12px] font-bold uppercase tracking-[0.08em] text-[#FFF8EC] shadow-[0_8px_20px_rgba(152,30,45,0.13)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#7F1725] hover:shadow-[0_12px_26px_rgba(152,30,45,0.2)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D9A441]"
-              >
-                Khám phá câu chuyện
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </button>
+            <ScrollReveal delay={0.39}>
+              <div className="mt-8">
+                <button
+                  type="button"
+                  onClick={() => navigateTo('about')}
+                  className="group inline-flex min-h-[48px] items-center gap-5 rounded-[9px] bg-[#981E2D] px-5 py-3 text-[11px] font-extrabold uppercase tracking-[0.1em] text-[#FFF8EC] shadow-[0_9px_24px_rgba(152,30,45,0.16)] transition-all duration-300 hover:-translate-y-1 hover:bg-[#7F1725] hover:shadow-[0_15px_30px_rgba(152,30,45,0.22)] active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D9A441] sm:px-6 sm:text-[12px]"
+                >
+                  Khám phá câu chuyện
+                  <span className="flex h-7 w-7 items-center justify-center rounded-full border border-white/30 transition-all duration-300 group-hover:translate-x-1 group-hover:border-[#E6B85C] group-hover:bg-white/10">
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </span>
+                </button>
+              </div>
             </ScrollReveal>
           </div>
         </div>
