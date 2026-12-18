@@ -743,10 +743,21 @@ export function HomePage({ onNavigate }: HomePageProps) {
           <div className="max-w-7xl mx-auto">
             <ScrollReveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
               <div className="max-w-2xl">
-                <h2 className="font-serif text-3xl md:text-4xl font-semibold uppercase leading-tight text-[#241714]">
-                  Những trái tim kể chuyện
+                <div className="mb-4 flex items-center gap-3">
+                  <span className="h-px w-9 bg-[#C99A52]" />
+                  <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#9A713B]">
+                    DƯ ÂM CỦA HÀNH TRÌNH
+                  </span>
+                </div>
+                <h2 className="font-sans uppercase leading-[0.98] tracking-[-0.055em]">
+                  <span className="block text-[clamp(1.8rem,3.7vw,3.15rem)] font-extrabold text-[#3B0910]">
+                    NHỮNG TRÁI TIM
+                  </span>
+                  <span className="mt-1 block font-serif text-[clamp(2.1rem,4.1vw,3.65rem)] font-medium italic tracking-[-0.035em] text-[#A51F32]">
+                    kể chuyện
+                  </span>
                 </h2>
-                <p className="mt-4 text-[15.5px] text-[#695A52] leading-relaxed">
+                <p className="mt-5 max-w-xl text-[14px] leading-[1.9] text-[#695A52] sm:text-[15px]">
                   Có những điều không thể đong đếm bằng những con số. Đó là cảm xúc, là kỷ niệm và là những yêu thương còn ở lại sau mỗi hành trình.
                 </p>
               </div>
