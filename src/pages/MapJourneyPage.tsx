@@ -354,10 +354,6 @@ export function MapJourneyPage() {
         title="Từ phố biển Quy Nhơn vượt đèo về Làng Châu, xã Chư Krey"
         subtitle="Theo dõi lộ trình di chuyển, các điểm dừng chân và địa điểm tổ chức hoạt động của đoàn tình nguyện Xuân Yêu Thương 2027."
         imageUrl={MEDIA_ASSETS.heroSpring}
-        details={[
-          { label: 'Tập trung tại Trường ĐH Quy Nhơn', value: `${JOURNEY_STOPS[0].timeLabel} · ${JOURNEY_STOPS[0].dayLabel}` },
-          { label: 'Dự kiến đến Làng Châu', value: `${JOURNEY_STOPS[2].timeLabel} · ${JOURNEY_STOPS[2].dayLabel}` },
-        ]}
       />
 
       <section className="max-w-7xl mx-auto px-6 py-16">
