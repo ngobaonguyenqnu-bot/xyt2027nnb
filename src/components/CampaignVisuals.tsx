@@ -132,14 +132,20 @@ export function PageHeroBanner({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#520D16] via-[#7A1622]/70 to-[#520D16]/60" />
       </div>
-      <div className={`relative max-w-6xl mx-auto px-6 py-20 md:py-24 ${centered ? 'text-center' : ''}`}>
-        <p className="text-base md:text-lg tracking-[0.2em] uppercase text-[#E5C773] font-semibold mb-4">
+      <div
+        className={`relative max-w-6xl mx-auto px-6 py-20 md:py-24 ${centered ? 'flex flex-col items-center text-center' : ''}`}
+      >
+        <p className={`w-full text-base md:text-lg tracking-[0.2em] uppercase text-[#E5C773] font-semibold mb-4 ${centered ? 'text-center' : ''}`}>
           {kicker}
         </p>
-        <h1 className={`font-serif text-4xl md:text-5xl font-semibold leading-tight max-w-3xl text-[#FBF8F3] ${centered ? "mx-auto text-center" : ""}`}>
+        <h1
+          className={`font-serif text-4xl md:text-5xl font-semibold leading-tight max-w-3xl text-[#FBF8F3] ${centered ? 'w-full mx-auto text-center' : ''}`}
+        >
           {title}
         </h1>
-        <p className={`mt-5 text-base md:text-lg text-[#F3ECE1]/90 leading-relaxed max-w-2xl ${centered ? 'mx-auto' : ''}`}>
+        <p
+          className={`mt-5 text-base md:text-lg text-[#F3ECE1]/90 leading-relaxed max-w-2xl ${centered ? 'w-full mx-auto text-center' : ''}`}
+        >
           {subtitle}
         </p>
         {details && details.length > 0 && (
