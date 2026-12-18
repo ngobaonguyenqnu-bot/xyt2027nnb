@@ -32,8 +32,15 @@ const VALID_ROUTES: PageRoute[] = [
 ];
 
 function readRouteFromPath(): PageRoute {
-  const path = window.location.pathname.replace(/^\/+|\/+$/g, '').trim() as PageRoute;
-  return VALID_ROUTES.includes(path) ? path : 'home';
+  const path = window.location.pathname.replace(/^\/+|\/+$/g, '').trim();
+  if (path === 'GioiThieu' || path.toLowerCase() === 'about') return 'about';
+  return VALID_ROUTES.includes(path as PageRoute) ? (path as PageRoute) : 'home';
+}
+
+function getPathForRoute(page: PageRoute): string {
+  if (page === 'home') return '/';
+  if (page === 'about') return '/GioiThieu';
+  return `/${page}`;
 }
 
 function AppShell() {
@@ -41,12 +48,14 @@ function AppShell() {
   const { toastMessage } = useCampaign();
 
   React.useEffect(() => {
-    // Chuyển các liên kết cũ dạng /#about sang đường dẫn sạch /about.
+    // Chuẩn hóa các đường dẫn cũ và liên kết hash về URL chính thức.
     const legacyHash = window.location.hash.replace(/^#\/?/, '').trim() as PageRoute;
     if (VALID_ROUTES.includes(legacyHash)) {
-      const nextPath = legacyHash === 'home' ? '/' : `/${legacyHash}`;
+      const nextPath = getPathForRoute(legacyHash);
       window.history.replaceState({}, '', nextPath);
       setCurrentPage(legacyHash);
+    } else if (window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase() === 'about') {
+      window.history.replaceState({}, '', '/GioiThieu');
     }
 
     const onPopState = () => setCurrentPage(readRouteFromPath());
@@ -55,7 +64,7 @@ function AppShell() {
   }, []);
 
   const navigate = (page: PageRoute) => {
-    const nextPath = page === 'home' ? '/' : `/${page}`;
+    const nextPath = getPathForRoute(page);
     if (window.location.pathname !== nextPath || window.location.hash) {
       window.history.pushState({}, '', nextPath);
     }
