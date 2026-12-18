@@ -30,35 +30,38 @@ export function ActivitiesPage() {
         centered
       />
 
-      <section className="max-w-6xl mx-auto px-6 py-16">
-        {/* Mục lục hoạt động */}
-        <nav
-          className="mb-16 rounded-2xl border border-[#E7D9C5] bg-[#FFFDF8] p-6 md:p-8"
-          aria-label="Mục lục chương trình và hoạt động"
-        >
-          <p className="mb-5 text-center text-xs font-semibold uppercase tracking-[0.2em] text-[#8F1725]">
-            Mục lục hoạt động
-          </p>
-          <div className="flex flex-wrap justify-center gap-x-7 gap-y-4">
-            <a
-              href="#tat-ca-hoat-dong"
-              className="text-sm font-semibold text-[#8F1725] underline underline-offset-4 decoration-[#D9A441]"
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+          {/* Mục lục cố định bên trái */}
+          <aside className="lg:col-span-3">
+            <nav
+              className="rounded-2xl border border-[#E7D9C5] bg-[#FFFDF8] p-5 lg:sticky lg:top-28"
+              aria-label="Mục lục chương trình và hoạt động"
             >
-              Tất cả
-            </a>
-            {categories.map((category, index) => (
-              <a
-                key={category}
-                href={`#hoat-dong-${index + 1}`}
-                className="text-sm font-medium text-[#4F433D] transition-colors hover:text-[#8F1725] hover:underline hover:underline-offset-4"
-              >
-                {category}
-              </a>
-            ))}
-          </div>
-        </nav>
+              <p className="mb-5 text-xs font-semibold uppercase tracking-[0.18em] text-[#8F1725]">
+                Mục lục hoạt động
+              </p>
+              <div className="flex flex-col gap-1.5">
+                <a
+                  href="#tat-ca-hoat-dong"
+                  className="rounded-lg bg-[#F5EBDD] px-3 py-2.5 text-sm font-semibold text-[#8F1725] transition-colors hover:bg-[#EEDFC9]"
+                >
+                  Tất cả hoạt động
+                </a>
+                {categories.map((category, index) => (
+                  <a
+                    key={category}
+                    href={`#hoat-dong-${index + 1}`}
+                    className="rounded-lg px-3 py-2.5 text-sm leading-relaxed text-[#4F433D] transition-colors hover:bg-[#F5EBDD] hover:text-[#8F1725]"
+                  >
+                    {category}
+                  </a>
+                ))}
+              </div>
+            </nav>
+          </aside>
 
-        <div id="tat-ca-hoat-dong" className="space-y-20 scroll-mt-28">
+          <div id="tat-ca-hoat-dong" className="space-y-20 scroll-mt-28 lg:col-span-9">
           {groupedActivities.map((group, groupIndex) => (
             <section
               key={group.category}
@@ -114,6 +117,7 @@ export function ActivitiesPage() {
               </div>
             </section>
           ))}
+          </div>
         </div>
       </section>
     </div>
