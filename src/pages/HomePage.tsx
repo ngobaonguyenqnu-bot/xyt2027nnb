@@ -582,11 +582,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <span className="block text-[clamp(0.9rem,1.7vw,1.2rem)] font-semibold tracking-[0.28em] text-[#EED08E]">
                 NHỮNG TRÁI TIM
               </span>
-              <span className="mt-3 block text-[clamp(2rem,5.2vw,4.25rem)] font-extrabold tracking-[-0.045em] text-[#FFF8EC]">
-                CÙNG CHUNG
-              </span>
-              <span className="mt-1 block text-[clamp(2rem,5.2vw,4.25rem)] font-extrabold tracking-[-0.045em] text-[#EED08E]">
-                NHỊP ĐẬP
+              <span className="mt-3 block whitespace-nowrap text-[clamp(1.65rem,4.8vw,4.25rem)] font-extrabold tracking-[-0.045em] text-[#FFF8EC]">
+                CÙNG CHUNG NHỊP ĐẬP
               </span>
             </h2>
             <BrocadeDivider tone="dark" className="max-w-xs mx-auto" />
