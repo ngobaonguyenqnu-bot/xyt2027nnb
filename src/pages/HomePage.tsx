@@ -374,56 +374,65 @@ export function HomePage({ onNavigate }: HomePageProps) {
           ================================================================= */}
       <section
         id="section-impact"
-        className="relative overflow-hidden bg-[#FBF5E9] px-6 py-16 text-[#2B211D] md:py-20 lg:py-24"
+        className="relative isolate overflow-hidden bg-[#F4EBDD] px-6 py-20 text-[#2B211D] md:py-24 lg:py-28"
       >
-        <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border border-[#981E2D]/[0.07]" />
-        <div className="relative z-10 mx-auto max-w-7xl">
-          <div className="mb-10 flex flex-col gap-5 md:mb-14 md:flex-row md:items-end md:justify-between">
-            <ScrollReveal className="max-w-2xl">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C6A66A]/70 to-transparent" />
+        <div aria-hidden="true" className="pointer-events-none absolute -left-28 top-20 h-72 w-72 rounded-full border border-[#981E2D]/[0.08]" />
+        <div aria-hidden="true" className="pointer-events-none absolute -right-20 bottom-0 h-80 w-80 rounded-full border border-[#C6A66A]/20" />
 
-              <h2 className="text-[clamp(2.1rem,4.3vw,3.8rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.055em] text-[#2B211D]">
-                DẤU ẤN CỦA <span className="text-[#981E2D]">YÊU THƯƠNG</span>
+        <div className="relative z-10 mx-auto max-w-7xl">
+          <div className="mb-12 text-center md:mb-16">
+            <ScrollReveal>
+              <h2 className="mx-auto max-w-4xl text-[clamp(2.2rem,5vw,4.4rem)] font-extrabold uppercase leading-[0.98] tracking-[-0.06em] text-[#2B211D]">
+                DẤU ẤN CỦA
+                <span className="mt-1 block text-[#981E2D]">YÊU THƯƠNG</span>
               </h2>
-            </ScrollReveal>
-            <ScrollReveal delay={0.12} className="max-w-md md:pb-1">
-              <p className="text-[13px] leading-[1.9] text-[#6E6259] md:text-[14px]">
-                Mỗi con số là kết quả của sự chung sức và sẻ chia. Đó là những tấm lòng cùng hướng về Làng Châu, góp nên một mùa xuân ấm áp và đáng nhớ.
+              <span aria-hidden="true" className="mx-auto mt-7 block h-[3px] w-16 rounded-full bg-[#C6A66A]" />
+              <p className="mx-auto mt-6 max-w-2xl text-[13px] leading-[1.9] text-[#76685C] md:text-[14px]">
+                Từ những tấm lòng chung sức đến từng món quà được gửi trao, mỗi dấu ấn đều góp nên hành trình mùa xuân tại Làng Châu.
               </p>
             </ScrollReveal>
           </div>
 
-          <div className="grid grid-cols-1 border-y border-[#DCCDB8] sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {impactStats.map((stat, idx) => (
               <ScrollReveal key={stat.key} delay={idx * 0.1} className="h-full">
-                <article className="group relative flex h-full min-h-[220px] flex-col px-5 py-7 transition-colors duration-500 hover:bg-white/65 sm:px-7 lg:min-h-[250px] lg:py-9">
-                  {idx > 0 && <span aria-hidden="true" className="absolute left-0 top-8 hidden h-[calc(100%-4rem)] w-px bg-[#DCCDB8] lg:block" />}
-                  <span className="mb-7 text-[10px] font-bold tracking-[0.2em] text-[#A99A88]">0{idx + 1} / 04</span>
-                  <p className="mb-4 flex items-baseline text-[clamp(3.3rem,5vw,4.6rem)] font-extrabold leading-none tracking-[-0.065em] text-[#981E2D] transition-transform duration-500 group-hover:-translate-y-1">
+                <article className="group relative flex h-full min-h-[250px] flex-col overflow-hidden rounded-[20px] border border-[#E7D9C5] bg-[#FFFCF6] p-6 shadow-[0_8px_28px_rgba(73,48,30,0.045)] transition-all duration-500 hover:-translate-y-2 hover:border-[#C6A66A]/70 hover:shadow-[0_18px_38px_rgba(73,48,30,0.10)] md:p-7">
+                  <span className="absolute inset-x-0 top-0 h-[3px] origin-left scale-x-100 bg-gradient-to-r from-[#981E2D] via-[#C6A66A] to-transparent transition-transform duration-500 group-hover:scale-x-0" />
+                  <div className="mb-8 flex items-center justify-between">
+                    <span className="text-[10px] font-bold tracking-[0.2em] text-[#A99A88]">0{idx + 1}</span>
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#E8DCCB] text-[10px] font-semibold text-[#A98A54] transition-all duration-500 group-hover:border-[#981E2D] group-hover:bg-[#981E2D] group-hover:text-white">
+                      ↗
+                    </span>
+                  </div>
+                  <p className="mb-5 flex items-baseline text-[clamp(3.4rem,5vw,4.8rem)] font-extrabold leading-none tracking-[-0.07em] text-[#981E2D]">
                     <AnimatedCounter
                       value={stat.value}
                       padDigits={stat.padDigits}
                       suffixAfterComplete={stat.suffixAfterComplete}
-                      suffixClassName="ml-2 text-[17px] font-bold tracking-[0.035em] text-[#B18A43] sm:text-[19px]"
+                      suffixClassName="ml-2 text-[16px] font-bold tracking-[0.04em] text-[#B18A43] sm:text-[18px]"
                     />
                   </p>
                   <h3 className="text-[12px] font-extrabold uppercase leading-[1.6] tracking-[0.045em] text-[#30241F] sm:text-[13px]">
                     {stat.label}
                   </h3>
-                  <p className="mt-3 max-w-[28ch] text-[12px] leading-[1.8] text-[#75685E] sm:text-[12.5px]">
+                  <p className="mt-3 text-[12px] leading-[1.8] text-[#75685E] sm:text-[12.5px]">
                     {stat.note}
                   </p>
-                  <span aria-hidden="true" className="mt-auto block h-[2px] w-8 bg-[#D9A441] transition-all duration-500 group-hover:w-16" />
+                  <span aria-hidden="true" className="mt-auto block w-full pt-6">
+                    <span className="block h-px w-full bg-[#E9DFD1]" />
+                  </span>
                 </article>
               </ScrollReveal>
             ))}
           </div>
-          <p className="mt-5 text-[10px] leading-relaxed tracking-[0.04em] text-[#9A8A7A]">
-            Những con số ghi dấu hành trình sẻ chia tại Làng Châu.
+          <p className="mt-7 text-center text-[10px] tracking-[0.08em] text-[#9A8A7A]">
+            XUÂN YÊU THƯƠNG 2027 · LÀNG CHÂU, GIA LAI
           </p>
         </div>
       </section>
 
-      {/* =================================================================
+            {/* =================================================================
           SECTION 04 – DESTINATION (Làng Châu)
           ================================================================= */}
       <section id="section-destination" className="bg-[#FFFFFF] py-24 md:py-28 px-6">
