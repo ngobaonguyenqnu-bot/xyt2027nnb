@@ -107,10 +107,10 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               Một buôn làng bình yên nép mình giữa núi rừng xã Chư Krey
             </h2>
             <p className="text-base leading-[1.8] text-[#453933]">
-              Nằm tại xã Chư Krey, huyện Kông Chro, tỉnh Gia Lai, Làng Châu là nơi sinh sống của đông đảo đồng bào Ba Na với đời sống còn nhiều thiếu thốn, đặc biệt là vào những tháng giáp Tết khi thời tiết cao nguyên trở lạnh. Đường vào làng quanh co qua những triền đồi đất đỏ, nhiều hộ gia đình lớn tuổi và các em nhỏ đi học còn thiếu áo ấm, sách vở và nhu yếu phẩm cơ bản.
+              Làng Châu nằm giữa không gian núi rừng của xã Chư Krey, tỉnh Gia Lai, là nơi cộng đồng người Ba Na gìn giữ nếp sống và những nét văn hóa truyền thống đặc sắc. Dẫu cuộc sống nơi đây vẫn còn không ít khó khăn, nhất là khi mùa đông vùng cao mang theo những đợt lạnh, bà con vẫn luôn giữ sự chân tình, mộc mạc và tinh thần gắn bó trong cộng đồng.
             </p>
             <p className="text-base leading-[1.8] text-[#453933]">
-              Sau chuyến khảo sát tiền trạm, điều khiến chúng tôi xúc động nhất không chỉ là khó khăn vật chất, mà là nụ cười đôn hậu, sự hiếu khách và tinh thần gắn kết rất đẹp dưới mái Nhà rông giữa trung tâm làng.
+              Qua chuyến khảo sát tiền trạm, chúng tôi hiểu hơn những nhu cầu thiết thực của địa phương và mong muốn góp một phần nhỏ để mùa Tết thêm đủ đầy, ấm áp. Điều đọng lại trong mỗi thành viên không chỉ là những điều mắt thấy, tai nghe, mà còn là nụ cười thân thiện, sự hiếu khách và tình cảm cộng đồng được gìn giữ dưới mái Nhà rông. Chính những kết nối chân thành ấy đã thôi thúc hành trình “Chở Xuân về Làng Châu” được tiếp nối bằng những việc làm cụ thể và sẻ chia thiết thực.
             </p>
           </div>
         </div>
