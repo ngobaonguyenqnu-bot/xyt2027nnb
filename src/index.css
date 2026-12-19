@@ -730,3 +730,47 @@
     will-change: auto;
   }
 }
+
+
+/* Sponsor placeholders – warm animated invitation cards */
+.sponsor-placeholder-card {
+  border: 1px solid rgba(217, 164, 65, .28);
+  background:
+    radial-gradient(circle at 88% 12%, rgba(217,164,65,.18), transparent 34%),
+    linear-gradient(145deg, #fffdf8 0%, #fff8ec 58%, #f7ead7 100%);
+  box-shadow: 0 12px 32px rgba(82,12,21,.055);
+  transition: transform .55s cubic-bezier(.2,.75,.25,1), box-shadow .55s ease, border-color .4s ease;
+}
+.sponsor-placeholder-card::before {
+  content: "";
+  position: absolute;
+  inset: -45% auto -45% -70%;
+  width: 48%;
+  transform: rotate(18deg);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.72), transparent);
+  transition: left .85s cubic-bezier(.2,.7,.2,1);
+  pointer-events: none;
+  z-index: 0;
+}
+.sponsor-placeholder-card::after {
+  content: "";
+  position: absolute;
+  right: 17px;
+  top: 17px;
+  width: 34px;
+  height: 34px;
+  border-top: 1px solid rgba(143,23,37,.22);
+  border-right: 1px solid rgba(143,23,37,.22);
+  border-radius: 0 9px 0 0;
+  pointer-events: none;
+}
+.sponsor-placeholder-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(217,164,65,.8);
+  box-shadow: 0 22px 46px rgba(82,12,21,.13);
+}
+.sponsor-placeholder-card:hover::before { left: 125%; }
+@media (prefers-reduced-motion: reduce) {
+  .sponsor-placeholder-card, .sponsor-placeholder-card::before { transition: none !important; }
+  .sponsor-placeholder-card:hover { transform: none; }
+}
