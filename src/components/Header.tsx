@@ -43,7 +43,11 @@ export function Header({ currentPage, onNavigate }: HeaderProps) {
     <header
       className={`${
         currentPage === 'home' ? 'fixed top-0 inset-x-0' : 'sticky top-0'
-      } z-40 bg-[#8F1725] border-b border-[#D9A441]/30 shadow-[0_4px_20px_rgba(82,12,21,0.24)] backdrop-blur-md transition-all duration-300`}
+      } z-40 transition-all duration-300 ${
+        isHomeHero
+          ? 'bg-transparent border-b border-transparent shadow-none backdrop-blur-0'
+          : 'bg-[#8F1725] border-b border-[#D9A441]/30 shadow-[0_4px_20px_rgba(82,12,21,0.24)] backdrop-blur-md'
+      }`}
     >
       <div
         className={`max-w-[1600px] mx-auto px-4 lg:px-8 xl:px-10 flex items-center justify-between gap-4 transition-all duration-300 ${
