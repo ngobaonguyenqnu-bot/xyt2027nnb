@@ -1,11 +1,11 @@
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Marck+Script&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&display=swap");
 @import "leaflet/dist/leaflet.css";
 
 @theme {
   --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
   --font-serif: "Be Vietnam Pro", system-ui, sans-serif;
-  --font-script: "Marck Script", cursive;
+  --font-display: "Cormorant Garamond", Georgia, serif;
   --font-mono: "Be Vietnam Pro", system-ui, sans-serif;
 
   /* Official Xuân Yêu Thương 2027 Redesign Palette */
