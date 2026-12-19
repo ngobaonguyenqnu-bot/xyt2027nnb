@@ -498,7 +498,7 @@
 .volunteer-marquee__track {
   display: flex;
   width: max-content;
-  animation: volunteer-marquee-left 42s linear infinite;
+  animation: volunteer-marquee-left 72s linear infinite;
 }
 .volunteer-marquee:hover .volunteer-marquee__track,
 .volunteer-marquee:focus-within .volunteer-marquee__track { animation-play-state: paused; }
@@ -523,7 +523,7 @@
   position: relative;
   display: flex;
   width: 316px;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   align-items: center;
   justify-content: center;
   overflow: hidden;
@@ -594,7 +594,7 @@
   line-height: 1.45;
 }
 @media (max-width: 640px) {
-  .volunteer-marquee__track { animation-duration: 34s; }
+  .volunteer-marquee__track { animation-duration: 60s; }
   .volunteer-marquee__group { gap: 12px; padding: 0 6px; }
   .volunteer-person { width: 264px; flex-basis: 264px; }
   .volunteer-person__portrait { width: 244px; }
