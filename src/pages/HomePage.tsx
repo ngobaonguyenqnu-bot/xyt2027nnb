@@ -643,7 +643,6 @@ export function HomePage({ onNavigate }: HomePageProps) {
                       <span className="volunteer-person__name">{member.fullName}</span>
                       <span className="volunteer-person__role">{member.major}</span>
                       <span className="volunteer-person__role">{member.role}</span>
-                      <span className="volunteer-person__role">{member.role}</span>
                     </button>
                   ))}
                 </div>
