@@ -714,17 +714,17 @@ export function HomePage({ onNavigate }: HomePageProps) {
                 <ScrollReveal
                   key={tier.id}
                   delay={idx * 0.07}
-                  className="card-soft p-7 flex flex-col justify-between min-h-[188px] bg-[#FFF8EC]/55 hover:bg-[#FFF8EC]"
+                  className="sponsor-placeholder-card card-soft group relative isolate overflow-hidden p-7 flex flex-col justify-between min-h-[208px]"
                 >
                   <div>
-                    <p className="text-xs tracking-[0.18em] uppercase text-[#8F1725] font-semibold">
+                    <p className="relative z-10 text-xs tracking-[0.18em] uppercase text-[#8F1725] font-semibold">
                       {tier.label}
                     </p>
-                    <p className="mt-2.5 text-sm text-[#43352F] leading-relaxed">
+                    <p className="relative z-10 mt-2.5 text-sm text-[#43352F] leading-relaxed">
                       {tier.description}
                     </p>
                   </div>
-                  <p className="mt-6 text-xs font-serif italic text-[#695A52]">
+                  <p className="relative z-10 mt-6 border-t border-[#D9A441]/30 pt-4 text-xs font-serif italic text-[#695A52]">
                     Danh sách chính thức đang được cập nhật
                   </p>
                 </ScrollReveal>
