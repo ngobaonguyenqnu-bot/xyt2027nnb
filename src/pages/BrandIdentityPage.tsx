@@ -48,9 +48,6 @@ export function BrandIdentityPage() {
         <div className="pointer-events-none absolute bottom-0 left-0 h-1 w-full bg-gradient-to-r from-transparent via-[#EED08E] to-transparent opacity-70" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.1fr_.9fr]">
           <div>
-            <p className="mb-5 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[.28em] text-[#EED08E]">
-              <span className="h-px w-8 bg-[#EED08E]" /> Brand guidelines · 2027
-            </p>
             <h1 className="max-w-3xl font-sans text-4xl font-extrabold uppercase leading-[1.08] tracking-[-.045em] md:text-6xl">
               Bộ nhận diện
               <span className="mt-2 block text-[#EED08E]">thương hiệu</span>
