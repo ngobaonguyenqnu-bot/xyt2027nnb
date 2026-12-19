@@ -26,35 +26,6 @@ export function VolunteersPage() {
         imageUrl={MEDIA_ASSETS.giftConvoy}
       />
 
-      {/* Collective story */}
-      <section className="max-w-6xl mx-auto px-6 py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-7">
-            <div className="group aspect-[16/10] overflow-hidden rounded-[14px] bg-[#EBE4D7] border border-[#E6D7BC]/70 shadow-[0_6px_20px_rgba(36,23,20,0.06)]">
-              <SafeImage
-                src={MEDIA_ASSETS.culturalBonfire}
-                alt="Tập thể tình nguyện viên Xuân Yêu Thương 2027 bên nhà rông"
-                className="w-full h-full object-cover rounded-[14px] transition-transform duration-500 group-hover:scale-105"
-              />
-            </div>
-            <p className="font-serif italic text-xs text-[#6A5D56] mt-2.5">
-              Khoảnh khắc quây quần giữa tập thể tình nguyện viên và bà con tại sân Nhà rông Làng Châu.
-            </p>
-          </div>
-          <div className="lg:col-span-5 space-y-5">
-            <p className="text-xs tracking-[0.18em] uppercase text-[#7A1622] font-medium">
-              Tinh thần tập thể
-            </p>
-            <h2 className="font-serif text-3xl font-semibold text-[#231A17] leading-tight">
-              Đi cùng nhau để mỗi việc nhỏ đều trở nên ý nghĩa
-            </h2>
-            <p className="text-base leading-[1.8] text-[#453933]">
-              Từ những buổi họp đội hình cuối tuần, các buổi tập huấn kỹ năng an toàn, đêm gói quà rộn ràng đến những bước chân vượt đường đèo sương sớm – mọi thành viên đều chung một tinh thần trách nhiệm, kỷ luật và yêu thương.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* Specialized teams */}
       <section className="bg-[#F3ECE1] py-20 px-6">
         <div className="max-w-6xl mx-auto">
