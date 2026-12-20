@@ -37,9 +37,9 @@ export function PartnersPage() {
   return (
     <div>
       <PageHeroBanner
-        kicker="Đồng hành cùng Xuân Yêu Thương 2027"
-        title="Chung tay mang một mùa xuân ấm áp và đủ đầy hơn đến Làng Châu"
-        subtitle="Mỗi sự đồng hành của quý doanh nghiệp, tổ chức và mạnh thường quân đều là nhịp cầu đưa yêu thương vượt qua những cung đường Tây Nguyên."
+        kicker="ĐỒNG HÀNH CÙNG XUÂN YÊU THƯƠNG 2027"
+        title="Chung tay mang mùa xuân ấm áp đến Làng Châu"
+        subtitle="Mỗi sự đồng hành là một món quà yêu thương, góp phần mang đến mùa xuân trọn vẹn hơn cho bà con nơi đây."
         imageUrl={MEDIA_ASSETS.heroSpring}
         centered
       />
