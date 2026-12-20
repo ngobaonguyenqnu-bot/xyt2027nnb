@@ -61,16 +61,9 @@ export function BrandIdentityPage() {
               </div>
             </article>
 
-            {/* Ấn phẩm mạng xã hội */}
+            {/* Ấn phẩm Key Visual thay thế */}
             <article className="xyt-card-b group absolute right-[0%] top-[14%] z-20 w-[112px] rotate-[8deg] overflow-hidden rounded-[5px] border border-[#EED08E]/65 bg-[#FFF8EC] p-1.5 shadow-[0_14px_34px_rgba(0,0,0,.32)] transition duration-500 hover:z-30 hover:rotate-[2deg] hover:scale-110 sm:w-[128px]">
-              <div className="relative flex aspect-square flex-col items-center justify-center overflow-hidden bg-[#F4E5C9] p-2 text-center">
-                <div className="absolute inset-2 border border-[#A77C38]/55" />
-                <span className="relative text-[6px] font-bold tracking-[.18em] text-[#8F1725]">MÙA XUÂN SẺ CHIA</span>
-                <span className="relative mt-2 font-serif text-[15px] font-black leading-[1.05] text-[#8F1725] sm:text-[17px]">CHỞ XUÂN<br/>VỀ LÀNG CHÂU</span>
-                <span className="relative mt-2 text-[7px] font-bold tracking-[.25em] text-[#8F1725]">2027</span>
-                <Flower2 className="relative mt-2 h-5 w-5 text-[#B88738]" />
-                <span className="relative mt-1 text-[6px] text-[#6C4C36]">Một hành trình của yêu thương</span>
-              </div>
+              <img src="/images/xyt-2027-square.webp" alt="Ấn phẩm Xuân Yêu Thương 2027" className="aspect-square w-full rounded-[2px] object-cover" />
             </article>
 
             {/* Thư mời / tài liệu đối ngoại */}
