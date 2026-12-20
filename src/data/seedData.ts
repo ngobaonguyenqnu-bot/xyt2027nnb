@@ -797,36 +797,10 @@ export const VOLUNTEER_PROFILES: VolunteerProfile[] = [
 ];
 
 export const VOLUNTEER_TEAMS = [
-  {
-    name: 'Ban Chủ nhiệm',
-    members: '06 thành viên',
-    summary: 'Định hướng chiến lược, kết nối chính quyền địa phương và giữ nhịp đoàn kết cho toàn chiến dịch.',
-  },
-  {
-    name: 'Ban Hậu cần & Vận chuyển',
-    members: '18 thành viên',
-    summary: 'Phụ trách tiếp nhận, phân loại, đóng gói 320 phần quà và đảm bảo an toàn cho đoàn xe vượt đèo.',
-  },
-  {
-    name: 'Ban Truyền thông & Tư liệu',
-    members: '12 thành viên',
-    summary: 'Thiết kế nhận diện Xuân Yêu Thương 2027, đưa tin minh bạch và lưu giữ ký ức bằng hình ảnh, video.',
-  },
-  {
-    name: 'Ban Văn nghệ & Sinh hoạt',
-    members: '16 thành viên',
-    summary: 'Mang tiếng hát tuổi trẻ, trò chơi dân gian và đêm hội giao lưu văn hóa đến với buôn làng.',
-  },
-  {
-    name: 'Ban Đối ngoại & Gây quỹ',
-    members: '08 thành viên',
-    summary: 'Kết nối doanh nghiệp, mạnh thường quân và tổ chức các hoạt động gây quỹ cộng đồng trước ngày xuất phát.',
-  },
-  {
-    name: 'Ban Chăm sóc & Đời sống',
-    members: '08 thành viên',
-    summary: 'Tổ chức góc thiếu nhi, túi thuốc gia đình và chăm lo hậu cần bữa ăn ấm áp cho đoàn tình nguyện.',
-  },
+  { name: 'Tổ 1', members: '12 thành viên' },
+  { name: 'Tổ 2', members: '12 thành viên' },
+  { name: 'Tổ 3', members: '13 thành viên' },
+  { name: 'Tổ 4', members: '12 thành viên' },
 ];
 
 export const JOURNEY_STOPS: JourneyStop[] = [
