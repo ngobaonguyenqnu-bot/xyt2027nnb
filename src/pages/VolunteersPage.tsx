@@ -34,7 +34,7 @@ export function VolunteersPage() {
               Cơ cấu đội hình
             </p>
             <h2 className="font-serif text-3xl font-semibold text-[#231A17]">
-              Ban Chủ nhiệm &amp; các ban chuyên môn
+              04 tổ tình nguyện
             </h2>
           </div>
 
@@ -47,9 +47,6 @@ export function VolunteersPage() {
                 <h3 className="font-serif text-xl font-semibold text-[#231A17]">
                   {team.name}
                 </h3>
-                <p className="text-sm leading-relaxed text-[#4F433D]">
-                  {team.summary}
-                </p>
               </div>
             ))}
           </div>
