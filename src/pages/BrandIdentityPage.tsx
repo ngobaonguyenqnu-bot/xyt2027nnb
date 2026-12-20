@@ -243,6 +243,29 @@ export function BrandIdentityPage() {
               </article>
             ))}
           </div>
+          <div className="mt-12">
+            <div className="mb-6">
+              <p className="text-[10px] font-bold uppercase tracking-[.24em] text-[#A77C38]">Ấn phẩm thực tế · 2027</p>
+              <h3 className="mt-3 text-2xl font-extrabold uppercase tracking-[-.04em] text-[#520C15] md:text-3xl">Tác phẩm nhận diện chương trình</h3>
+              <p className="mt-3 max-w-2xl text-sm leading-7 text-[#695A52]">Các thiết kế truyền thông chính thức được sử dụng trong hành trình Xuân Yêu Thương 2027 – Chở Xuân về Làng Châu.</p>
+            </div>
+            <div className="grid items-start gap-7 lg:grid-cols-[1.35fr_.65fr]">
+              <figure className="overflow-hidden rounded-2xl border border-[#E2D5C1] bg-white p-2 shadow-[0_16px_45px_rgba(64,35,25,.10)]">
+                <img src="/images/xyt-keyvisual-2027.webp" alt="Key visual Xuân Yêu Thương 2027 – Chở Xuân về Làng Châu" className="w-full rounded-xl object-cover" />
+                <figcaption className="px-3 py-4">
+                  <h4 className="font-bold text-[#520C15]">Key Visual Xuân Yêu Thương 2027</h4>
+                  <p className="mt-1 text-xs leading-6 text-[#78675D]">Ấn phẩm chủ đạo, thể hiện tên chương trình, thông điệp và thời gian tổ chức.</p>
+                </figcaption>
+              </figure>
+              <figure className="mx-auto w-full max-w-[390px] overflow-hidden rounded-2xl border border-[#E2D5C1] bg-white p-2 shadow-[0_16px_45px_rgba(64,35,25,.10)]">
+                <img src="/images/cao-my-duyen.webp" alt="Poster giới thiệu tình nguyện viên Cao Mỹ Duyên" className="w-full rounded-xl object-cover" />
+                <figcaption className="px-3 py-4">
+                  <h4 className="font-bold text-[#520C15]">Cao Mỹ Duyên</h4>
+                  <p className="mt-1 text-xs leading-6 text-[#78675D]">Poster giới thiệu gương mặt tình nguyện viên Xuân Yêu Thương 2027.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </div>
       </section>
 
